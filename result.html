@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06163f">
+  <title>Official Examination Result | Hezzgod Apex Academy</title>
+  <link rel="stylesheet" href="result.css">
+</head>
+<body>
+  <main class="page-wrap">
+    <div class="screen-actions"><a href="index.html" class="back-link">← Academy homepage</a><button id="downloadBtn" class="download-btn" type="button">↓ Download / Print PDF</button></div>
+    <article class="result-sheet" id="resultSheet">
+      <header class="report-header">
+        <div class="academy-brand"><img src="logo.jpg" alt="Hezzgod Apex Academy logo"><div><strong>HEZZGOD APEX ACADEMY</strong><small>LEARN. PRACTICE. CONQUER.</small></div></div>
+        <div class="report-label"><span>OFFICIAL</span><strong>EXAMINATION RESULT</strong><small>PERFORMANCE REPORT</small></div>
+      </header>
+      <div class="gold-rule"></div>
+      <section class="candidate-strip" id="candidateSummary">
+        <div><small>CANDIDATE FULL NAME</small><strong id="candidateName">—</strong></div>
+        <div><small>REGISTRATION PHONE</small><strong id="candidatePhone">—</strong></div>
+        <div><small>EXAMINATION COMBINATION</small><strong id="examCombination">—</strong></div>
+      </section>
+      <section class="performance-overview" id="performanceOverview">
+        <div class="aggregate-card"><small>AGGREGATE EXAMINATION SCORE</small><div class="aggregate-score"><strong id="totalScore">—</strong><span id="totalScale">/ 400</span></div><p id="overallPercentage">—</p><span class="performance-badge" id="performanceBadge">—</span></div>
+        <div class="insight-column"><div class="percentile-card"><span>RESULT STATUS</span><strong id="resultStatus">COMPLETED</strong><small id="submittedAt">—</small></div><div class="subject-insights"><div class="insight-card strongest"><small>STRONGEST SUBJECT</small><strong id="strongestSubject">—</strong></div><div class="insight-card focus"><small>FOCUS SUBJECT</small><strong id="focusSubject">—</strong></div></div></div>
+      </section>
+      <section class="breakdown-section"><h2>DETAILED SUBJECT BREAKDOWN &amp; GRADES</h2><div class="table-scroll"><table><thead><tr><th>SUBJECT</th><th>MAXIMUM MARKS</th><th>SCORE OBTAINED</th><th>GRADE</th><th>ACADEMIC REMARK</th></tr></thead><tbody id="subjectResults"></tbody></table></div></section>
+      <footer class="verification-footer"><div class="verification-mark"><span>HAA</span><small>RESULT<br>RECORD</small></div><div class="verification-copy"><strong>OFFICIAL RESULT REFERENCE</strong><code id="verificationCode">—</code><p>Issued by Hezzgod Apex Academy. Keep this reference with your result slip for record enquiries.</p><small>Generated electronically after examination submission.</small></div><div class="signature"><span>HEZZGOD APEX</span><small>EXAMINATION DIRECTORATE</small></div></footer>
+    </article>
+    <p class="page-footnote">HEZZGOD APEX ACADEMY <span>RAISING SCHOLARS. BREAKING RECORDS.</span></p>
+    <section class="empty-state hidden" id="emptyState"><h1>No result available</h1><p>Complete an examination to view your result here.</p><a href="index.html">Return to academy homepage</a></section>
+  </main>
+  <script src="result.js"></script>
+</body>
+</html>

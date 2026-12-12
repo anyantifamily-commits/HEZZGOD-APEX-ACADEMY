@@ -1,0 +1,567 @@
+
+{
+  "bankTitle": "JAMB Chemistry Question Bank",
+  "version": 2,
+  "questions": [
+    {
+      "id": "chem-001",
+      "topic": "Atomic Structure",
+      "difficulty": "easy",
+      "question": "The smallest particle of an element that can take part in a chemical reaction is the",
+      "options": {
+        "A": "Molecule",
+        "B": "Atom",
+        "C": "Ion",
+        "D": "Compound"
+      },
+      "answer": "B",
+      "explanation": "An atom is the smallest unit of an element that retains its chemical identity and participates in chemical reactions."
+    },
+    {
+      "id": "chem-002",
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "An atom has 11 protons and 12 neutrons. What is its mass number?",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "23",
+        "D": "24"
+      },
+      "answer": "C",
+      "explanation": "Mass number = Number of protons + Number of neutrons = 11 + 12 = 23."
+    },
+    {
+      "id": "chem-003",
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "How many electrons are present in a neutral atom of chlorine with atomic number 17?",
+      "options": {
+        "A": "7",
+        "B": "10",
+        "C": "17",
+        "D": "35"
+      },
+      "answer": "C",
+      "explanation": "In a neutral atom, the number of electrons equals the number of protons. Chlorine has atomic number 17."
+    },
+    {
+      "id": "chem-004",
+      "topic": "Isotopes",
+      "difficulty": "medium",
+      "question": "Which of the following pairs represents isotopes of the same element?",
+      "options": {
+        "A": "¹²C and ¹⁴C",
+        "B": "²³Na and ²⁴Mg",
+        "C": "¹⁶O and ¹⁶S",
+        "D": "²³Na and ²⁴Na"
+      },
+      "answer": "A",
+      "explanation": "Isotopes have the same atomic number but different mass numbers. Carbon-12 and carbon-14 are isotopes of carbon."
+    },
+    {
+      "id": "chem-005",
+      "topic": "Electronic Configuration",
+      "difficulty": "easy",
+      "question": "What is the electronic configuration of an atom with atomic number 12?",
+      "options": {
+        "A": "2, 8, 2",
+        "B": "2, 6, 4",
+        "C": "2, 8, 1",
+        "D": "2, 10"
+      },
+      "answer": "A",
+      "explanation": "Magnesium has 12 electrons arranged as 2, 8, 2 in its first three shells."
+    },
+    {
+      "id": "chem-006",
+      "topic": "Periodic Table",
+      "difficulty": "easy",
+      "question": "Elements in the same group of the periodic table generally have the same number of",
+      "options": {
+        "A": "Electron shells",
+        "B": "Neutrons",
+        "C": "Valence electrons",
+        "D": "Protons"
+      },
+      "answer": "C",
+      "explanation": "For main-group elements, members of the same group generally have the same number of outermost-shell electrons."
+    },
+    {
+      "id": "chem-007",
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "Which of the following elements belongs to Group 18 of the periodic table?",
+      "options": {
+        "A": "Sodium",
+        "B": "Chlorine",
+        "C": "Argon",
+        "D": "Calcium"
+      },
+      "answer": "C",
+      "explanation": "Argon is a noble gas found in Group 18 of the periodic table."
+    },
+    {
+      "id": "chem-008",
+      "topic": "Periodic Trends",
+      "difficulty": "medium",
+      "question": "Across a period from left to right, the atomic radius generally",
+      "options": {
+        "A": "Increases",
+        "B": "Decreases",
+        "C": "Remains constant",
+        "D": "First decreases and then becomes infinite"
+      },
+      "answer": "B",
+      "explanation": "Increasing nuclear charge attracts the electrons more strongly while the number of occupied shells remains the same."
+    },
+    {
+      "id": "chem-009",
+      "topic": "Chemical Bonding",
+      "difficulty": "easy",
+      "question": "The bond formed by the transfer of electrons from one atom to another is called",
+      "options": {
+        "A": "Covalent bond",
+        "B": "Metallic bond",
+        "C": "Ionic bond",
+        "D": "Hydrogen bond"
+      },
+      "answer": "C",
+      "explanation": "An ionic bond results from electrostatic attraction between oppositely charged ions formed through electron transfer."
+    },
+    {
+      "id": "chem-010",
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "Which of the following compounds contains covalent bonds?",
+      "options": {
+        "A": "NaCl",
+        "B": "MgO",
+        "C": "CH₄",
+        "D": "CaCl₂"
+      },
+      "answer": "C",
+      "explanation": "Methane contains covalent bonds formed by sharing electrons between carbon and hydrogen atoms."
+    },
+    {
+      "id": "chem-011",
+      "topic": "Mole Concept",
+      "difficulty": "medium",
+      "question": "How many moles are present in 36 g of water? (H = 1, O = 16)",
+      "options": {
+        "A": "1 mole",
+        "B": "2 moles",
+        "C": "3 moles",
+        "D": "4 moles"
+      },
+      "answer": "B",
+      "explanation": "Molar mass of water = 18 g/mol. Number of moles = 36/18 = 2 moles."
+    },
+    {
+      "id": "chem-012",
+      "topic": "Mole Concept",
+      "difficulty": "medium",
+      "question": "What is the number of molecules in one mole of a substance?",
+      "options": {
+        "A": "3.0 × 10²³",
+        "B": "6.02 × 10²³",
+        "C": "9.0 × 10²³",
+        "D": "1.2 × 10²⁴"
+      },
+      "answer": "B",
+      "explanation": "One mole contains Avogadro's constant, approximately 6.02 × 10²³ elementary entities."
+    },
+    {
+      "id": "chem-013",
+      "topic": "Mole Concept",
+      "difficulty": "medium",
+      "question": "Calculate the number of moles in 11 g of carbon dioxide. (C = 12, O = 16)",
+      "options": {
+        "A": "0.1 mole",
+        "B": "0.25 mole",
+        "C": "0.5 mole",
+        "D": "1 mole"
+      },
+      "answer": "B",
+      "explanation": "Molar mass of CO₂ = 12 + (2 × 16) = 44 g/mol. Moles = 11/44 = 0.25 mole."
+    },
+    {
+      "id": "chem-014",
+      "topic": "Chemical Equations",
+      "difficulty": "easy",
+      "question": "What is the coefficient of oxygen when the equation below is correctly balanced? 2H₂ + O₂ → 2H₂O",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "The balanced equation is 2H₂ + O₂ → 2H₂O. The coefficient of oxygen is 1."
+    },
+    {
+      "id": "chem-015",
+      "topic": "Chemical Reactions",
+      "difficulty": "easy",
+      "question": "A reaction in which two or more substances combine to form a single product is called",
+      "options": {
+        "A": "Decomposition",
+        "B": "Combination",
+        "C": "Displacement",
+        "D": "Neutralization"
+      },
+      "answer": "B",
+      "explanation": "A combination or synthesis reaction occurs when two or more reactants form one product."
+    },
+    {
+      "id": "chem-016",
+      "topic": "Acids and Bases",
+      "difficulty": "easy",
+      "question": "Which of the following substances turns blue litmus paper red?",
+      "options": {
+        "A": "Sodium hydroxide",
+        "B": "Ammonia solution",
+        "C": "Hydrochloric acid",
+        "D": "Calcium hydroxide"
+      },
+      "answer": "C",
+      "explanation": "Acids turn blue litmus paper red. Hydrochloric acid is an acid."
+    },
+    {
+      "id": "chem-017",
+      "topic": "Acids and Bases",
+      "difficulty": "medium",
+      "question": "What is the pH of a neutral aqueous solution at 25°C?",
+      "options": {
+        "A": "0",
+        "B": "5",
+        "C": "7",
+        "D": "14"
+      },
+      "answer": "C",
+      "explanation": "At 25°C, a neutral aqueous solution has a pH of 7."
+    },
+    {
+      "id": "chem-018",
+      "topic": "Acids and Bases",
+      "difficulty": "easy",
+      "question": "The reaction between an acid and a base to form salt and water is known as",
+      "options": {
+        "A": "Oxidation",
+        "B": "Neutralization",
+        "C": "Reduction",
+        "D": "Polymerization"
+      },
+      "answer": "B",
+      "explanation": "Neutralization is the reaction between an acid and a base, usually producing salt and water."
+    },
+    {
+      "id": "chem-019",
+      "topic": "Salts",
+      "difficulty": "medium",
+      "question": "Which of the following salts is soluble in water?",
+      "options": {
+        "A": "Silver chloride",
+        "B": "Barium sulfate",
+        "C": "Sodium nitrate",
+        "D": "Lead(II) iodide"
+      },
+      "answer": "C",
+      "explanation": "All common nitrates and sodium salts are soluble in water. Sodium nitrate is therefore soluble."
+    },
+    {
+      "id": "chem-020",
+      "topic": "Salts",
+      "difficulty": "medium",
+      "question": "The salt formed when hydrochloric acid reacts completely with sodium hydroxide is",
+      "options": {
+        "A": "Sodium carbonate",
+        "B": "Sodium chloride",
+        "C": "Sodium sulfate",
+        "D": "Sodium nitrate"
+      },
+      "answer": "B",
+      "explanation": "HCl + NaOH → NaCl + H₂O. The salt formed is sodium chloride."
+    },
+    {
+      "id": "chem-021",
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "A gas occupies 200 cm³ at a pressure of 100 kPa. What volume will it occupy at 200 kPa if temperature remains constant?",
+      "options": {
+        "A": "50 cm³",
+        "B": "100 cm³",
+        "C": "200 cm³",
+        "D": "400 cm³"
+      },
+      "answer": "B",
+      "explanation": "Using Boyle's law, P₁V₁ = P₂V₂. V₂ = (100 × 200)/200 = 100 cm³."
+    },
+    {
+      "id": "chem-022",
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "Which gas law states that the volume of a fixed mass of gas is directly proportional to its absolute temperature at constant pressure?",
+      "options": {
+        "A": "Boyle's law",
+        "B": "Charles's law",
+        "C": "Dalton's law",
+        "D": "Avogadro's law"
+      },
+      "answer": "B",
+      "explanation": "Charles's law states that volume is directly proportional to absolute temperature at constant pressure."
+    },
+    {
+      "id": "chem-023",
+      "topic": "Gas Laws",
+      "difficulty": "easy",
+      "question": "Which of the following gases is the most abundant in dry air?",
+      "options": {
+        "A": "Oxygen",
+        "B": "Carbon dioxide",
+        "C": "Nitrogen",
+        "D": "Argon"
+      },
+      "answer": "C",
+      "explanation": "Nitrogen makes up approximately 78% of dry atmospheric air."
+    },
+    {
+      "id": "chem-024",
+      "topic": "Separation Techniques",
+      "difficulty": "easy",
+      "question": "Which method is most suitable for separating a mixture of ethanol and water?",
+      "options": {
+        "A": "Filtration",
+        "B": "Separating funnel",
+        "C": "Fractional distillation",
+        "D": "Sublimation"
+      },
+      "answer": "C",
+      "explanation": "Ethanol and water are miscible liquids with different boiling points, so fractional distillation is used to separate them."
+    },
+    {
+      "id": "chem-025",
+      "topic": "Separation Techniques",
+      "difficulty": "easy",
+      "question": "The separation of coloured substances based on their different rates of movement through a medium is called",
+      "options": {
+        "A": "Crystallization",
+        "B": "Chromatography",
+        "C": "Filtration",
+        "D": "Decantation"
+      },
+      "answer": "B",
+      "explanation": "Chromatography separates mixture components because they have different affinities for the stationary and mobile phases."
+    },
+    {
+      "id": "chem-026",
+      "topic": "Redox Reactions",
+      "difficulty": "medium",
+      "question": "Oxidation can be defined as the",
+      "options": {
+        "A": "Gain of electrons",
+        "B": "Loss of electrons",
+        "C": "Gain of neutrons",
+        "D": "Loss of protons"
+      },
+      "answer": "B",
+      "explanation": "Oxidation involves the loss of electrons, while reduction involves the gain of electrons."
+    },
+    {
+      "id": "chem-027",
+      "topic": "Redox Reactions",
+      "difficulty": "medium",
+      "question": "What is the oxidation number of sulfur in H₂SO₄?",
+      "options": {
+        "A": "+2",
+        "B": "+4",
+        "C": "+6",
+        "D": "-2"
+      },
+      "answer": "C",
+      "explanation": "Let sulfur be x. 2(+1) + x + 4(-2) = 0. Therefore, x = +6."
+    },
+    {
+      "id": "chem-028",
+      "topic": "Electrolysis",
+      "difficulty": "medium",
+      "question": "During the electrolysis of molten sodium chloride, sodium metal is produced at the",
+      "options": {
+        "A": "Anode",
+        "B": "Cathode",
+        "C": "Electrolyte surface",
+        "D": "Salt bridge"
+      },
+      "answer": "B",
+      "explanation": "Na⁺ ions gain electrons at the cathode to form sodium metal: Na⁺ + e⁻ → Na."
+    },
+    {
+      "id": "chem-029",
+      "topic": "Electrolysis",
+      "difficulty": "easy",
+      "question": "The electrode at which oxidation occurs during electrolysis is the",
+      "options": {
+        "A": "Cathode",
+        "B": "Anode",
+        "C": "Electrolyte",
+        "D": "Salt bridge"
+      },
+      "answer": "B",
+      "explanation": "Oxidation occurs at the anode, while reduction occurs at the cathode."
+    },
+    {
+      "id": "chem-030",
+      "topic": "Rates of Reaction",
+      "difficulty": "medium",
+      "question": "Which of the following factors generally increases the rate of a chemical reaction?",
+      "options": {
+        "A": "Decreasing temperature",
+        "B": "Reducing concentration",
+        "C": "Increasing temperature",
+        "D": "Removing a catalyst"
+      },
+      "answer": "C",
+      "explanation": "Increasing temperature generally increases particle kinetic energy and the frequency of effective collisions."
+    },
+    {
+      "id": "chem-031",
+      "topic": "Chemical Equilibrium",
+      "difficulty": "medium",
+      "question": "A chemical equilibrium is said to be dynamic because",
+      "options": {
+        "A": "The reaction has stopped completely",
+        "B": "Only the forward reaction continues",
+        "C": "Forward and reverse reactions continue at equal rates",
+        "D": "The concentrations of all substances become equal"
+      },
+      "answer": "C",
+      "explanation": "At dynamic equilibrium, the forward and reverse reactions continue at equal rates, so concentrations remain constant."
+    },
+    {
+      "id": "chem-032",
+      "topic": "Organic Chemistry",
+      "difficulty": "easy",
+      "question": "The general formula of the alkanes is",
+      "options": {
+        "A": "CₙH₂ₙ",
+        "B": "CₙH₂ₙ₊₂",
+        "C": "CₙH₂ₙ₋₂",
+        "D": "CₙHₙ"
+      },
+      "answer": "B",
+      "explanation": "Acyclic saturated hydrocarbons (alkanes) have the general formula CₙH₂ₙ₊₂."
+    },
+    {
+      "id": "chem-033",
+      "topic": "Organic Chemistry",
+      "difficulty": "easy",
+      "question": "The simplest member of the alkane family is",
+      "options": {
+        "A": "Ethane",
+        "B": "Propane",
+        "C": "Methane",
+        "D": "Butane"
+      },
+      "answer": "C",
+      "explanation": "Methane (CH₄) is the simplest alkane, containing one carbon atom."
+    },
+    {
+      "id": "chem-034",
+      "topic": "Organic Chemistry",
+      "difficulty": "medium",
+      "question": "Which functional group is present in alcohols?",
+      "options": {
+        "A": "-COOH",
+        "B": "-OH",
+        "C": "-CHO",
+        "D": "-CO-"
+      },
+      "answer": "B",
+      "explanation": "Alcohols contain the hydroxyl functional group, -OH, attached to a saturated carbon atom."
+    },
+    {
+      "id": "chem-035",
+      "topic": "Organic Chemistry",
+      "difficulty": "medium",
+      "question": "Which reagent can be used to distinguish between ethene and ethane?",
+      "options": {
+        "A": "Sodium chloride solution",
+        "B": "Bromine water",
+        "C": "Distilled water",
+        "D": "Dilute hydrochloric acid"
+      },
+      "answer": "B",
+      "explanation": "Ethene decolourizes bromine water through an addition reaction, while ethane does not under ordinary test conditions."
+    },
+    {
+      "id": "chem-036",
+      "topic": "Organic Chemistry",
+      "difficulty": "medium",
+      "question": "The reaction between an alcohol and a carboxylic acid to form an ester and water is called",
+      "options": {
+        "A": "Hydrogenation",
+        "B": "Esterification",
+        "C": "Polymerization",
+        "D": "Cracking"
+      },
+      "answer": "B",
+      "explanation": "Esterification involves the reaction of an alcohol with a carboxylic acid to produce an ester and water."
+    },
+    {
+      "id": "chem-037",
+      "topic": "Hydrocarbons",
+      "difficulty": "medium",
+      "question": "Which of the following hydrocarbons is unsaturated?",
+      "options": {
+        "A": "Methane",
+        "B": "Ethane",
+        "C": "Ethene",
+        "D": "Propane"
+      },
+      "answer": "C",
+      "explanation": "Ethene contains a carbon-carbon double bond, making it an unsaturated hydrocarbon."
+    },
+    {
+      "id": "chem-038",
+      "topic": "Metals and Their Compounds",
+      "difficulty": "medium",
+      "question": "Which metal is commonly extracted from bauxite?",
+      "options": {
+        "A": "Iron",
+        "B": "Copper",
+        "C": "Aluminium",
+        "D": "Zinc"
+      },
+      "answer": "C",
+      "explanation": "Bauxite is the principal ore of aluminium. Aluminium is extracted from purified alumina by electrolysis."
+    },
+    {
+      "id": "chem-039",
+      "topic": "Water Chemistry",
+      "difficulty": "medium",
+      "question": "Temporary hardness of water can be removed by",
+      "options": {
+        "A": "Boiling",
+        "B": "Filtration alone",
+        "C": "Adding common salt",
+        "D": "Freezing"
+      },
+      "answer": "A",
+      "explanation": "Boiling decomposes soluble calcium and magnesium hydrogencarbonates, forming insoluble precipitates that can be removed."
+    },
+    {
+      "id": "chem-040",
+      "topic": "Chemical Industries",
+      "difficulty": "medium",
+      "question": "The industrial manufacture of ammonia is carried out by the",
+      "options": {
+        "A": "Contact process",
+        "B": "Haber process",
+        "C": "Solvay process",
+        "D": "Ostwald process"
+      },
+      "answer": "B",
+      "explanation": "The Haber process combines nitrogen and hydrogen under suitable conditions to manufacture ammonia."
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+
+{
+  "bankTitle": "Hezzgod Apex Academy — Biology",
+  "version": 2,
+  "questions": [
+    {
+      "id": "bio-001",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "easy",
+      "question": "Which of the following characteristics is common to all living organisms?",
+      "options": {
+        "A": "Ability to move from place to place",
+        "B": "Ability to photosynthesise",
+        "C": "Respiration",
+        "D": "Possession of a backbone"
+      },
+      "answer": "C",
+      "explanation": "All living organisms respire to release energy from food. Not all organisms move from place to place, photosynthesise or possess backbones."
+    },
+    {
+      "id": "bio-002",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "easy",
+      "question": "The ability of an organism to respond to changes in its environment is known as ______.",
+      "options": {
+        "A": "Nutrition",
+        "B": "Sensitivity",
+        "C": "Excretion",
+        "D": "Reproduction"
+      },
+      "answer": "B",
+      "explanation": "Sensitivity is the ability of an organism to detect and respond to stimuli in its environment."
+    },
+    {
+      "id": "bio-003",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of a growth response in plants?",
+      "options": {
+        "A": "A plant bending towards light",
+        "B": "A leaf falling from a tree",
+        "C": "A seed being dispersed by wind",
+        "D": "A fruit being eaten by an animal"
+      },
+      "answer": "A",
+      "explanation": "A plant bending towards light is positive phototropism, a directional growth response to light."
+    },
+    {
+      "id": "bio-004",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "The removal of metabolic waste products from the body of an organism is called ______.",
+      "options": {
+        "A": "Egestion",
+        "B": "Digestion",
+        "C": "Excretion",
+        "D": "Assimilation"
+      },
+      "answer": "C",
+      "explanation": "Excretion is the removal of metabolic waste products such as carbon dioxide and urea."
+    },
+    {
+      "id": "bio-005",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "easy",
+      "question": "Which of the following processes enables organisms to obtain energy from food?",
+      "options": {
+        "A": "Respiration",
+        "B": "Excretion",
+        "C": "Reproduction",
+        "D": "Sensitivity"
+      },
+      "answer": "A",
+      "explanation": "Respiration releases energy from organic substances for cellular activities."
+    },
+    {
+      "id": "bio-006",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "A green plant manufactures its own food through the process of ______.",
+      "options": {
+        "A": "Transpiration",
+        "B": "Photosynthesis",
+        "C": "Respiration",
+        "D": "Fermentation"
+      },
+      "answer": "B",
+      "explanation": "Photosynthesis is the process by which green plants use light energy to manufacture organic food from carbon dioxide and water."
+    },
+    {
+      "id": "bio-007",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "Which of the following best distinguishes growth in living organisms from an increase in the size of a non-living object?",
+      "options": {
+        "A": "Growth in living organisms occurs only externally",
+        "B": "Living organisms grow by internal cell division and enlargement",
+        "C": "Non-living objects cannot increase in size",
+        "D": "Living organisms grow only when exposed to sunlight"
+      },
+      "answer": "B",
+      "explanation": "Living organisms generally grow through internal processes involving cell division and cell enlargement."
+    },
+    {
+      "id": "bio-008",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "easy",
+      "question": "Which of the following is NOT a characteristic of living things?",
+      "options": {
+        "A": "Respiration",
+        "B": "Reproduction",
+        "C": "Sensitivity",
+        "D": "Rusting"
+      },
+      "answer": "D",
+      "explanation": "Rusting is a chemical process that occurs in metals and is not a characteristic of living organisms."
+    },
+    {
+      "id": "bio-009",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "The process by which organisms produce offspring of their own kind is known as ______.",
+      "options": {
+        "A": "Growth",
+        "B": "Reproduction",
+        "C": "Nutrition",
+        "D": "Excretion"
+      },
+      "answer": "B",
+      "explanation": "Reproduction is the biological process through which organisms produce new individuals of their species."
+    },
+    {
+      "id": "bio-010",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of locomotion?",
+      "options": {
+        "A": "A sunflower bending towards sunlight",
+        "B": "A fish swimming in water",
+        "C": "A root growing towards water",
+        "D": "A leaf opening in the morning"
+      },
+      "answer": "B",
+      "explanation": "Locomotion is movement of an organism from one place to another. A fish swimming is an example."
+    },
+    {
+      "id": "bio-011",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "Which of the following organisms is an autotroph?",
+      "options": {
+        "A": "Mushroom",
+        "B": "Human being",
+        "C": "Green grass",
+        "D": "Tapeworm"
+      },
+      "answer": "C",
+      "explanation": "Green grass is autotrophic because it manufactures its own food through photosynthesis."
+    },
+    {
+      "id": "bio-012",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "Amoeba moves from one place to another using ______.",
+      "options": {
+        "A": "Cilia",
+        "B": "Flagella",
+        "C": "Pseudopodia",
+        "D": "Setae"
+      },
+      "answer": "C",
+      "explanation": "Amoeba uses temporary cytoplasmic projections called pseudopodia for movement and feeding."
+    },
+    {
+      "id": "bio-013",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "easy",
+      "question": "Which of the following processes involves the breakdown of complex food substances into simpler soluble substances?",
+      "options": {
+        "A": "Digestion",
+        "B": "Excretion",
+        "C": "Reproduction",
+        "D": "Transpiration"
+      },
+      "answer": "A",
+      "explanation": "Digestion breaks down complex food molecules into simpler substances that can be absorbed."
+    },
+    {
+      "id": "bio-014",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "The maintenance of a relatively constant internal environment in an organism is called ______.",
+      "options": {
+        "A": "Metabolism",
+        "B": "Homeostasis",
+        "C": "Adaptation",
+        "D": "Evolution"
+      },
+      "answer": "B",
+      "explanation": "Homeostasis involves maintaining stable internal conditions despite changes in the external environment."
+    },
+    {
+      "id": "bio-015",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of a response to a stimulus in humans?",
+      "options": {
+        "A": "The production of seeds",
+        "B": "Withdrawal of the hand from a hot object",
+        "C": "The formation of fruits",
+        "D": "The germination of pollen grains"
+      },
+      "answer": "B",
+      "explanation": "Withdrawing the hand from a hot object is a response to the stimulus of heat."
+    },
+    {
+      "id": "bio-016",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "Which of the following statements about metabolism is correct?",
+      "options": {
+        "A": "It refers only to the removal of waste",
+        "B": "It includes all chemical reactions occurring in living cells",
+        "C": "It occurs only in plants",
+        "D": "It refers only to the digestion of food"
+      },
+      "answer": "B",
+      "explanation": "Metabolism includes all chemical reactions in an organism, including anabolism and catabolism."
+    },
+    {
+      "id": "bio-017",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of asexual reproduction?",
+      "options": {
+        "A": "Fusion of sperm and egg",
+        "B": "Binary fission in Amoeba",
+        "C": "Fertilisation in humans",
+        "D": "Pollination in flowering plants"
+      },
+      "answer": "B",
+      "explanation": "Binary fission is a form of asexual reproduction in which one organism divides into two daughter organisms."
+    },
+    {
+      "id": "bio-018",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "Which of the following structures is primarily responsible for controlling most activities in a typical animal cell?",
+      "options": {
+        "A": "Cell wall",
+        "B": "Nucleus",
+        "C": "Vacuole",
+        "D": "Cell membrane"
+      },
+      "answer": "B",
+      "explanation": "The nucleus contains genetic material and regulates many cellular activities."
+    },
+    {
+      "id": "bio-019",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "easy",
+      "question": "Which of the following is a correct sequence of levels of biological organisation?",
+      "options": {
+        "A": "Organ, cell, tissue, system, organism",
+        "B": "Cell, tissue, organ, system, organism",
+        "C": "Tissue, cell, system, organ, organism",
+        "D": "Cell, organ, tissue, organism, system"
+      },
+      "answer": "B",
+      "explanation": "Cells form tissues, tissues form organs, organs form organ systems, and organ systems make up an organism."
+    },
+    {
+      "id": "bio-020",
+      "topic": "Characteristics of Living Things",
+      "difficulty": "medium",
+      "question": "A seed may remain inactive for a long period until favourable conditions become available. This condition is known as ______.",
+      "options": {
+        "A": "Transpiration",
+        "B": "Dormancy",
+        "C": "Germination",
+        "D": "Fertilisation"
+      },
+      "answer": "B",
+      "explanation": "Dormancy is a period of reduced metabolic activity during which a viable seed remains inactive until conditions favour germination."
+    },
+    {
+      "id": "bio-021",
+      "topic": "Basic Genetics",
+      "difficulty": "easy",
+      "question": "Genetics is the branch of biology concerned with the study of ______.",
+      "options": {
+        "A": "Classification of organisms",
+        "B": "Heredity and variation",
+        "C": "Ecological relationships",
+        "D": "Evolution of fossils"
+      },
+      "answer": "B",
+      "explanation": "Genetics studies heredity, the transmission of characteristics from parents to offspring, and variation among organisms."
+    },
+    {
+      "id": "bio-022",
+      "topic": "Basic Genetics",
+      "difficulty": "easy",
+      "question": "The transmission of characteristics from parents to offspring is called ______.",
+      "options": {
+        "A": "Variation",
+        "B": "Heredity",
+        "C": "Mutation",
+        "D": "Adaptation"
+      },
+      "answer": "B",
+      "explanation": "Heredity is the passing of genetic information and traits from parents to their offspring."
+    },
+    {
+      "id": "bio-023",
+      "topic": "Basic Genetics",
+      "difficulty": "easy",
+      "question": "The basic unit of heredity is the ______.",
+      "options": {
+        "A": "Cell",
+        "B": "Tissue",
+        "C": "Gene",
+        "D": "Organ"
+      },
+      "answer": "C",
+      "explanation": "A gene is a unit of hereditary information that influences a particular characteristic."
+    },
+    {
+      "id": "bio-024",
+      "topic": "Basic Genetics",
+      "difficulty": "easy",
+      "question": "Genes are located on structures known as ______.",
+      "options": {
+        "A": "Ribosomes",
+        "B": "Chromosomes",
+        "C": "Lysosomes",
+        "D": "Centrioles"
+      },
+      "answer": "B",
+      "explanation": "Genes are segments of DNA arranged along chromosomes."
+    },
+    {
+      "id": "bio-025",
+      "topic": "Basic Genetics",
+      "difficulty": "medium",
+      "question": "The alternative forms of a gene controlling the same characteristic are called ______.",
+      "options": {
+        "A": "Alleles",
+        "B": "Gametes",
+        "C": "Chromatids",
+        "D": "Enzymes"
+      },
+      "answer": "A",
+      "explanation": "Alleles are different forms of the same gene found at corresponding positions on homologous chromosomes."
+    },
+    {
+      "id": "bio-026",
+      "topic": "Basic Genetics",
+      "difficulty": "easy",
+      "question": "An organism with two identical alleles for a particular characteristic is described as ______.",
+      "options": {
+        "A": "Heterozygous",
+        "B": "Homozygous",
+        "C": "Hybrid",
+        "D": "Dominant"
+      },
+      "answer": "B",
+      "explanation": "A homozygous organism possesses two identical alleles, such as TT or tt, for a gene."
+    },
+    {
+      "id": "bio-027",
+      "topic": "Basic Genetics",
+      "difficulty": "easy",
+      "question": "An organism with two different alleles for a particular characteristic is described as ______.",
+      "options": {
+        "A": "Homozygous",
+        "B": "Recessive",
+        "C": "Heterozygous",
+        "D": "Pure-breeding"
+      },
+      "answer": "C",
+      "explanation": "A heterozygous organism has two different alleles for a particular gene, such as Tt."
+    },
+    {
+      "id": "bio-028",
+      "topic": "Basic Genetics",
+      "difficulty": "easy",
+      "question": "A dominant allele is one that ______.",
+      "options": {
+        "A": "Is expressed only when two copies are present",
+        "B": "Is expressed in a heterozygous condition",
+        "C": "Is always harmful",
+        "D": "Cannot be inherited"
+      },
+      "answer": "B",
+      "explanation": "A dominant allele is expressed in the phenotype even when only one copy is present in a heterozygote under complete dominance."
+    },
+    {
+      "id": "bio-029",
+      "topic": "Basic Genetics",
+      "difficulty": "medium",
+      "question": "Which of the following represents the genotype of a heterozygous tall pea plant if T represents tallness and t represents dwarfness?",
+      "options": {
+        "A": "TT",
+        "B": "tt",
+        "C": "Tt",
+        "D": "T"
+      },
+      "answer": "C",
+      "explanation": "Tt contains two different alleles and therefore represents a heterozygous genotype."
+    },
+    {
+      "id": "bio-030",
+      "topic": "Basic Genetics",
+      "difficulty": "medium",
+      "question": "The observable characteristics of an organism are collectively referred to as its ______.",
+      "options": {
+        "A": "Genotype",
+        "B": "Phenotype",
+        "C": "Allele",
+        "D": "Genome"
+      },
+      "answer": "B",
+      "explanation": "Phenotype refers to the observable characteristics of an organism resulting from its genotype and environmental influences."
+    },
+    {
+      "id": "bio-031",
+      "topic": "Basic Genetics",
+      "difficulty": "medium",
+      "question": "The genetic constitution of an organism is known as its ______.",
+      "options": {
+        "A": "Phenotype",
+        "B": "Genotype",
+        "C": "Variation",
+        "D": "Adaptation"
+      },
+      "answer": "B",
+      "explanation": "Genotype refers to the genetic makeup or allele combination of an organism."
+    },
+    {
+      "id": "bio-032",
+      "topic": "Basic Genetics — Mendelian Inheritance",
+      "difficulty": "medium",
+      "question": "In pea plants, tallness (T) is dominant over dwarfness (t). What will be the phenotype of a plant with genotype Tt?",
+      "options": {
+        "A": "Dwarf",
+        "B": "Tall",
+        "C": "Intermediate",
+        "D": "Unable to determine"
+      },
+      "answer": "B",
+      "explanation": "The dominant allele T masks the recessive allele t, so a Tt plant is tall."
+    },
+    {
+      "id": "bio-033",
+      "topic": "Basic Genetics — Mendelian Inheritance",
+      "difficulty": "medium",
+      "question": "If two heterozygous tall pea plants (Tt × Tt) are crossed, what is the expected genotypic ratio of their offspring?",
+      "options": {
+        "A": "3:1",
+        "B": "1:1",
+        "C": "1:2:1",
+        "D": "9:3:3:1"
+      },
+      "answer": "C",
+      "explanation": "The cross Tt × Tt produces TT, Tt, Tt and tt, giving a genotypic ratio of 1 TT : 2 Tt : 1 tt."
+    },
+    {
+      "id": "bio-034",
+      "topic": "Basic Genetics — Mendelian Inheritance",
+      "difficulty": "medium",
+      "question": "In a monohybrid cross between two heterozygous tall plants (Tt × Tt), what is the expected phenotypic ratio?",
+      "options": {
+        "A": "1 tall : 1 dwarf",
+        "B": "3 tall : 1 dwarf",
+        "C": "1 tall : 2 dwarf",
+        "D": "2 tall : 2 dwarf"
+      },
+      "answer": "B",
+      "explanation": "Three offspring genotypes (TT, Tt and Tt) are tall, while one (tt) is dwarf, giving a 3:1 phenotypic ratio."
+    },
+    {
+      "id": "bio-035",
+      "topic": "Basic Genetics — Mendelian Inheritance",
+      "difficulty": "medium",
+      "question": "A pure-breeding tall pea plant (TT) is crossed with a dwarf plant (tt). What proportion of the F1 offspring will be tall?",
+      "options": {
+        "A": "25%",
+        "B": "50%",
+        "C": "75%",
+        "D": "100%"
+      },
+      "answer": "D",
+      "explanation": "All offspring receive T from the tall parent and t from the dwarf parent, producing Tt genotypes. All are tall."
+    },
+    {
+      "id": "bio-036",
+      "topic": "Basic Genetics — Mendelian Inheritance",
+      "difficulty": "medium",
+      "question": "Which of the following crosses is known as a test cross?",
+      "options": {
+        "A": "Crossing an organism with a homozygous dominant organism",
+        "B": "Crossing an organism with a homozygous recessive organism",
+        "C": "Crossing two homozygous dominant organisms",
+        "D": "Crossing two organisms of different species"
+      },
+      "answer": "B",
+      "explanation": "A test cross involves crossing an individual with a dominant phenotype but unknown genotype with a homozygous recessive individual."
+    },
+    {
+      "id": "bio-037",
+      "topic": "Basic Genetics — Variation",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of continuous variation in humans?",
+      "options": {
+        "A": "Blood group",
+        "B": "Ability to roll the tongue",
+        "C": "Body height",
+        "D": "Sex"
+      },
+      "answer": "C",
+      "explanation": "Body height shows a continuous range of values and is influenced by several genes and environmental factors."
+    },
+    {
+      "id": "bio-038",
+      "topic": "Basic Genetics — Variation",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of discontinuous variation?",
+      "options": {
+        "A": "Body weight",
+        "B": "Body height",
+        "C": "Skin colour",
+        "D": "ABO blood group"
+      },
+      "answer": "D",
+      "explanation": "ABO blood groups fall into distinct categories: A, B, AB and O."
+    },
+    {
+      "id": "bio-039",
+      "topic": "Basic Genetics — Chromosomes",
+      "difficulty": "medium",
+      "question": "How many chromosomes are normally found in a human somatic cell?",
+      "options": {
+        "A": "23",
+        "B": "44",
+        "C": "46",
+        "D": "48"
+      },
+      "answer": "C",
+      "explanation": "Human somatic cells normally contain 46 chromosomes arranged in 23 pairs."
+    },
+    {
+      "id": "bio-040",
+      "topic": "Basic Genetics — Sex Determination",
+      "difficulty": "medium",
+      "question": "Which combination of sex chromosomes is normally found in a human female?",
+      "options": {
+        "A": "XY",
+        "B": "XX",
+        "C": "YY",
+        "D": "XO"
+      },
+      "answer": "B",
+      "explanation": "A typical human female has two X chromosomes (XX), while a typical human male has XY."
+    }
+  ]
+}

@@ -1,0 +1,847 @@
+
+{
+  "bankTitle": "Hezzgod Apex Academy — Use of English",
+  "version": 3,
+  "questions": [
+    {
+      "id": "eng-001",
+      "topic": "Vocabulary — Synonyms",
+      "difficulty": "medium",
+      "question": "Choose the word nearest in meaning to 'abundant'.",
+      "options": {
+        "A": "Scarce",
+        "B": "Plentiful",
+        "C": "Insufficient",
+        "D": "Limited"
+      },
+      "answer": "B",
+      "explanation": "Abundant means existing in large quantities; plentiful is its closest synonym."
+    },
+    {
+      "id": "eng-002",
+      "topic": "Vocabulary — Antonyms",
+      "difficulty": "medium",
+      "question": "Choose the word opposite in meaning to 'reluctant'.",
+      "options": {
+        "A": "Unwilling",
+        "B": "Hesitant",
+        "C": "Eager",
+        "D": "Doubtful"
+      },
+      "answer": "C",
+      "explanation": "Reluctant means unwilling or hesitant, while eager means enthusiastic or willing."
+    },
+    {
+      "id": "eng-003",
+      "topic": "Grammar — Concord",
+      "difficulty": "hard",
+      "question": "Each of the candidates ______ expected to submit the assignment before Friday.",
+      "options": {
+        "A": "Are",
+        "B": "Were",
+        "C": "Is",
+        "D": "Have"
+      },
+      "answer": "C",
+      "explanation": "The pronoun 'each' is singular and takes the singular verb 'is'."
+    },
+    {
+      "id": "eng-004",
+      "topic": "Vocabulary — Word Meaning",
+      "difficulty": "medium",
+      "question": "The manager's decision was described as 'arbitrary'. This means that it was ______.",
+      "options": {
+        "A": "Based on established laws",
+        "B": "Made without a reasonable system or principle",
+        "C": "Carefully investigated",
+        "D": "Accepted by everyone"
+      },
+      "answer": "B",
+      "explanation": "An arbitrary decision is made according to personal preference rather than a consistent rule or reason."
+    },
+    {
+      "id": "eng-005",
+      "topic": "Grammar — Prepositions",
+      "difficulty": "medium",
+      "question": "The lecturer insisted ______ seeing the original documents.",
+      "options": {
+        "A": "At",
+        "B": "On",
+        "C": "For",
+        "D": "With"
+      },
+      "answer": "B",
+      "explanation": "The correct expression is 'insist on' something or doing something."
+    },
+    {
+      "id": "eng-006",
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "If someone says, 'I am all ears', the person means that he or she is ______.",
+      "options": {
+        "A": "Very angry",
+        "B": "Ready to listen attentively",
+        "C": "Unable to hear",
+        "D": "Completely confused"
+      },
+      "answer": "B",
+      "explanation": "The expression 'all ears' means being very attentive and ready to listen."
+    },
+    {
+      "id": "eng-007",
+      "topic": "Grammar — Conditional Sentences",
+      "difficulty": "hard",
+      "question": "Unless you work harder, you ______ the examination.",
+      "options": {
+        "A": "Would pass",
+        "B": "Will not pass",
+        "C": "Would have passed",
+        "D": "Passed"
+      },
+      "answer": "B",
+      "explanation": "'Unless' means 'if not'. The sentence expresses a likely future consequence, so 'will not pass' is appropriate."
+    },
+    {
+      "id": "eng-008",
+      "topic": "Vocabulary — Synonyms",
+      "difficulty": "medium",
+      "question": "Choose the word nearest in meaning to 'obsolete'.",
+      "options": {
+        "A": "Modern",
+        "B": "Useful",
+        "C": "Outdated",
+        "D": "Popular"
+      },
+      "answer": "C",
+      "explanation": "Obsolete describes something that is no longer in use because it is outdated."
+    },
+    {
+      "id": "eng-009",
+      "topic": "Grammar — Sentence Structure",
+      "difficulty": "hard",
+      "question": "Scarcely had the visitors arrived ______ the rain began.",
+      "options": {
+        "A": "Than",
+        "B": "When",
+        "C": "While",
+        "D": "Then"
+      },
+      "answer": "B",
+      "explanation": "The standard construction is 'scarcely...when'."
+    },
+    {
+      "id": "eng-010",
+      "topic": "Vocabulary — Antonyms",
+      "difficulty": "medium",
+      "question": "Choose the word opposite in meaning to 'transparent' as used to describe a person's intentions.",
+      "options": {
+        "A": "Honest",
+        "B": "Clear",
+        "C": "Deceptive",
+        "D": "Open"
+      },
+      "answer": "C",
+      "explanation": "Transparent intentions are open and easy to understand; deceptive intentions are misleading or concealed."
+    },
+    {
+      "id": "eng-011",
+      "topic": "Grammar — Concord",
+      "difficulty": "hard",
+      "question": "Neither the principal nor the teachers ______ present at the meeting.",
+      "options": {
+        "A": "Was",
+        "B": "Were",
+        "C": "Is",
+        "D": "Has"
+      },
+      "answer": "B",
+      "explanation": "With 'neither...nor', the verb agrees with the nearer subject. 'Teachers' is plural, so 'were' is correct."
+    },
+    {
+      "id": "eng-012",
+      "topic": "Grammar — Conditional Sentences",
+      "difficulty": "hard",
+      "question": "If I had known about the examination, I ______ earlier.",
+      "options": {
+        "A": "Will prepare",
+        "B": "Would prepare",
+        "C": "Would have prepared",
+        "D": "Prepared"
+      },
+      "answer": "C",
+      "explanation": "This is a third conditional sentence. The correct structure is 'if + past perfect' followed by 'would have + past participle'."
+    },
+    {
+      "id": "eng-013",
+      "topic": "Grammar — Prepositions",
+      "difficulty": "medium",
+      "question": "The students were accused ______ cheating during the examination.",
+      "options": {
+        "A": "For",
+        "B": "With",
+        "C": "Of",
+        "D": "On"
+      },
+      "answer": "C",
+      "explanation": "The correct expression is 'accused of'."
+    },
+    {
+      "id": "eng-014",
+      "topic": "Grammar — Concord",
+      "difficulty": "medium",
+      "question": "The man, together with his children, ______ travelling tomorrow.",
+      "options": {
+        "A": "Are",
+        "B": "Were",
+        "C": "Is",
+        "D": "Have"
+      },
+      "answer": "C",
+      "explanation": "The main subject is 'the man'. The phrase 'together with his children' does not change the singular subject."
+    },
+    {
+      "id": "eng-015",
+      "topic": "Grammar — Sentence Structure",
+      "difficulty": "hard",
+      "question": "No sooner had the teacher entered the classroom ______ the students became silent.",
+      "options": {
+        "A": "When",
+        "B": "Than",
+        "C": "Then",
+        "D": "While"
+      },
+      "answer": "B",
+      "explanation": "The standard construction is 'no sooner...than'."
+    },
+    {
+      "id": "eng-016",
+      "topic": "Grammar — Pronouns",
+      "difficulty": "medium",
+      "question": "The committee has submitted ______ report.",
+      "options": {
+        "A": "Their",
+        "B": "His",
+        "C": "Its",
+        "D": "Them"
+      },
+      "answer": "C",
+      "explanation": "A committee treated as a single body takes the singular possessive pronoun 'its'."
+    },
+    {
+      "id": "eng-017",
+      "topic": "Grammar — Concord",
+      "difficulty": "hard",
+      "question": "She is one of the best students who ______ always punctual.",
+      "options": {
+        "A": "Is",
+        "B": "Are",
+        "C": "Was",
+        "D": "Has"
+      },
+      "answer": "B",
+      "explanation": "The relative pronoun 'who' refers to 'students', which is plural; therefore, 'are' is correct."
+    },
+    {
+      "id": "eng-018",
+      "topic": "Grammar — Verb Forms",
+      "difficulty": "medium",
+      "question": "The accused denied ______ the stolen money.",
+      "options": {
+        "A": "To take",
+        "B": "Taking",
+        "C": "Take",
+        "D": "Took"
+      },
+      "answer": "B",
+      "explanation": "The verb 'deny' is followed by a gerund, so 'taking' is correct."
+    },
+    {
+      "id": "eng-019",
+      "topic": "Grammar — Concord",
+      "difficulty": "easy",
+      "question": "The news ______ shocking to everyone.",
+      "options": {
+        "A": "Were",
+        "B": "Are",
+        "C": "Was",
+        "D": "Have"
+      },
+      "answer": "C",
+      "explanation": "'News' is an uncountable singular noun and takes a singular verb."
+    },
+    {
+      "id": "eng-020",
+      "topic": "Grammar — Prepositions",
+      "difficulty": "easy",
+      "question": "I prefer reading novels ______ watching television.",
+      "options": {
+        "A": "Than",
+        "B": "To",
+        "C": "From",
+        "D": "Over"
+      },
+      "answer": "B",
+      "explanation": "The standard construction is 'prefer one activity to another'."
+    },
+    {
+      "id": "eng-021",
+      "topic": "Vocabulary — Antonyms",
+      "difficulty": "easy",
+      "question": "The opposite of generous is ______.",
+      "options": {
+        "A": "Kind",
+        "B": "Selfish",
+        "C": "Friendly",
+        "D": "Helpful"
+      },
+      "answer": "B",
+      "explanation": "A selfish person is unwilling to give or share, which contrasts with being generous."
+    },
+    {
+      "id": "eng-022",
+      "topic": "Vocabulary — Synonyms",
+      "difficulty": "medium",
+      "question": "Choose the word nearest in meaning to 'meticulous'.",
+      "options": {
+        "A": "Careless",
+        "B": "Hasty",
+        "C": "Thorough",
+        "D": "Confused"
+      },
+      "answer": "C",
+      "explanation": "Meticulous means showing great attention to detail; thorough is the nearest option."
+    },
+    {
+      "id": "eng-023",
+      "topic": "Idioms and Expressions",
+      "difficulty": "easy",
+      "question": "The expression 'to spill the beans' means to ______.",
+      "options": {
+        "A": "Waste food",
+        "B": "Reveal a secret",
+        "C": "Cause trouble",
+        "D": "Tell a lie"
+      },
+      "answer": "B",
+      "explanation": "To spill the beans means to disclose secret or private information."
+    },
+    {
+      "id": "eng-024",
+      "topic": "Grammar — Word Forms",
+      "difficulty": "easy",
+      "question": "The principal advised the students to take their studies ______.",
+      "options": {
+        "A": "Seriously",
+        "B": "Serious",
+        "C": "Seriousness",
+        "D": "More serious"
+      },
+      "answer": "A",
+      "explanation": "The adverb 'seriously' modifies the verb phrase 'take their studies'."
+    },
+    {
+      "id": "eng-025",
+      "topic": "Grammar — Question Tags",
+      "difficulty": "medium",
+      "question": "The old man is too weak to walk, ______?",
+      "options": {
+        "A": "Isn't he",
+        "B": "Is he",
+        "C": "Doesn't he",
+        "D": "Wasn't he"
+      },
+      "answer": "A",
+      "explanation": "A positive statement normally takes a negative question tag. The auxiliary 'is' is retained."
+    },
+    {
+      "id": "eng-026",
+      "topic": "Grammar — Prepositions",
+      "difficulty": "easy",
+      "question": "The woman has been living here ______ 2015.",
+      "options": {
+        "A": "For",
+        "B": "Since",
+        "C": "From",
+        "D": "During"
+      },
+      "answer": "B",
+      "explanation": "'Since' is used with a specific starting point in time."
+    },
+    {
+      "id": "eng-027",
+      "topic": "Grammar — Conditional Sentences",
+      "difficulty": "hard",
+      "question": "Had I known you were coming, I ______ dinner.",
+      "options": {
+        "A": "Prepare",
+        "B": "Will prepare",
+        "C": "Would have prepared",
+        "D": "Prepared"
+      },
+      "answer": "C",
+      "explanation": "This is an inverted third conditional. 'Had I known' is equivalent to 'If I had known'."
+    },
+    {
+      "id": "eng-028",
+      "topic": "Grammar — Prepositions",
+      "difficulty": "medium",
+      "question": "The students were asked to refrain ______ making noise.",
+      "options": {
+        "A": "At",
+        "B": "With",
+        "C": "From",
+        "D": "Against"
+      },
+      "answer": "C",
+      "explanation": "The correct expression is 'refrain from doing something'."
+    },
+    {
+      "id": "eng-029",
+      "topic": "Vocabulary — Antonyms",
+      "difficulty": "easy",
+      "question": "Choose the word opposite in meaning to 'hostile'.",
+      "options": {
+        "A": "Aggressive",
+        "B": "Friendly",
+        "C": "Violent",
+        "D": "Unkind"
+      },
+      "answer": "B",
+      "explanation": "Hostile means unfriendly or antagonistic; friendly is its opposite."
+    },
+    {
+      "id": "eng-030",
+      "topic": "Idioms and Expressions",
+      "difficulty": "medium",
+      "question": "The expression 'a blessing in disguise' means ______.",
+      "options": {
+        "A": "An obvious misfortune",
+        "B": "Something that appears bad but turns out good",
+        "C": "An unexpected punishment",
+        "D": "A serious disappointment"
+      },
+      "answer": "B",
+      "explanation": "A blessing in disguise is something that initially seems unfortunate but eventually produces a good outcome."
+    },
+    {
+      "id": "eng-031",
+      "topic": "Phonetics — Vowel Sounds",
+      "difficulty": "medium",
+      "question": "Which of the following words has the same vowel sound as the vowel in 'seat'?",
+      "options": {
+        "A": "Sit",
+        "B": "Set",
+        "C": "Beat",
+        "D": "Sat"
+      },
+      "answer": "C",
+      "explanation": "'Seat' and 'beat' contain the long vowel sound /iː/."
+    },
+    {
+      "id": "eng-032",
+      "topic": "Phonetics — Consonant Sounds",
+      "difficulty": "easy",
+      "question": "Which word contains the /ʃ/ sound?",
+      "options": {
+        "A": "Chair",
+        "B": "Ship",
+        "C": "Cheap",
+        "D": "Judge"
+      },
+      "answer": "B",
+      "explanation": "The word 'ship' begins with the voiceless postalveolar fricative /ʃ/."
+    },
+    {
+      "id": "eng-033",
+      "topic": "Phonetics — Silent Letters",
+      "difficulty": "easy",
+      "question": "Which of the following words has a silent letter?",
+      "options": {
+        "A": "Knife",
+        "B": "King",
+        "C": "Keep",
+        "D": "Kite"
+      },
+      "answer": "A",
+      "explanation": "The letter 'k' is silent in the word 'knife'."
+    },
+    {
+      "id": "eng-034",
+      "topic": "Phonetics — Word Stress",
+      "difficulty": "medium",
+      "question": "The word 'photograph' has its primary stress on the ______ syllable.",
+      "options": {
+        "A": "First",
+        "B": "Second",
+        "C": "Third",
+        "D": "Fourth"
+      },
+      "answer": "A",
+      "explanation": "The primary stress in 'photograph' falls on the first syllable: PHO-to-graph."
+    },
+    {
+      "id": "eng-035",
+      "topic": "Phonetics — Rhyming Words",
+      "difficulty": "medium",
+      "question": "Which word rhymes with 'though'?",
+      "options": {
+        "A": "Through",
+        "B": "Cow",
+        "C": "Now",
+        "D": "Rough"
+      },
+      "answer": "A",
+      "explanation": "The supplied answer identifies 'through'. However, 'though' and 'through' do not rhyme in standard English pronunciation."
+    },
+    {
+      "id": "eng-036",
+      "topic": "Phonetics — Diphthongs",
+      "difficulty": "medium",
+      "question": "Which of the following words contains the diphthong /eɪ/?",
+      "options": {
+        "A": "Boy",
+        "B": "Day",
+        "C": "Book",
+        "D": "Put"
+      },
+      "answer": "B",
+      "explanation": "The vowel sound in 'day' is the diphthong /eɪ/."
+    },
+    {
+      "id": "eng-037",
+      "topic": "Phonetics — Vowel Sounds",
+      "difficulty": "medium",
+      "question": "Which word has a different vowel sound from the others?",
+      "options": {
+        "A": "Food",
+        "B": "Moon",
+        "C": "Good",
+        "D": "Soon"
+      },
+      "answer": "C",
+      "explanation": "'Good' contains the short vowel /ʊ/, while the other words contain the long vowel /uː/."
+    },
+    {
+      "id": "eng-038",
+      "topic": "Phonetics — Consonant Sounds",
+      "difficulty": "medium",
+      "question": "The final sound in the word 'bags' is ______.",
+      "options": {
+        "A": "/s/",
+        "B": "/z/",
+        "C": "/ʃ/",
+        "D": "/t/"
+      },
+      "answer": "B",
+      "explanation": "The plural ending in 'bags' is pronounced /z/ because it follows the voiced consonant /g/."
+    },
+    {
+      "id": "eng-039",
+      "topic": "Phonetics — Word Stress",
+      "difficulty": "medium",
+      "question": "Which of the following words has its stress on the second syllable?",
+      "options": {
+        "A": "TAble",
+        "B": "DOCtor",
+        "C": "aBOUT",
+        "D": "WINdow"
+      },
+      "answer": "C",
+      "explanation": "The second syllable of 'about' carries the primary stress."
+    },
+    {
+      "id": "eng-040",
+      "topic": "Phonetics — Consonant Sounds",
+      "difficulty": "easy",
+      "question": "Which word contains the /θ/ sound?",
+      "options": {
+        "A": "Then",
+        "B": "Thin",
+        "C": "This",
+        "D": "Those"
+      },
+      "answer": "B",
+      "explanation": "'Thin' begins with the voiceless dental fricative /θ/. The other words begin with /ð/."
+    },
+    {
+      "id": "eng-041",
+      "topic": "Phonetics — Voiced and Voiceless Sounds",
+      "difficulty": "medium",
+      "question": "Which of the following is a voiced consonant?",
+      "options": {
+        "A": "/p/",
+        "B": "/t/",
+        "C": "/k/",
+        "D": "/b/"
+      },
+      "answer": "D",
+      "explanation": "/b/ is voiced because the vocal cords vibrate during its production. /p/, /t/ and /k/ are voiceless."
+    },
+    {
+      "id": "eng-042",
+      "topic": "Phonetics — Initial Consonant Sounds",
+      "difficulty": "medium",
+      "question": "Which word has a different initial consonant sound?",
+      "options": {
+        "A": "Phone",
+        "B": "Photo",
+        "C": "Physics",
+        "D": "Pin"
+      },
+      "answer": "D",
+      "explanation": "'Phone', 'photo' and 'physics' begin with /f/, while 'pin' begins with /p/."
+    },
+    {
+      "id": "eng-043",
+      "topic": "Phonetics — Word Stress",
+      "difficulty": "medium",
+      "question": "The word 'record' functions as a noun when the stress is on the ______ syllable.",
+      "options": {
+        "A": "First",
+        "B": "Second",
+        "C": "Third",
+        "D": "Fourth"
+      },
+      "answer": "A",
+      "explanation": "When used as a noun, 'record' is stressed on the first syllable: RE-cord. As a verb, the stress is usually on the second syllable."
+    },
+    {
+      "id": "eng-044",
+      "topic": "Phonetics — Triphthongs",
+      "difficulty": "hard",
+      "question": "Which of the following words contains a triphthong?",
+      "options": {
+        "A": "Fire",
+        "B": "Sit",
+        "C": "Pen",
+        "D": "Dog"
+      },
+      "answer": "A",
+      "explanation": "'Fire' can be pronounced with a triphthong sequence in English phonetic analysis."
+    },
+    {
+      "id": "eng-045",
+      "topic": "Phonetics — Final Sounds",
+      "difficulty": "medium",
+      "question": "Which word has the same final sound as 'laugh'?",
+      "options": {
+        "A": "Though",
+        "B": "Enough",
+        "C": "Through",
+        "D": "Plough"
+      },
+      "answer": "B",
+      "explanation": "'Laugh' and 'enough' both end with the /f/ sound."
+    },
+    {
+      "id": "eng-046",
+      "topic": "Wounds to Wings — Characters",
+      "difficulty": "medium",
+      "question": "Who is the protagonist and first-person narrator of 'Wounds to Wings'?",
+      "options": {
+        "A": "Samuel Adekoya",
+        "B": "Ade Deji",
+        "C": "David Deji",
+        "D": "Mr Deji"
+      },
+      "answer": "B",
+      "explanation": "Ade Deji is identified as the protagonist and first-person narrator in the supplied novel questions."
+    },
+    {
+      "id": "eng-047",
+      "topic": "Wounds to Wings — Character Development",
+      "difficulty": "medium",
+      "question": "What career does Ade aspire to pursue?",
+      "options": {
+        "A": "Medical doctor specialising in eye care",
+        "B": "Lawyer",
+        "C": "Engineer",
+        "D": "Pharmacist"
+      },
+      "answer": "A",
+      "explanation": "Ade aspires to become a medical doctor specialising in eye care."
+    },
+    {
+      "id": "eng-048",
+      "topic": "Wounds to Wings — Plot",
+      "difficulty": "medium",
+      "question": "Which major event significantly changes Ade's life and introduces him to hardship?",
+      "options": {
+        "A": "His father's death",
+        "B": "His admission into university",
+        "C": "His marriage",
+        "D": "His relocation abroad"
+      },
+      "answer": "A",
+      "explanation": "The death of Ade's father is identified as a major turning point in his life."
+    },
+    {
+      "id": "eng-049",
+      "topic": "Wounds to Wings — Narrative Technique",
+      "difficulty": "medium",
+      "question": "Which narrative technique is predominantly employed in the novel?",
+      "options": {
+        "A": "Third-person omniscient narration",
+        "B": "First-person narration",
+        "C": "Second-person narration",
+        "D": "Dramatic narration"
+      },
+      "answer": "B",
+      "explanation": "The novel is predominantly narrated in the first person."
+    },
+    {
+      "id": "eng-050",
+      "topic": "Wounds to Wings — Themes",
+      "difficulty": "medium",
+      "question": "Which of the following best captures the central message of the novel?",
+      "options": {
+        "A": "Wealth is the only measure of success.",
+        "B": "Revenge is the best response to injustice.",
+        "C": "Adversity can become a stepping stone to personal growth and achievement.",
+        "D": "Education is unnecessary for success."
+      },
+      "answer": "C",
+      "explanation": "The supplied question identifies resilience and personal growth through adversity as the central message."
+    },
+    {
+      "id": "eng-051",
+      "topic": "Idioms and Expressions",
+      "difficulty": "medium",
+      "question": "When the principal said that the student was a 'black sheep', he meant that the student was ______.",
+      "options": {
+        "A": "Very intelligent",
+        "B": "A disgrace to the group",
+        "C": "Extremely hardworking",
+        "D": "Well respected"
+      },
+      "answer": "B",
+      "explanation": "A black sheep is a person regarded as bringing shame or discredit to a group."
+    },
+    {
+      "id": "eng-052",
+      "topic": "Idioms and Expressions",
+      "difficulty": "easy",
+      "question": "The politician promised to 'turn over a new leaf'. This means that he intended to ______.",
+      "options": {
+        "A": "Change for the better",
+        "B": "Travel abroad",
+        "C": "Establish a business",
+        "D": "Resign from office"
+      },
+      "answer": "A",
+      "explanation": "To turn over a new leaf means to change one's behaviour and begin acting better."
+    },
+    {
+      "id": "eng-053",
+      "topic": "Idioms and Expressions",
+      "difficulty": "easy",
+      "question": "The manager asked the workers to 'get to the point'. This means they should ______.",
+      "options": {
+        "A": "Speak loudly",
+        "B": "Avoid the issue",
+        "C": "Speak directly about the main issue",
+        "D": "Provide unnecessary details"
+      },
+      "answer": "C",
+      "explanation": "To get to the point means to speak directly about the main subject without unnecessary details."
+    },
+    {
+      "id": "eng-054",
+      "topic": "Idioms and Expressions",
+      "difficulty": "easy",
+      "question": "The expression 'to bury the hatchet' means to ______.",
+      "options": {
+        "A": "Start a fight",
+        "B": "Make peace",
+        "C": "Hide a weapon",
+        "D": "Cause confusion"
+      },
+      "answer": "B",
+      "explanation": "To bury the hatchet means to end an argument or disagreement and make peace."
+    },
+    {
+      "id": "eng-055",
+      "topic": "Idioms and Expressions",
+      "difficulty": "easy",
+      "question": "When someone says that a task is 'a piece of cake', it means the task is ______.",
+      "options": {
+        "A": "Expensive",
+        "B": "Difficult",
+        "C": "Easy",
+        "D": "Impossible"
+      },
+      "answer": "C",
+      "explanation": "A piece of cake is an idiom meaning something that is very easy to do."
+    },
+    {
+      "id": "eng-056",
+      "topic": "Idioms and Expressions",
+      "difficulty": "medium",
+      "question": "The chairman's decision was described as 'the last straw'. This means it was ______.",
+      "options": {
+        "A": "The final irritation that made a situation unbearable",
+        "B": "The beginning of a new relationship",
+        "C": "An excellent opportunity",
+        "D": "An unexpected reward"
+      },
+      "answer": "A",
+      "explanation": "The last straw is the final unpleasant event that makes a difficult situation impossible to tolerate."
+    },
+    {
+      "id": "eng-057",
+      "topic": "Idioms and Expressions",
+      "difficulty": "easy",
+      "question": "The expression 'to beat about the bush' means to ______.",
+      "options": {
+        "A": "Speak directly",
+        "B": "Avoid coming to the main point",
+        "C": "Speak with confidence",
+        "D": "Discuss an important issue"
+      },
+      "answer": "B",
+      "explanation": "To beat about the bush means to avoid discussing the main point directly."
+    },
+    {
+      "id": "eng-058",
+      "topic": "Idioms and Expressions",
+      "difficulty": "easy",
+      "question": "When a person is said to be 'in hot water', the person is ______.",
+      "options": {
+        "A": "Swimming",
+        "B": "In trouble",
+        "C": "Enjoying himself",
+        "D": "Feeling relaxed"
+      },
+      "answer": "B",
+      "explanation": "To be in hot water means to be in difficulty or trouble."
+    },
+    {
+      "id": "eng-059",
+      "topic": "Idioms and Expressions",
+      "difficulty": "easy",
+      "question": "The expression 'to keep an eye on someone' means to ______.",
+      "options": {
+        "A": "Watch the person carefully",
+        "B": "Ignore the person",
+        "C": "Insult the person",
+        "D": "Avoid the person"
+      },
+      "answer": "A",
+      "explanation": "To keep an eye on someone means to watch or observe that person carefully."
+    },
+    {
+      "id": "eng-060",
+      "topic": "Idioms and Expressions",
+      "difficulty": "easy",
+      "question": "The statement 'He kicked the bucket' means that he ______.",
+      "options": {
+        "A": "Became angry",
+        "B": "Travelled abroad",
+        "C": "Died",
+        "D": "Fell down"
+      },
+      "answer": "C",
+      "explanation": "'Kicked the bucket' is an informal idiom meaning 'died'."
+    }
+  ]
+}

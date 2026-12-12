@@ -1,0 +1,1522 @@
+/* =========================================
+   HEZZGOD APEX ACADEMY
+   MAIN STYLESHEET
+========================================= */
+
+
+/* =========================================
+   VARIABLES
+========================================= */
+
+:root {
+
+    --navy: #06163f;
+
+    --navy-2: #0a245d;
+
+    --blue: #123e91;
+
+    --gold: #f5bf32;
+
+    --gold-light: #ffd968;
+
+    --white: #f8fbff;
+
+    --muted: #aab8d6;
+
+    --glass: rgba(4, 18, 53, 0.78);
+
+    --border: rgba(245, 191, 50, 0.35);
+
+}
+
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+
+    box-sizing: border-box;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+
+body {
+
+    font-family:
+        'Montserrat',
+        Arial,
+        sans-serif;
+
+    color: var(--white);
+
+    background: var(--navy);
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+}
+
+
+
+a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+
+
+button {
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+}
+
+
+
+/* =========================================
+   WEBSITE BACKGROUND
+========================================= */
+
+.site-bg {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -2;
+
+    background:
+
+        linear-gradient(
+            rgba(3, 14, 40, 0.91),
+            rgba(3, 14, 40, 0.97)
+        ),
+
+        url("logo.jpg")
+
+        center / cover
+
+        no-repeat;
+
+    filter: saturate(0.85);
+
+}
+
+
+
+.site-bg::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(24, 72, 160, 0.35),
+            transparent 42%
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(2, 10, 30, 0.15),
+            rgba(2, 10, 30, 0.4)
+        );
+
+}
+
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.topbar {
+
+    width:
+        min(1200px, calc(100% - 32px));
+
+    margin:
+        18px auto 0;
+
+    min-height: 76px;
+
+    padding: 10px 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    background:
+        rgba(3, 15, 43, 0.82);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 18px;
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 18px 60px rgba(0,0,0,.28);
+
+}
+
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+
+.brand img {
+
+    width: 50px;
+
+    height: 50px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 2px solid var(--gold);
+
+}
+
+
+
+.brand-name,
+.brand-sub {
+
+    display: block;
+
+}
+
+
+
+.brand-name {
+
+    font-size: 14px;
+
+    font-weight: 900;
+
+    letter-spacing: 1.2px;
+
+}
+
+
+
+.brand-sub {
+
+    color: var(--gold);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 4px;
+
+    margin-top: 2px;
+
+}
+
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+
+}
+
+
+
+nav a {
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    color: #dce6fb;
+
+    transition: .2s ease;
+
+}
+
+
+
+nav a:hover {
+
+    color: var(--gold);
+
+}
+
+
+
+.menu-btn {
+
+    display: none;
+
+    color: white;
+
+    background: transparent;
+
+    border: 0;
+
+    font-size: 24px;
+
+}
+
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+
+    width:
+        min(1050px, calc(100% - 32px));
+
+    margin: 0 auto;
+
+    padding:
+        105px 0 85px;
+
+    text-align: center;
+
+}
+
+
+
+.hero-badge {
+
+    display: inline-block;
+
+    padding: 9px 15px;
+
+    border:
+        1px solid rgba(245, 191, 50, .45);
+
+    background:
+        rgba(7, 27, 77, .65);
+
+    border-radius: 999px;
+
+    color: var(--gold-light);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+.hero h1 {
+
+    font-size:
+        clamp(38px, 8vw, 82px);
+
+    line-height: .94;
+
+    font-weight: 900;
+
+    letter-spacing: -3px;
+
+    text-shadow:
+        0 10px 50px rgba(0,0,0,.45);
+
+}
+
+
+
+.hero h1 span {
+
+    color: var(--gold);
+
+}
+
+
+
+.hero p {
+
+    max-width: 700px;
+
+    margin: 24px auto 30px;
+
+    color: #c5d0e7;
+
+    line-height: 1.8;
+
+    font-size: 14px;
+
+}
+
+
+
+.hero-actions {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+}
+
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 48px;
+
+    padding: 0 22px;
+
+    border-radius: 10px;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 1.3px;
+
+    border:
+        1px solid var(--border);
+
+    transition:
+        transform .2s,
+        box-shadow .2s,
+        background .2s;
+
+}
+
+
+
+.btn:hover {
+
+    transform: translateY(-2px);
+
+}
+
+
+
+.btn.primary {
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7c63d,
+            #d99512
+        );
+
+    color: #07183f;
+
+    border-color: #ffd968;
+
+    box-shadow:
+        0 12px 35px
+        rgba(245, 191, 50, .2);
+
+}
+
+
+
+.btn.secondary {
+
+    background:
+        rgba(7, 27, 77, .55);
+
+    color: white;
+
+}
+
+
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.section {
+
+    width:
+        min(1200px, calc(100% - 32px));
+
+    margin: 0 auto;
+
+    padding:
+        30px 0 85px;
+
+}
+
+
+
+.section-heading {
+
+    display: flex;
+
+    align-items: end;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+.eyebrow {
+
+    color: var(--gold);
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+
+}
+
+
+
+.section-heading h2,
+.about h2,
+.cta h2 {
+
+    font-size:
+        clamp(27px, 5vw, 44px);
+
+    line-height: 1;
+
+    letter-spacing: -1.5px;
+
+}
+
+
+
+.live-dot {
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 1.5px;
+
+    color: #8ff0a5;
+
+    white-space: nowrap;
+
+}
+
+
+
+/* =========================================
+   EXAM GRID
+========================================= */
+
+.exam-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+}
+
+
+
+/* =========================================
+   EXAM CARDS
+========================================= */
+
+.exam-card {
+
+    position: relative;
+
+    min-height: 390px;
+
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    border:
+        1px solid
+        rgba(245, 191, 50, .28);
+
+    background-color: #071b4d;
+
+    background-size: cover;
+
+    background-position: center;
+
+    isolation: isolate;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.25);
+
+    transition:
+        transform .3s ease,
+        border-color .3s ease;
+
+}
+
+
+
+/*
+   CARD BACKGROUND IMAGES
+
+   Put these files inside:
+
+   assets/medical-bg.jpg
+   assets/engineering-bg.jpg
+   assets/novel-bg.jpg
+*/
+
+
+
+.medical-card {
+
+    background-image:
+
+        linear-gradient(
+            180deg,
+            rgba(4,18,53,.35),
+            rgba(3,13,37,.96)
+        ),
+
+        url("medical-bg.png");
+
+}
+
+
+
+.engineering-card {
+
+    background-image:
+
+        linear-gradient(
+            180deg,
+            rgba(4,18,53,.35),
+            rgba(3,13,37,.96)
+        ),
+
+        url("engineering-bg.png");
+
+}
+
+
+
+.novel-card {
+
+    background-image:
+
+        linear-gradient(
+            180deg,
+            rgba(4,18,53,.35),
+            rgba(3,13,37,.96)
+        ),
+
+        url("novel.png");
+
+}
+
+
+
+.exam-card:hover {
+
+    transform: translateY(-7px);
+
+    border-color:
+        rgba(245, 191, 50, .75);
+
+}
+
+
+
+.card-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(6, 24, 66, .25),
+            rgba(1, 7, 25, .55)
+        );
+
+}
+
+
+
+.card-content {
+
+    position: relative;
+
+    height: 100%;
+
+    min-height: 390px;
+
+    padding: 27px;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+
+/* =========================================
+   CARD TAG
+========================================= */
+
+.tag {
+
+    align-self: flex-start;
+
+    padding: 7px 10px;
+
+    border:
+        1px solid
+        rgba(245, 191, 50, .5);
+
+    border-radius: 999px;
+
+    background:
+        rgba(3, 14, 40, .65);
+
+    color: var(--gold-light);
+
+    font-size: 8px;
+
+    font-weight: 900;
+
+    letter-spacing: 1.4px;
+
+}
+
+
+
+/* =========================================
+   CARD ICON
+========================================= */
+
+.card-icon {
+
+    font-size: 38px;
+
+    margin-top: 45px;
+
+    filter:
+        drop-shadow(
+            0 8px 18px rgba(0,0,0,.4)
+        );
+
+}
+
+
+
+/* =========================================
+   CARD TEXT
+========================================= */
+
+.card-content h3 {
+
+    font-size: 22px;
+
+    line-height: 1.12;
+
+    margin: 8px 0 12px;
+
+}
+
+
+
+.card-content p {
+
+    color: #c2cde4;
+
+    font-size: 11px;
+
+    line-height: 1.75;
+
+    max-width: 330px;
+
+}
+
+
+
+/* =========================================
+   CARD BOTTOM
+========================================= */
+
+.card-bottom {
+
+    margin-top: auto;
+
+    padding-top: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+}
+
+
+
+.card-bottom span {
+
+    font-size: 8px;
+
+    font-weight: 900;
+
+    letter-spacing: 1.5px;
+
+    color: #9eacc9;
+
+}
+
+
+
+.card-btn {
+
+    border: 0;
+
+    border-bottom:
+        1px solid var(--gold);
+
+    background: transparent;
+
+    color: var(--gold-light);
+
+    padding: 7px 0;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+/* =========================================
+   STATS
+========================================= */
+
+.stats {
+
+    width:
+        min(1200px, calc(100% - 32px));
+
+    margin:
+        0 auto 80px;
+
+    padding: 22px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    background:
+        rgba(4, 17, 50, .75);
+
+    border:
+        1px solid
+        rgba(245, 191, 50, .2);
+
+    border-radius: 18px;
+
+    backdrop-filter: blur(15px);
+
+}
+
+
+
+.stats div {
+
+    text-align: center;
+
+    padding: 10px;
+
+    border-right:
+        1px solid
+        rgba(255,255,255,.1);
+
+}
+
+
+
+.stats div:last-child {
+
+    border-right: 0;
+
+}
+
+
+
+.stats strong {
+
+    display: block;
+
+    color: var(--gold);
+
+    font-size: 23px;
+
+    font-weight: 900;
+
+}
+
+
+
+.stats span {
+
+    color: #aebbd5;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.about {
+
+    text-align: center;
+
+    max-width: 850px;
+
+}
+
+
+
+.about-text {
+
+    color: #b9c6df;
+
+    max-width: 680px;
+
+    margin: 20px auto 0;
+
+    line-height: 1.9;
+
+    font-size: 13px;
+
+}
+
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.cta {
+
+    width:
+        min(1200px, calc(100% - 32px));
+
+    margin:
+        0 auto 80px;
+
+    padding: 38px;
+
+    border-radius: 24px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(7, 34, 91, .95),
+            rgba(5, 18, 52, .88)
+        );
+
+    border:
+        1px solid
+        rgba(245, 191, 50, .35);
+
+}
+
+
+
+.cta h2 {
+
+    max-width: 650px;
+
+}
+
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    text-align: center;
+
+    padding:
+        45px 20px 55px;
+
+    border-top:
+        1px solid
+        rgba(245,191,50,.15);
+
+    background:
+        rgba(2, 10, 29, .65);
+
+}
+
+
+
+.footer-brand {
+
+    font-size: 13px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+footer p {
+
+    color: var(--gold);
+
+    margin:
+        9px 0 18px;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+}
+
+
+
+footer small {
+
+    color: #71809e;
+
+    font-size: 9px;
+
+}
+
+
+
+/* =========================================
+   ACCESS CODE MODAL
+========================================= */
+
+.modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 20;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        rgba(0, 7, 22, .78);
+
+    backdrop-filter: blur(10px);
+
+}
+
+
+
+.modal.show {
+
+    display: flex;
+
+}
+
+
+
+.modal-box {
+
+    position: relative;
+
+    width:
+        min(470px, 100%);
+
+    padding: 35px;
+
+    border-radius: 22px;
+
+    border:
+        1px solid
+        rgba(245,191,50,.4);
+
+    background: #06173f;
+
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.5);
+
+}
+
+
+
+.modal-box h2 {
+
+    font-size: 25px;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+.modal-box p:not(.eyebrow):not(.code-error) {
+
+    color: #b7c4df;
+
+    line-height: 1.7;
+
+    font-size: 12px;
+
+}
+
+
+
+/* =========================================
+   ACCESS CODE INPUT
+========================================= */
+
+.code-input-wrapper {
+
+    margin-top: 24px;
+
+}
+
+
+
+.code-input-wrapper label {
+
+    display: block;
+
+    color: var(--gold);
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+
+}
+
+
+
+.code-input-wrapper input {
+
+    width: 100%;
+
+    height: 52px;
+
+    padding: 0 15px;
+
+    border:
+        1px solid
+        rgba(245,191,50,.35);
+
+    border-radius: 9px;
+
+    outline: none;
+
+    background:
+        rgba(2, 12, 35, .85);
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    transition:
+        border-color .2s,
+        box-shadow .2s;
+
+}
+
+
+
+.code-input-wrapper input::placeholder {
+
+    color: #637292;
+
+    font-size: 11px;
+
+    letter-spacing: 0;
+
+    text-transform: none;
+
+}
+
+
+
+.code-input-wrapper input:focus {
+
+    border-color:
+        var(--gold);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(245,191,50,.1);
+
+}
+
+
+
+/* =========================================
+   ACCESS CODE ERROR
+========================================= */
+
+.code-error {
+
+    display: none;
+
+    margin-top: 9px;
+
+    color: #ff8585;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+}
+
+
+
+.code-error.show {
+
+    display: block;
+
+}
+
+
+
+/* =========================================
+   MODAL BUTTONS
+========================================= */
+
+.modal-actions {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+}
+
+
+
+.close {
+
+    position: absolute;
+
+    top: 14px;
+
+    right: 18px;
+
+    border: 0;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 28px;
+
+}
+
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+
+    .exam-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .exam-card,
+    .card-content {
+
+        min-height: 350px;
+
+    }
+
+
+    .stats {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .stats div:nth-child(2) {
+
+        border-right: 0;
+
+    }
+
+
+    .stats div {
+
+        border-bottom:
+            1px solid
+            rgba(255,255,255,.1);
+
+    }
+
+
+    .stats div:nth-last-child(-n+2) {
+
+        border-bottom: 0;
+
+    }
+
+
+    .cta {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    nav {
+
+        display: none;
+
+        position: absolute;
+
+        top: 82px;
+
+        left: 16px;
+
+        right: 16px;
+
+        padding: 18px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        background: #06173f;
+
+        border:
+            1px solid var(--border);
+
+        border-radius: 15px;
+
+    }
+
+
+    nav.open {
+
+        display: flex;
+
+    }
+
+
+    .menu-btn {
+
+        display: block;
+
+    }
+
+}
+
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 520px) {
+
+    .hero {
+
+        padding-top: 75px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 43px;
+
+    }
+
+
+    .section-heading {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+
+    .stats {
+
+        grid-template-columns:
+            1fr 1fr;
+
+    }
+
+
+    .card-bottom {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+
+    .modal-actions {
+
+        flex-direction: column;
+
+    }
+
+
+    .modal-actions .btn {
+
+        width: 100%;
+
+    }
+
+}
+
+/* WhatsApp access-code purchase prompt */
+.purchase-access {
+    margin: 22px 0 12px;
+    padding: 16px;
+    border: 1px solid rgba(198, 165, 91, .35);
+    border-radius: 12px;
+    background: rgba(198, 165, 91, .08);
+    text-align: center;
+}
+.purchase-access p { margin: 0 0 7px; font-size: 14px; }
+.purchase-access a { color: var(--gold); font-weight: 800; text-decoration: none; }
+.purchase-access a:hover { text-decoration: underline; }

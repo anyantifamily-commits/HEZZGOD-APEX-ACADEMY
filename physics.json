@@ -1,0 +1,567 @@
+
+{
+  "bankTitle": "JAMB Physics Question Bank",
+  "version": 2,
+  "questions": [
+    {
+      "id": "phy-001",
+      "topic": "Physical Quantities",
+      "difficulty": "easy",
+      "question": "Which of the following is a fundamental physical quantity?",
+      "options": {
+        "A": "Force",
+        "B": "Energy",
+        "C": "Electric current",
+        "D": "Pressure"
+      },
+      "answer": "C",
+      "explanation": "Electric current is one of the seven SI base quantities. Force, energy and pressure are derived quantities."
+    },
+    {
+      "id": "phy-002",
+      "topic": "Measurement",
+      "difficulty": "medium",
+      "question": "A micrometer screw gauge has a pitch of 0.5 mm and 50 divisions on its circular scale. Calculate its least count.",
+      "options": {
+        "A": "0.1 mm",
+        "B": "0.01 mm",
+        "C": "0.02 mm",
+        "D": "0.001 mm"
+      },
+      "answer": "B",
+      "explanation": "Least count = Pitch / Number of circular scale divisions = 0.5/50 = 0.01 mm."
+    },
+    {
+      "id": "phy-003",
+      "topic": "Motion",
+      "difficulty": "easy",
+      "question": "A body travels 100 m in 20 seconds. What is its average speed?",
+      "options": {
+        "A": "2 m/s",
+        "B": "4 m/s",
+        "C": "5 m/s",
+        "D": "10 m/s"
+      },
+      "answer": "C",
+      "explanation": "Average speed = Distance / Time = 100/20 = 5 m/s."
+    },
+    {
+      "id": "phy-004",
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A car increases its velocity from 10 m/s to 30 m/s in 5 seconds. Calculate its acceleration.",
+      "options": {
+        "A": "2 m/s²",
+        "B": "4 m/s²",
+        "C": "5 m/s²",
+        "D": "8 m/s²"
+      },
+      "answer": "B",
+      "explanation": "Acceleration = Change in velocity / Time = (30 - 10)/5 = 4 m/s²."
+    },
+    {
+      "id": "phy-005",
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A body starts from rest and accelerates uniformly at 2 m/s² for 5 seconds. Calculate the distance covered.",
+      "options": {
+        "A": "10 m",
+        "B": "20 m",
+        "C": "25 m",
+        "D": "50 m"
+      },
+      "answer": "C",
+      "explanation": "Using s = ut + 1/2at², where u = 0, s = 0 + 1/2 × 2 × 25 = 25 m."
+    },
+    {
+      "id": "phy-006",
+      "topic": "Motion",
+      "difficulty": "easy",
+      "question": "The gradient of a displacement-time graph represents",
+      "options": {
+        "A": "Acceleration",
+        "B": "Velocity",
+        "C": "Force",
+        "D": "Momentum"
+      },
+      "answer": "B",
+      "explanation": "The gradient of a displacement-time graph gives velocity."
+    },
+    {
+      "id": "phy-007",
+      "topic": "Newton's Laws",
+      "difficulty": "medium",
+      "question": "A force of 20 N acts on a body of mass 5 kg. Calculate the acceleration produced.",
+      "options": {
+        "A": "2 m/s²",
+        "B": "4 m/s²",
+        "C": "5 m/s²",
+        "D": "10 m/s²"
+      },
+      "answer": "B",
+      "explanation": "From Newton's second law, F = ma. Therefore, a = F/m = 20/5 = 4 m/s²."
+    },
+    {
+      "id": "phy-008",
+      "topic": "Newton's Laws",
+      "difficulty": "easy",
+      "question": "The tendency of a body to resist a change in its state of rest or uniform motion is called",
+      "options": {
+        "A": "Friction",
+        "B": "Momentum",
+        "C": "Inertia",
+        "D": "Impulse"
+      },
+      "answer": "C",
+      "explanation": "Inertia is the tendency of a body to resist changes in its state of motion."
+    },
+    {
+      "id": "phy-009",
+      "topic": "Momentum",
+      "difficulty": "medium",
+      "question": "Calculate the momentum of a 4 kg body moving with a velocity of 6 m/s.",
+      "options": {
+        "A": "10 kg m/s",
+        "B": "18 kg m/s",
+        "C": "24 kg m/s",
+        "D": "30 kg m/s"
+      },
+      "answer": "C",
+      "explanation": "Momentum = Mass × Velocity = 4 × 6 = 24 kg m/s."
+    },
+    {
+      "id": "phy-010",
+      "topic": "Friction",
+      "difficulty": "easy",
+      "question": "Which of the following is a disadvantage of friction?",
+      "options": {
+        "A": "It enables walking",
+        "B": "It makes writing possible",
+        "C": "It causes wear and tear of machine parts",
+        "D": "It enables vehicles to move without slipping"
+      },
+      "answer": "C",
+      "explanation": "Friction causes wear and tear of moving machine parts and also produces unwanted heat."
+    },
+    {
+      "id": "phy-011",
+      "topic": "Work and Energy",
+      "difficulty": "medium",
+      "question": "A force of 10 N moves an object through a distance of 5 m in the direction of the force. Calculate the work done.",
+      "options": {
+        "A": "2 J",
+        "B": "15 J",
+        "C": "50 J",
+        "D": "100 J"
+      },
+      "answer": "C",
+      "explanation": "Work done = Force × Distance = 10 × 5 = 50 J."
+    },
+    {
+      "id": "phy-012",
+      "topic": "Work and Energy",
+      "difficulty": "medium",
+      "question": "Calculate the kinetic energy of a 2 kg body moving at 4 m/s.",
+      "options": {
+        "A": "8 J",
+        "B": "16 J",
+        "C": "24 J",
+        "D": "32 J"
+      },
+      "answer": "B",
+      "explanation": "Kinetic energy = 1/2mv² = 1/2 × 2 × 16 = 16 J."
+    },
+    {
+      "id": "phy-013",
+      "topic": "Work and Energy",
+      "difficulty": "easy",
+      "question": "The energy possessed by a body due to its position above the ground is called",
+      "options": {
+        "A": "Kinetic energy",
+        "B": "Potential energy",
+        "C": "Chemical energy",
+        "D": "Electrical energy"
+      },
+      "answer": "B",
+      "explanation": "Gravitational potential energy is energy possessed by a body due to its position in a gravitational field."
+    },
+    {
+      "id": "phy-014",
+      "topic": "Power",
+      "difficulty": "medium",
+      "question": "A machine performs 600 J of work in 20 seconds. Calculate its power.",
+      "options": {
+        "A": "20 W",
+        "B": "30 W",
+        "C": "40 W",
+        "D": "60 W"
+      },
+      "answer": "B",
+      "explanation": "Power = Work done / Time = 600/20 = 30 W."
+    },
+    {
+      "id": "phy-015",
+      "topic": "Simple Machines",
+      "difficulty": "medium",
+      "question": "A machine has a mechanical advantage of 4 and a velocity ratio of 5. Calculate its efficiency.",
+      "options": {
+        "A": "20%",
+        "B": "40%",
+        "C": "80%",
+        "D": "125%"
+      },
+      "answer": "C",
+      "explanation": "Efficiency = (Mechanical Advantage / Velocity Ratio) × 100 = (4/5) × 100 = 80%."
+    },
+    {
+      "id": "phy-016",
+      "topic": "Pressure",
+      "difficulty": "medium",
+      "question": "A force of 200 N acts normally on an area of 4 m². Calculate the pressure exerted.",
+      "options": {
+        "A": "25 Pa",
+        "B": "50 Pa",
+        "C": "100 Pa",
+        "D": "800 Pa"
+      },
+      "answer": "B",
+      "explanation": "Pressure = Force / Area = 200/4 = 50 Pa."
+    },
+    {
+      "id": "phy-017",
+      "topic": "Density",
+      "difficulty": "medium",
+      "question": "A substance has a mass of 600 g and a volume of 200 cm³. Calculate its density.",
+      "options": {
+        "A": "2 g/cm³",
+        "B": "3 g/cm³",
+        "C": "4 g/cm³",
+        "D": "6 g/cm³"
+      },
+      "answer": "B",
+      "explanation": "Density = Mass / Volume = 600/200 = 3 g/cm³."
+    },
+    {
+      "id": "phy-018",
+      "topic": "Upthrust",
+      "difficulty": "easy",
+      "question": "The upward force experienced by a body partially or completely immersed in a fluid is known as",
+      "options": {
+        "A": "Tension",
+        "B": "Friction",
+        "C": "Upthrust",
+        "D": "Centripetal force"
+      },
+      "answer": "C",
+      "explanation": "Upthrust is the upward buoyant force exerted by a fluid on an immersed body."
+    },
+    {
+      "id": "phy-019",
+      "topic": "Heat",
+      "difficulty": "easy",
+      "question": "The SI unit of temperature is",
+      "options": {
+        "A": "Degree Celsius",
+        "B": "Kelvin",
+        "C": "Joule",
+        "D": "Calorie"
+      },
+      "answer": "B",
+      "explanation": "The kelvin (K) is the SI base unit of thermodynamic temperature."
+    },
+    {
+      "id": "phy-020",
+      "topic": "Heat",
+      "difficulty": "medium",
+      "question": "How much heat is required to raise the temperature of 2 kg of water by 5°C? (Specific heat capacity of water = 4200 J kg⁻¹ K⁻¹)",
+      "options": {
+        "A": "4,200 J",
+        "B": "21,000 J",
+        "C": "42,000 J",
+        "D": "84,000 J"
+      },
+      "answer": "C",
+      "explanation": "Q = mcΔT = 2 × 4200 × 5 = 42,000 J."
+    },
+    {
+      "id": "phy-021",
+      "topic": "Heat Transfer",
+      "difficulty": "easy",
+      "question": "Heat transfer through a vacuum occurs mainly by",
+      "options": {
+        "A": "Conduction",
+        "B": "Convection",
+        "C": "Radiation",
+        "D": "Diffusion"
+      },
+      "answer": "C",
+      "explanation": "Radiation transfers heat through electromagnetic waves and does not require a material medium."
+    },
+    {
+      "id": "phy-022",
+      "topic": "Thermal Expansion",
+      "difficulty": "medium",
+      "question": "The expansion of a liquid in a thermometer is mainly due to",
+      "options": {
+        "A": "Increase in its mass",
+        "B": "Increase in its volume",
+        "C": "Decrease in its density only",
+        "D": "Increase in atmospheric pressure"
+      },
+      "answer": "B",
+      "explanation": "When heated, a liquid generally expands and occupies a greater volume."
+    },
+    {
+      "id": "phy-023",
+      "topic": "Change of State",
+      "difficulty": "easy",
+      "question": "The change of a substance directly from solid to gas is called",
+      "options": {
+        "A": "Condensation",
+        "B": "Evaporation",
+        "C": "Sublimation",
+        "D": "Melting"
+      },
+      "answer": "C",
+      "explanation": "Sublimation is the direct change of a substance from solid to gas without passing through the liquid state."
+    },
+    {
+      "id": "phy-024",
+      "topic": "Waves",
+      "difficulty": "easy",
+      "question": "Which of the following waves requires a material medium for propagation?",
+      "options": {
+        "A": "Radio wave",
+        "B": "Light wave",
+        "C": "Sound wave",
+        "D": "X-ray"
+      },
+      "answer": "C",
+      "explanation": "Sound is a mechanical wave and requires a material medium to travel."
+    },
+    {
+      "id": "phy-025",
+      "topic": "Waves",
+      "difficulty": "medium",
+      "question": "A wave has a frequency of 50 Hz and a wavelength of 4 m. Calculate its speed.",
+      "options": {
+        "A": "12.5 m/s",
+        "B": "46 m/s",
+        "C": "100 m/s",
+        "D": "200 m/s"
+      },
+      "answer": "D",
+      "explanation": "Wave speed = Frequency × Wavelength = 50 × 4 = 200 m/s."
+    },
+    {
+      "id": "phy-026",
+      "topic": "Sound",
+      "difficulty": "medium",
+      "question": "An echo is heard 2 seconds after a sound is produced. If the speed of sound in air is 340 m/s, how far away is the reflecting surface?",
+      "options": {
+        "A": "170 m",
+        "B": "340 m",
+        "C": "680 m",
+        "D": "1,360 m"
+      },
+      "answer": "B",
+      "explanation": "The sound travels to the surface and back. Distance = vt/2 = 340 × 2/2 = 340 m."
+    },
+    {
+      "id": "phy-027",
+      "topic": "Sound",
+      "difficulty": "easy",
+      "question": "The pitch of a musical note depends primarily on its",
+      "options": {
+        "A": "Amplitude",
+        "B": "Frequency",
+        "C": "Speed",
+        "D": "Intensity"
+      },
+      "answer": "B",
+      "explanation": "Pitch depends on frequency. A higher frequency produces a higher-pitched sound."
+    },
+    {
+      "id": "phy-028",
+      "topic": "Light",
+      "difficulty": "easy",
+      "question": "The bending of light as it passes from one transparent medium into another is called",
+      "options": {
+        "A": "Reflection",
+        "B": "Diffraction",
+        "C": "Refraction",
+        "D": "Interference"
+      },
+      "answer": "C",
+      "explanation": "Refraction is the change in direction of light due to a change in its speed when it enters another medium."
+    },
+    {
+      "id": "phy-029",
+      "topic": "Light",
+      "difficulty": "medium",
+      "question": "An object is placed 30 cm in front of a plane mirror. What is the distance between the object and its image?",
+      "options": {
+        "A": "15 cm",
+        "B": "30 cm",
+        "C": "60 cm",
+        "D": "90 cm"
+      },
+      "answer": "C",
+      "explanation": "A plane mirror forms an image as far behind the mirror as the object is in front. Separation = 30 + 30 = 60 cm."
+    },
+    {
+      "id": "phy-030",
+      "topic": "Optics",
+      "difficulty": "medium",
+      "question": "A convex lens has a focal length of 20 cm. Calculate its power.",
+      "options": {
+        "A": "2 D",
+        "B": "5 D",
+        "C": "10 D",
+        "D": "20 D"
+      },
+      "answer": "B",
+      "explanation": "Power = 1/f, where f is in metres. P = 1/0.20 = 5 dioptres."
+    },
+    {
+      "id": "phy-031",
+      "topic": "Optics",
+      "difficulty": "easy",
+      "question": "Which optical instrument uses a convex lens as its main image-forming component?",
+      "options": {
+        "A": "Simple microscope",
+        "B": "Plane mirror",
+        "C": "Periscope",
+        "D": "Kaleidoscope"
+      },
+      "answer": "A",
+      "explanation": "A simple microscope uses a convex lens to produce a magnified virtual image."
+    },
+    {
+      "id": "phy-032",
+      "topic": "Electricity",
+      "difficulty": "easy",
+      "question": "The SI unit of electric charge is",
+      "options": {
+        "A": "Ampere",
+        "B": "Volt",
+        "C": "Coulomb",
+        "D": "Ohm"
+      },
+      "answer": "C",
+      "explanation": "Electric charge is measured in coulombs (C)."
+    },
+    {
+      "id": "phy-033",
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "A current of 3 A flows through a conductor for 10 seconds. Calculate the charge transferred.",
+      "options": {
+        "A": "3 C",
+        "B": "13 C",
+        "C": "30 C",
+        "D": "300 C"
+      },
+      "answer": "C",
+      "explanation": "Charge = Current × Time = 3 × 10 = 30 C."
+    },
+    {
+      "id": "phy-034",
+      "topic": "Ohm's Law",
+      "difficulty": "medium",
+      "question": "A resistor of 5 Ω is connected to a 20 V supply. Calculate the current flowing through it.",
+      "options": {
+        "A": "2 A",
+        "B": "4 A",
+        "C": "5 A",
+        "D": "10 A"
+      },
+      "answer": "B",
+      "explanation": "Using Ohm's law, V = IR. Therefore, I = V/R = 20/5 = 4 A."
+    },
+    {
+      "id": "phy-035",
+      "topic": "Electric Circuits",
+      "difficulty": "medium",
+      "question": "Two resistors of 4 Ω and 6 Ω are connected in series. What is their total resistance?",
+      "options": {
+        "A": "2.4 Ω",
+        "B": "5 Ω",
+        "C": "10 Ω",
+        "D": "24 Ω"
+      },
+      "answer": "C",
+      "explanation": "For resistors in series, total resistance is the sum: 4 + 6 = 10 Ω."
+    },
+    {
+      "id": "phy-036",
+      "topic": "Electric Power",
+      "difficulty": "medium",
+      "question": "An electrical appliance operates at 240 V and draws a current of 2 A. Calculate its power.",
+      "options": {
+        "A": "120 W",
+        "B": "240 W",
+        "C": "480 W",
+        "D": "960 W"
+      },
+      "answer": "C",
+      "explanation": "Electrical power = VI = 240 × 2 = 480 W."
+    },
+    {
+      "id": "phy-037",
+      "topic": "Magnetism",
+      "difficulty": "easy",
+      "question": "Which of the following materials is strongly attracted by a magnet?",
+      "options": {
+        "A": "Copper",
+        "B": "Aluminium",
+        "C": "Iron",
+        "D": "Glass"
+      },
+      "answer": "C",
+      "explanation": "Iron is a ferromagnetic material and is strongly attracted by magnets."
+    },
+    {
+      "id": "phy-038",
+      "topic": "Electromagnetism",
+      "difficulty": "medium",
+      "question": "The direction of the magnetic field around a straight current-carrying conductor can be determined using",
+      "options": {
+        "A": "Fleming's left-hand rule",
+        "B": "Fleming's right-hand rule",
+        "C": "Right-hand grip rule",
+        "D": "Lenz's law"
+      },
+      "answer": "C",
+      "explanation": "The right-hand grip rule gives the direction of the magnetic field around a straight current-carrying conductor."
+    },
+    {
+      "id": "phy-039",
+      "topic": "Electromagnetic Induction",
+      "difficulty": "medium",
+      "question": "The production of an electromotive force in a conductor when the magnetic flux linking it changes is known as",
+      "options": {
+        "A": "Electrolysis",
+        "B": "Electromagnetic induction",
+        "C": "Electrostatic induction",
+        "D": "Thermionic emission"
+      },
+      "answer": "B",
+      "explanation": "Electromagnetic induction occurs when a changing magnetic flux through a circuit induces an electromotive force."
+    },
+    {
+      "id": "phy-040",
+      "topic": "Modern Physics",
+      "difficulty": "medium",
+      "question": "The emission of electrons from a metal surface when light of sufficiently high frequency falls on it is called",
+      "options": {
+        "A": "Thermionic emission",
+        "B": "Photoelectric emission",
+        "C": "Radioactive decay",
+        "D": "Nuclear fission"
+      },
+      "answer": "B",
+      "explanation": "The photoelectric effect is the emission of electrons from a material when electromagnetic radiation of sufficiently high frequency strikes it."
+    }
+  ]
+}

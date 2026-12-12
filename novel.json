@@ -1,0 +1,20 @@
+{
+  "bankTitle": "Novel Question Bank — replace with current JAMB novel content",
+  "version": 1,
+  "questions": [
+    {
+      "id": "novel-demo-001",
+      "topic": "Demo",
+      "difficulty": "easy",
+      "question": "[DEMO] Replace this item with a question from the current JAMB recommended novel.",
+      "options": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      },
+      "answer": "A",
+      "explanation": "Replace this demo explanation with the correct explanation."
+    }
+  ]
+}

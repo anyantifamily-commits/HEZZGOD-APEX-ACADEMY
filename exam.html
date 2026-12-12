@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06163f">
+  <title>CBT Examination | Hezzgod Apex Academy</title>
+  <link rel="stylesheet" href="exam.css">
+</head>
+<body>
+  <div class="exam-shell">
+    <header class="exam-topbar">
+      <a class="exam-brand" href="index.html">
+        <img src="logo.jpg" alt="">
+        <span><b>HEZZGOD APEX</b><small>ACADEMY</small></span>
+      </a>
+      <div class="exam-top-meta">
+        <span id="examMode" class="mode-pill">CBT EXAMINATION</span>
+        <div class="timer-wrap"><small>TIME REMAINING</small><strong id="timer">02:00:00</strong></div>
+      </div>
+    </header>
+
+    <main>
+      <section id="instructionsView" class="panel instructions-panel">
+        <p class="eyebrow">APEX CBT CENTRE</p>
+        <h1 id="instructionTitle">Examination instructions</h1>
+        <p id="instructionIntro" class="muted">Review the examination details before you begin.</p>
+        <div class="candidate-fields">
+          <label>Candidate name<input id="candidateName" type="text" maxlength="80" placeholder="Enter your full name"></label>
+          <label>Registration phone number<input id="candidatePhone" type="tel" inputmode="tel" maxlength="20" placeholder="e.g. 08012345678" autocomplete="tel" required></label>
+        </div>
+        <div class="instruction-grid" id="instructionFacts"></div>
+        <ul class="instruction-list">
+          <li>The timer begins when you start the examination.</li>
+          <li>You may move freely between subjects and questions.</li>
+          <li>Use the question palette to jump directly to any question.</li>
+          <li>Your examination progress is saved automatically.</li>
+          <li>Your result will be calculated and displayed immediately after submission.</li>
+        </ul>
+        <label class="agree-row"><input type="checkbox" id="agreeRules"> I have read and understood the examination instructions.</label>
+        <button id="startExamBtn" class="gold-btn" disabled>START EXAMINATION <span>→</span></button>
+        <a class="back-link" href="index.html">← Return to academy homepage</a>
+      </section>
+
+      <section id="examView" class="exam-layout hidden">
+        <div class="exam-main">
+          <div class="panel progress-panel">
+            <div><small class="eyebrow">EXAMINATION PROGRESS</small><strong id="progressText">Question 1 of 180</strong></div>
+            <div class="progress-track"><span id="progressBar"></span></div>
+          </div>
+          <div class="subject-tabs panel" id="subjectTabs"></div>
+          <article class="panel question-panel">
+            <div class="question-meta">
+              <span id="questionSubject">SUBJECT</span>
+              <span id="questionNumber">QUESTION 1</span>
+              <span id="questionTopic">TOPIC</span>
+            </div>
+            <h2 id="questionText">Question text appears here.</h2>
+            <div id="questionImageWrap" class="question-image-wrap hidden"><img id="questionImage" alt="Question illustration"></div>
+            <div id="optionsList" class="options-list"></div>
+            <div class="question-actions">
+              <button id="clearAnswerBtn" class="quiet-btn">Clear answer</button>
+              <button id="reviewBtn" class="review-btn">☆ Mark for review</button>
+            </div>
+            <div class="question-navigation">
+              <button id="previousBtn" class="outline-btn">← Previous</button>
+              <span id="positionLabel">1 / 180</span>
+              <button id="nextBtn" class="gold-btn">Next question →</button>
+            </div>
+          </article>
+        </div>
+        <aside class="panel palette-panel" id="palettePanel">
+          <div class="palette-heading"><div><p class="eyebrow">QUESTION PANEL</p><h3>Question Palette</h3></div><button id="paletteToggle" class="palette-toggle" aria-label="Toggle question palette">⌄</button></div>
+          <div class="legend">
+            <span><i class="legend-dot answered"></i>Answered</span>
+            <span><i class="legend-dot review"></i>Review</span>
+            <span><i class="legend-dot"></i>Not answered</span>
+          </div>
+          <div id="questionPalette" class="question-palette"></div>
+          <div class="palette-summary" id="paletteSummary"></div>
+          <button id="submitExamBtn" class="submit-btn">SUBMIT EXAMINATION</button>
+        </aside>
+      </section>
+    </main>
+    <footer class="exam-footer">HEZZGOD APEX ACADEMY <span>Learn. Practice. Conquer.</span></footer>
+  </div>
+
+  <div id="submitDialog" class="dialog-backdrop hidden">
+    <div class="dialog panel">
+      <button class="dialog-close" id="cancelSubmit" aria-label="Close">×</button>
+      <p class="eyebrow">FINAL CONFIRMATION</p>
+      <h2>Submit your examination?</h2>
+      <p class="muted" id="submitSummary">Review your unanswered questions before submitting.</p>
+      <div class="dialog-actions"><button id="confirmSubmit" class="gold-btn">YES, SUBMIT</button><button id="keepWorking" class="outline-btn">RETURN TO EXAM</button></div>
+    </div>
+  </div>
+  <script src="exam.js"></script>
+</body>
+</html>

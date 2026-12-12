@@ -1,0 +1,22 @@
+HEZZGOD APEX ACADEMY — SUPABASE ACCESS CODE SETUP
+
+1. Extract this ZIP and copy every file into the root of your SPCK project, replacing the old versions. Keep all files together.
+2. supabase-config.js contains the project URL and publishable key. The publishable key is intended for browser use. NEVER put a service_role/secret key in this project.
+3. Use SPCK preview/local server with an internet connection.
+
+ADMIN
+1. Open admin-publish.html.
+2. Sign in with the email/password of the administrator account created under Supabase Authentication > Users.
+3. After manually confirming a bank transfer, choose the exam, optionally enter the student's name, and generate a unique code.
+4. Copy it and send it to the student on WhatsApp. The shared Supabase register makes codes visible across devices.
+
+STUDENT
+1. Open the homepage, choose the examination and enter the code.
+2. Supabase checks and atomically redeems the code. A successfully redeemed code cannot be reused.
+
+SCOPE AND SECURITY
+- The admin RPC functions must retain the administrator UID restriction. Do not remove it.
+- This integration centralizes access-code generation, listing, redemption and revocation.
+- Exam attempts, candidate submissions and result records still use browser storage in this version; they are not yet centralized.
+- The student redemption RPC is publicly callable. Before a high-traffic public launch, add server-side rate limiting, preferably through an Edge Function/API gateway. Do not rely on client-side limits.
+- Never expose a Supabase service_role/secret key.
