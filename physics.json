@@ -1,567 +1,367 @@
 
 {
-  "bankTitle": "JAMB Physics Question Bank",
+  "bankTitle": "Hezzgod Apex Academy — Physics",
   "version": 2,
   "questions": [
     {
       "id": "phy-001",
-      "topic": "Physical Quantities",
-      "difficulty": "easy",
-      "question": "Which of the following is a fundamental physical quantity?",
-      "options": {
-        "A": "Force",
-        "B": "Energy",
-        "C": "Electric current",
-        "D": "Pressure"
-      },
-      "answer": "C",
-      "explanation": "Electric current is one of the seven SI base quantities. Force, energy and pressure are derived quantities."
+      "topic": "Vectors",
+      "difficulty": "medium",
+      "question": "The driver of a car moving with uniform speed of 40 m/s observes a truck approaching in the opposite direction with a speed of 20 m/s. Calculate the speed of the car relative to that of the truck.",
+      "options": ["60 m/s", "20 m/s", "80 m/s", "40 m/s"],
+      "answer": "A",
+      "explanation": "For objects moving in opposite directions, relative speed is the sum of their speeds: 40 + 20 = 60 m/s."
     },
     {
       "id": "phy-002",
-      "topic": "Measurement",
+      "topic": "Vectors",
       "difficulty": "medium",
-      "question": "A micrometer screw gauge has a pitch of 0.5 mm and 50 divisions on its circular scale. Calculate its least count.",
-      "options": {
-        "A": "0.1 mm",
-        "B": "0.01 mm",
-        "C": "0.02 mm",
-        "D": "0.001 mm"
-      },
+      "question": "Two forces 3 N and 4 N act on a body in directions due North and due East respectively. Calculate their equilibrant.",
+      "options": ["5 N, 53° East of North", "5 N, 53° West of South", "5 N, 37° North of East", "7 N, 37° West of North", "7 N, 37° South of West"],
       "answer": "B",
-      "explanation": "Least count = Pitch / Number of circular scale divisions = 0.5/50 = 0.01 mm."
+      "explanation": "The resultant is 5 N towards the northeast. The equilibrant has equal magnitude but acts in the opposite direction: 5 N, 53° West of South."
     },
     {
       "id": "phy-003",
-      "topic": "Motion",
+      "topic": "Vectors",
       "difficulty": "easy",
-      "question": "A body travels 100 m in 20 seconds. What is its average speed?",
-      "options": {
-        "A": "2 m/s",
-        "B": "4 m/s",
-        "C": "5 m/s",
-        "D": "10 m/s"
-      },
-      "answer": "C",
-      "explanation": "Average speed = Distance / Time = 100/20 = 5 m/s."
+      "question": "What is the magnitude of the resultant of two forces 20 N and 15 N inclined at 90° to each other?",
+      "options": ["50 N", "25 N", "75 N", "5 N"],
+      "answer": "B",
+      "explanation": "Using Pythagoras: R = √(20² + 15²) = √625 = 25 N."
     },
     {
       "id": "phy-004",
-      "topic": "Motion",
-      "difficulty": "medium",
-      "question": "A car increases its velocity from 10 m/s to 30 m/s in 5 seconds. Calculate its acceleration.",
-      "options": {
-        "A": "2 m/s²",
-        "B": "4 m/s²",
-        "C": "5 m/s²",
-        "D": "8 m/s²"
-      },
-      "answer": "B",
-      "explanation": "Acceleration = Change in velocity / Time = (30 - 10)/5 = 4 m/s²."
+      "topic": "Vectors",
+      "difficulty": "easy",
+      "question": "A man walks 1 km due East and then 1 km due North. What is his displacement?",
+      "options": ["√2 km, N 45° E", "√2 km, N 45° E", "√2 km, S 45° E", "√2 km, S 45° W"],
+      "answer": "A",
+      "explanation": "The perpendicular displacement components are 1 km east and 1 km north. The magnitude is √(1² + 1²) = √2 km, directed northeast at 45°."
     },
     {
       "id": "phy-005",
-      "topic": "Motion",
+      "topic": "Vectors",
       "difficulty": "medium",
-      "question": "A body starts from rest and accelerates uniformly at 2 m/s² for 5 seconds. Calculate the distance covered.",
-      "options": {
-        "A": "10 m",
-        "B": "20 m",
-        "C": "25 m",
-        "D": "50 m"
-      },
-      "answer": "C",
-      "explanation": "Using s = ut + 1/2at², where u = 0, s = 0 + 1/2 × 2 × 25 = 25 m."
+      "question": "A body of mass 5 kg initially at rest is acted upon by two mutually perpendicular forces 12 N and 5 N. Calculate the magnitude of the acceleration.",
+      "options": ["0.40 m/s²", "1.40 m/s²", "0.26 m/s²", "2.60 m/s²", "3.40 m/s²"],
+      "answer": "D",
+      "explanation": "Resultant force = √(12² + 5²) = 13 N. Acceleration = F/m = 13/5 = 2.60 m/s²."
     },
     {
       "id": "phy-006",
-      "topic": "Motion",
-      "difficulty": "easy",
-      "question": "The gradient of a displacement-time graph represents",
-      "options": {
-        "A": "Acceleration",
-        "B": "Velocity",
-        "C": "Force",
-        "D": "Momentum"
-      },
+      "topic": "Vectors",
+      "difficulty": "medium",
+      "question": "A block of mass 2.0 kg resting on a smooth horizontal plane is acted upon simultaneously by two forces, 10 N due North and 10 N due East. The magnitude of the acceleration produced by the forces on the block is",
+      "options": ["0.10 m/s²", "7.07 m/s²", "10.00 m/s²", "14.10 m/s²", "20.00 m/s²"],
       "answer": "B",
-      "explanation": "The gradient of a displacement-time graph gives velocity."
+      "explanation": "Resultant force = √(10² + 10²) = 10√2 N. Acceleration = 10√2/2 = 7.07 m/s² approximately."
     },
     {
       "id": "phy-007",
-      "topic": "Newton's Laws",
+      "topic": "Vectors",
       "difficulty": "medium",
-      "question": "A force of 20 N acts on a body of mass 5 kg. Calculate the acceleration produced.",
-      "options": {
-        "A": "2 m/s²",
-        "B": "4 m/s²",
-        "C": "5 m/s²",
-        "D": "10 m/s²"
-      },
-      "answer": "B",
-      "explanation": "From Newton's second law, F = ma. Therefore, a = F/m = 20/5 = 4 m/s²."
+      "question": "A man walks 8 km North and then 5 km in a direction 60° East of North. Find the distance from his starting point.",
+      "options": ["11.36 km", "12.36 km", "13.00 km", "14.36 km"],
+      "answer": "A",
+      "explanation": "The northward component is 8 + 5 cos 60° = 10.5 km. The eastward component is 5 sin 60° = 4.33 km. Resultant displacement = √(10.5² + 4.33²) ≈ 11.36 km."
     },
     {
       "id": "phy-008",
-      "topic": "Newton's Laws",
+      "topic": "Vectors",
       "difficulty": "easy",
-      "question": "The tendency of a body to resist a change in its state of rest or uniform motion is called",
-      "options": {
-        "A": "Friction",
-        "B": "Momentum",
-        "C": "Inertia",
-        "D": "Impulse"
-      },
-      "answer": "C",
-      "explanation": "Inertia is the tendency of a body to resist changes in its state of motion."
+      "question": "Two forces each of 10 N act on a body, one towards the North and the other towards the East. What is the magnitude and direction of the resultant force?",
+      "options": ["10√2 N, 45° E", "10√2 N, 45° W", "20 N, 45° W", "20 N, 45° E"],
+      "answer": "A",
+      "explanation": "The forces are perpendicular. Resultant = √(10² + 10²) = 10√2 N, directed 45° northeast."
     },
     {
       "id": "phy-009",
-      "topic": "Momentum",
+      "topic": "Vectors",
       "difficulty": "medium",
-      "question": "Calculate the momentum of a 4 kg body moving with a velocity of 6 m/s.",
-      "options": {
-        "A": "10 kg m/s",
-        "B": "18 kg m/s",
-        "C": "24 kg m/s",
-        "D": "30 kg m/s"
-      },
-      "answer": "C",
-      "explanation": "Momentum = Mass × Velocity = 4 × 6 = 24 kg m/s."
+      "question": "Two forces whose resultant is 100 N are at right angles to each other. If one of them makes an angle of 30° with the resultant, determine its magnitude.",
+      "options": ["8.66 N", "50.0 N", "57.7 N", "86.60 N"],
+      "answer": "D",
+      "explanation": "The force adjacent to the 30° angle is R cos 30° = 100 × 0.866 = 86.6 N."
     },
     {
       "id": "phy-010",
-      "topic": "Friction",
-      "difficulty": "easy",
-      "question": "Which of the following is a disadvantage of friction?",
-      "options": {
-        "A": "It enables walking",
-        "B": "It makes writing possible",
-        "C": "It causes wear and tear of machine parts",
-        "D": "It enables vehicles to move without slipping"
-      },
+      "topic": "Vectors",
+      "difficulty": "medium",
+      "question": "Two forces of magnitude 7 N and 3 N act at right angles to each other. The angle θ between the resultant and the 7 N force is given by",
+      "options": ["cos θ = 3/7", "sin θ = 3/7", "tan θ = 3/7", "cot θ = 3/7"],
       "answer": "C",
-      "explanation": "Friction causes wear and tear of moving machine parts and also produces unwanted heat."
+      "explanation": "The 3 N force is opposite the angle θ while the 7 N force is adjacent. Therefore, tan θ = 3/7."
     },
     {
       "id": "phy-011",
-      "topic": "Work and Energy",
-      "difficulty": "medium",
-      "question": "A force of 10 N moves an object through a distance of 5 m in the direction of the force. Calculate the work done.",
-      "options": {
-        "A": "2 J",
-        "B": "15 J",
-        "C": "50 J",
-        "D": "100 J"
-      },
+      "topic": "Vectors",
+      "difficulty": "easy",
+      "question": "A boat travels due East at a speed of 40 m/s across a river flowing due South at 30 m/s. What is the resultant speed of the boat?",
+      "options": ["1.3 m/s", "10.0 m/s", "50.0 m/s", "70.0 m/s"],
       "answer": "C",
-      "explanation": "Work done = Force × Distance = 10 × 5 = 50 J."
+      "explanation": "The velocities are perpendicular. Resultant speed = √(40² + 30²) = 50 m/s."
     },
     {
       "id": "phy-012",
-      "topic": "Work and Energy",
-      "difficulty": "medium",
-      "question": "Calculate the kinetic energy of a 2 kg body moving at 4 m/s.",
-      "options": {
-        "A": "8 J",
-        "B": "16 J",
-        "C": "24 J",
-        "D": "32 J"
-      },
+      "topic": "Vectors",
+      "difficulty": "easy",
+      "question": "Which of these is not a vector quantity?",
+      "options": ["Force", "Temperature", "Acceleration", "Momentum"],
       "answer": "B",
-      "explanation": "Kinetic energy = 1/2mv² = 1/2 × 2 × 16 = 16 J."
+      "explanation": "Temperature has magnitude only and no direction, so it is a scalar quantity."
     },
     {
       "id": "phy-013",
-      "topic": "Work and Energy",
-      "difficulty": "easy",
-      "question": "The energy possessed by a body due to its position above the ground is called",
-      "options": {
-        "A": "Kinetic energy",
-        "B": "Potential energy",
-        "C": "Chemical energy",
-        "D": "Electrical energy"
-      },
-      "answer": "B",
-      "explanation": "Gravitational potential energy is energy possessed by a body due to its position in a gravitational field."
+      "topic": "Vectors",
+      "difficulty": "medium",
+      "question": "The following are pairs of scalars except:",
+      "options": ["Volume, Area", "Mass, Distance", "Energy, Moment", "Frequency, Power"],
+      "answer": "C",
+      "explanation": "Energy is a scalar, while moment of a force is a vector quantity. Therefore, this pair is not entirely scalar."
     },
     {
       "id": "phy-014",
-      "topic": "Power",
-      "difficulty": "medium",
-      "question": "A machine performs 600 J of work in 20 seconds. Calculate its power.",
-      "options": {
-        "A": "20 W",
-        "B": "30 W",
-        "C": "40 W",
-        "D": "60 W"
-      },
+      "topic": "Vectors",
+      "difficulty": "easy",
+      "question": "The resultant of two forces is maximum when the angle between them is?",
+      "options": ["90°", "0°", "45°", "60°"],
       "answer": "B",
-      "explanation": "Power = Work done / Time = 600/20 = 30 W."
+      "explanation": "The resultant is maximum when both forces act in the same direction, meaning the angle between them is 0°."
     },
     {
       "id": "phy-015",
-      "topic": "Simple Machines",
-      "difficulty": "medium",
-      "question": "A machine has a mechanical advantage of 4 and a velocity ratio of 5. Calculate its efficiency.",
-      "options": {
-        "A": "20%",
-        "B": "40%",
-        "C": "80%",
-        "D": "125%"
-      },
-      "answer": "C",
-      "explanation": "Efficiency = (Mechanical Advantage / Velocity Ratio) × 100 = (4/5) × 100 = 80%."
+      "topic": "Vectors",
+      "difficulty": "easy",
+      "question": "An example of Scalar quantity is?",
+      "options": ["Weight", "Velocity", "Gravitational Force", "Area"],
+      "answer": "D",
+      "explanation": "Area has magnitude only and no direction, making it a scalar quantity."
     },
     {
       "id": "phy-016",
-      "topic": "Pressure",
-      "difficulty": "medium",
-      "question": "A force of 200 N acts normally on an area of 4 m². Calculate the pressure exerted.",
-      "options": {
-        "A": "25 Pa",
-        "B": "50 Pa",
-        "C": "100 Pa",
-        "D": "800 Pa"
-      },
-      "answer": "B",
-      "explanation": "Pressure = Force / Area = 200/4 = 50 Pa."
+      "topic": "Vectors",
+      "difficulty": "easy",
+      "question": "The resultant of two forces is minimum when the angle between them is?",
+      "options": ["90°", "0°", "180°", "45°"],
+      "answer": "C",
+      "explanation": "The resultant is minimum when the forces act in opposite directions, at an angle of 180°."
     },
     {
       "id": "phy-017",
-      "topic": "Density",
-      "difficulty": "medium",
-      "question": "A substance has a mass of 600 g and a volume of 200 cm³. Calculate its density.",
-      "options": {
-        "A": "2 g/cm³",
-        "B": "3 g/cm³",
-        "C": "4 g/cm³",
-        "D": "6 g/cm³"
-      },
+      "topic": "Vectors",
+      "difficulty": "easy",
+      "question": "Which of these physical quantities is defined only by its magnitude?",
+      "options": ["Acceleration", "Electric charge", "Momentum", "Gravitational field"],
       "answer": "B",
-      "explanation": "Density = Mass / Volume = 600/200 = 3 g/cm³."
+      "explanation": "Electric charge is a scalar quantity because it has magnitude but no direction."
     },
     {
       "id": "phy-018",
-      "topic": "Upthrust",
-      "difficulty": "easy",
-      "question": "The upward force experienced by a body partially or completely immersed in a fluid is known as",
-      "options": {
-        "A": "Tension",
-        "B": "Friction",
-        "C": "Upthrust",
-        "D": "Centripetal force"
-      },
+      "topic": "Vectors",
+      "difficulty": "medium",
+      "question": "The physical quantity that has the same unit as impulse is?",
+      "options": ["Moment", "Torque", "Momentum", "Force"],
       "answer": "C",
-      "explanation": "Upthrust is the upward buoyant force exerted by a fluid on an immersed body."
+      "explanation": "Impulse has the unit N s, which is equivalent to kg m/s, the SI unit of momentum."
     },
     {
       "id": "phy-019",
-      "topic": "Heat",
-      "difficulty": "easy",
-      "question": "The SI unit of temperature is",
-      "options": {
-        "A": "Degree Celsius",
-        "B": "Kelvin",
-        "C": "Joule",
-        "D": "Calorie"
-      },
-      "answer": "B",
-      "explanation": "The kelvin (K) is the SI base unit of thermodynamic temperature."
+      "topic": "Vectors",
+      "difficulty": "hard",
+      "question": "Which of these consists entirely of vectors?",
+      "options": ["Velocity, magnetic flux, reaction", "Tension, magnetic flux, mass", "Displacement, impulse, power", "Work, pressure, moment"],
+      "answer": "A",
+      "explanation": "The supplied answer key gives A, but the question is scientifically flawed: magnetic flux is a scalar, so option A is not entirely vectorial. Options B, C and D also contain scalars. There is no fully correct option."
     },
     {
       "id": "phy-020",
-      "topic": "Heat",
-      "difficulty": "medium",
-      "question": "How much heat is required to raise the temperature of 2 kg of water by 5°C? (Specific heat capacity of water = 4200 J kg⁻¹ K⁻¹)",
-      "options": {
-        "A": "4,200 J",
-        "B": "21,000 J",
-        "C": "42,000 J",
-        "D": "84,000 J"
-      },
-      "answer": "C",
-      "explanation": "Q = mcΔT = 2 × 4200 × 5 = 42,000 J."
+      "topic": "Vectors",
+      "difficulty": "easy",
+      "question": "Which of the following is not a vector quantity?",
+      "options": ["Displacement", "Altitude", "Weight", "Acceleration"],
+      "answer": "B",
+      "explanation": "Altitude is a scalar measure of height above a reference level. Displacement, weight and acceleration are vectors."
     },
     {
       "id": "phy-021",
-      "topic": "Heat Transfer",
+      "topic": "Measurements and Units",
       "difficulty": "easy",
-      "question": "Heat transfer through a vacuum occurs mainly by",
-      "options": {
-        "A": "Conduction",
-        "B": "Convection",
-        "C": "Radiation",
-        "D": "Diffusion"
-      },
-      "answer": "C",
-      "explanation": "Radiation transfers heat through electromagnetic waves and does not require a material medium."
+      "question": "The accurate measurement of the relative density of a substance in its powdered form is done with a beam balance and?",
+      "options": ["A density bottle", "An eureka can", "A pipette", "A burette"],
+      "answer": "A",
+      "explanation": "A density bottle is used with a balance to determine the relative density of powdered substances."
     },
     {
       "id": "phy-022",
-      "topic": "Thermal Expansion",
+      "topic": "Measurements and Units",
       "difficulty": "medium",
-      "question": "The expansion of a liquid in a thermometer is mainly due to",
-      "options": {
-        "A": "Increase in its mass",
-        "B": "Increase in its volume",
-        "C": "Decrease in its density only",
-        "D": "Increase in atmospheric pressure"
-      },
+      "question": "Which of the following can be measured using a micrometer screw gauge? I. Diameter of a small ball bearing. II. Thickness of a piece of paper. III. Diameter of a measuring cylinder. IV. Length of a piece of wire.",
+      "options": ["I, II and IV only", "I and II only", "II and III only", "III and IV only"],
       "answer": "B",
-      "explanation": "When heated, a liquid generally expands and occupies a greater volume."
+      "explanation": "A micrometer screw gauge is suitable for measuring very small external dimensions, such as the diameter of a ball bearing and the thickness of paper."
     },
     {
       "id": "phy-023",
-      "topic": "Change of State",
-      "difficulty": "easy",
-      "question": "The change of a substance directly from solid to gas is called",
-      "options": {
-        "A": "Condensation",
-        "B": "Evaporation",
-        "C": "Sublimation",
-        "D": "Melting"
-      },
-      "answer": "C",
-      "explanation": "Sublimation is the direct change of a substance from solid to gas without passing through the liquid state."
+      "topic": "Measurements and Units",
+      "difficulty": "medium",
+      "question": "Which of the following are the correct S.I. units of the quantities indicated? I. Force (N) II. Torque (Nm) III. Current (A) IV. Power (W)",
+      "options": ["I and II only", "I and III only", "I, II and III only", "I, II, III and IV only"],
+      "answer": "D",
+      "explanation": "The SI units are newton (N) for force, newton metre (N m) for torque, ampere (A) for current and watt (W) for power."
     },
     {
       "id": "phy-024",
-      "topic": "Waves",
-      "difficulty": "easy",
-      "question": "Which of the following waves requires a material medium for propagation?",
-      "options": {
-        "A": "Radio wave",
-        "B": "Light wave",
-        "C": "Sound wave",
-        "D": "X-ray"
-      },
-      "answer": "C",
-      "explanation": "Sound is a mechanical wave and requires a material medium to travel."
+      "topic": "Measurements and Units",
+      "difficulty": "medium",
+      "question": "If the relative density of gold is 19.2, the volume of 2.4 kg of gold is?",
+      "options": ["8.00 × 10⁻³ m³", "1.25 × 10⁻⁴ m³", "1.92 × 10⁻⁴ m³", "4.61 × 10⁻³ m³"],
+      "answer": "B",
+      "explanation": "Density of gold = 19.2 × 1000 = 19200 kg/m³. Volume = mass/density = 2.4/19200 = 1.25 × 10⁻⁴ m³."
     },
     {
       "id": "phy-025",
-      "topic": "Waves",
+      "topic": "Measurements and Units",
       "difficulty": "medium",
-      "question": "A wave has a frequency of 50 Hz and a wavelength of 4 m. Calculate its speed.",
-      "options": {
-        "A": "12.5 m/s",
-        "B": "46 m/s",
-        "C": "100 m/s",
-        "D": "200 m/s"
-      },
-      "answer": "D",
-      "explanation": "Wave speed = Frequency × Wavelength = 50 × 4 = 200 m/s."
+      "question": "A 3 m³ volume of liquid W of density 200 kg/m³ is mixed with another liquid L of volume 7 m³ and density 150 kg/m³. The density of the mixture is?",
+      "options": ["165 kg/m³", "100 kg/m³", "265 kg/m³", "350 kg/m³"],
+      "answer": "A",
+      "explanation": "Total mass = (3 × 200) + (7 × 150) = 1650 kg. Total volume = 10 m³. Density = 1650/10 = 165 kg/m³."
     },
     {
       "id": "phy-026",
-      "topic": "Sound",
-      "difficulty": "medium",
-      "question": "An echo is heard 2 seconds after a sound is produced. If the speed of sound in air is 340 m/s, how far away is the reflecting surface?",
-      "options": {
-        "A": "170 m",
-        "B": "340 m",
-        "C": "680 m",
-        "D": "1,360 m"
-      },
+      "topic": "Measurements and Units",
+      "difficulty": "easy",
+      "question": "The thickness of the wire used in a potentiometer is best measured with a",
+      "options": ["Metre rule", "Micrometer screw gauge", "Vernier calipers", "Measuring tape"],
       "answer": "B",
-      "explanation": "The sound travels to the surface and back. Distance = vt/2 = 340 × 2/2 = 340 m."
+      "explanation": "A micrometer screw gauge accurately measures the small diameter or thickness of a wire."
     },
     {
       "id": "phy-027",
-      "topic": "Sound",
-      "difficulty": "easy",
-      "question": "The pitch of a musical note depends primarily on its",
-      "options": {
-        "A": "Amplitude",
-        "B": "Frequency",
-        "C": "Speed",
-        "D": "Intensity"
-      },
+      "topic": "Measurements and Units",
+      "difficulty": "medium",
+      "question": "The density of 400 cm³ of palm oil was 0.9 g/cm³ before frying. If the density of the oil was 0.6 g/cm³ after frying, assuming no loss of oil to spilling, its new volume was",
+      "options": ["360 cm³", "600 cm³", "240 cm³", "800 cm³"],
       "answer": "B",
-      "explanation": "Pitch depends on frequency. A higher frequency produces a higher-pitched sound."
+      "explanation": "Mass remains constant. Initial mass = 0.9 × 400 = 360 g. New volume = 360/0.6 = 600 cm³."
     },
     {
       "id": "phy-028",
-      "topic": "Light",
+      "topic": "Measurements and Units",
       "difficulty": "easy",
-      "question": "The bending of light as it passes from one transparent medium into another is called",
-      "options": {
-        "A": "Reflection",
-        "B": "Diffraction",
-        "C": "Refraction",
-        "D": "Interference"
-      },
-      "answer": "C",
-      "explanation": "Refraction is the change in direction of light due to a change in its speed when it enters another medium."
+      "question": "The inner diameter of a small test tube can be measured with a",
+      "options": ["Micrometer screw gauge", "Pair of Vernier callipers", "Metre rule", "Pair of dividers"],
+      "answer": "B",
+      "explanation": "The inside jaws of Vernier callipers are designed to measure internal diameters."
     },
     {
       "id": "phy-029",
-      "topic": "Light",
+      "topic": "Measurements and Units",
       "difficulty": "medium",
-      "question": "An object is placed 30 cm in front of a plane mirror. What is the distance between the object and its image?",
-      "options": {
-        "A": "15 cm",
-        "B": "30 cm",
-        "C": "60 cm",
-        "D": "90 cm"
-      },
+      "question": "Which of the following is the dimension of pressure?",
+      "options": ["ML²T⁻³", "MLT⁻²", "ML⁻¹T⁻²", "ML⁻³"],
       "answer": "C",
-      "explanation": "A plane mirror forms an image as far behind the mirror as the object is in front. Separation = 30 + 30 = 60 cm."
+      "explanation": "Pressure = Force/Area. Its dimension is (MLT⁻²)/L² = ML⁻¹T⁻²."
     },
     {
       "id": "phy-030",
-      "topic": "Optics",
-      "difficulty": "medium",
-      "question": "A convex lens has a focal length of 20 cm. Calculate its power.",
-      "options": {
-        "A": "2 D",
-        "B": "5 D",
-        "C": "10 D",
-        "D": "20 D"
-      },
-      "answer": "B",
-      "explanation": "Power = 1/f, where f is in metres. P = 1/0.20 = 5 dioptres."
+      "topic": "Measurements and Units",
+      "difficulty": "easy",
+      "question": "Which of the following is NOT a fundamental S.I. unit?",
+      "options": ["Metre", "Ampere", "Kelvin", "Second", "Radian"],
+      "answer": "E",
+      "explanation": "Metre, ampere, kelvin and second are SI base units. The radian is a derived dimensionless SI unit."
     },
     {
       "id": "phy-031",
-      "topic": "Optics",
+      "topic": "Motion",
       "difficulty": "easy",
-      "question": "Which optical instrument uses a convex lens as its main image-forming component?",
-      "options": {
-        "A": "Simple microscope",
-        "B": "Plane mirror",
-        "C": "Periscope",
-        "D": "Kaleidoscope"
-      },
-      "answer": "A",
-      "explanation": "A simple microscope uses a convex lens to produce a magnified virtual image."
+      "question": "Which type of motion is exhibited by the wheels of a moving car?",
+      "options": ["Vibratory and translational motion", "Random and translational motion", "Rotational and oscillatory motion", "Translational and rotational motion"],
+      "answer": "D",
+      "explanation": "A moving car wheel rotates about its axle while its centre moves forward with the car."
     },
     {
       "id": "phy-032",
-      "topic": "Electricity",
-      "difficulty": "easy",
-      "question": "The SI unit of electric charge is",
-      "options": {
-        "A": "Ampere",
-        "B": "Volt",
-        "C": "Coulomb",
-        "D": "Ohm"
-      },
-      "answer": "C",
-      "explanation": "Electric charge is measured in coulombs (C)."
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A body starts from rest and accelerates uniformly at [numerical acceleration missing in source]. Calculate its velocity after covering a distance of 24 m.",
+      "options": ["12 m/s", "14 m/s", "16 m/s", "18 m/s"],
+      "answer": "A",
+      "explanation": "The acceleration value is missing from the supplied question, so the calculation cannot be independently verified. The supplied answer key gives 12 m/s."
     },
     {
       "id": "phy-033",
-      "topic": "Electricity",
-      "difficulty": "medium",
-      "question": "A current of 3 A flows through a conductor for 10 seconds. Calculate the charge transferred.",
-      "options": {
-        "A": "3 C",
-        "B": "13 C",
-        "C": "30 C",
-        "D": "300 C"
-      },
+      "topic": "Motion",
+      "difficulty": "easy",
+      "question": "Two cars move in the same direction at speeds of 100 km/h and 130 km/h respectively. Calculate the relative velocity of the faster car.",
+      "options": ["230 km/h", "130 km/h", "30 km/h", "100 km/h"],
       "answer": "C",
-      "explanation": "Charge = Current × Time = 3 × 10 = 30 C."
+      "explanation": "For two objects moving in the same direction, relative speed is the difference: 130 − 100 = 30 km/h."
     },
     {
       "id": "phy-034",
-      "topic": "Ohm's Law",
-      "difficulty": "medium",
-      "question": "A resistor of 5 Ω is connected to a 20 V supply. Calculate the current flowing through it.",
-      "options": {
-        "A": "2 A",
-        "B": "4 A",
-        "C": "5 A",
-        "D": "10 A"
-      },
-      "answer": "B",
-      "explanation": "Using Ohm's law, V = IR. Therefore, I = V/R = 20/5 = 4 A."
+      "topic": "Motion",
+      "difficulty": "easy",
+      "question": "Which of the following is a contact force?",
+      "options": ["Gravitational force", "Magnetic force", "Electric force", "Frictional force"],
+      "answer": "D",
+      "explanation": "Friction acts between surfaces in contact, making it a contact force."
     },
     {
       "id": "phy-035",
-      "topic": "Electric Circuits",
+      "topic": "Motion",
       "difficulty": "medium",
-      "question": "Two resistors of 4 Ω and 6 Ω are connected in series. What is their total resistance?",
-      "options": {
-        "A": "2.4 Ω",
-        "B": "5 Ω",
-        "C": "10 Ω",
-        "D": "24 Ω"
-      },
-      "answer": "C",
-      "explanation": "For resistors in series, total resistance is the sum: 4 + 6 = 10 Ω."
+      "question": "A car moving at 90 km/h is brought uniformly to rest in 10 seconds. Calculate the distance covered before stopping.",
+      "options": ["125 m", "150 m", "250 m", "300 m"],
+      "answer": "A",
+      "explanation": "Convert 90 km/h to 25 m/s. Average velocity = (25 + 0)/2 = 12.5 m/s. Distance = 12.5 × 10 = 125 m."
     },
     {
       "id": "phy-036",
-      "topic": "Electric Power",
+      "topic": "Motion",
       "difficulty": "medium",
-      "question": "An electrical appliance operates at 240 V and draws a current of 2 A. Calculate its power.",
-      "options": {
-        "A": "120 W",
-        "B": "240 W",
-        "C": "480 W",
-        "D": "960 W"
-      },
-      "answer": "C",
-      "explanation": "Electrical power = VI = 240 × 2 = 480 W."
+      "question": "A ball is thrown vertically upwards with an initial velocity of [numerical value missing in source]. Calculate the maximum height reached. Take g = [value missing in source].",
+      "options": ["10 m", "20 m", "30 m", "40 m"],
+      "answer": "B",
+      "explanation": "The initial velocity and gravitational acceleration are missing from the supplied question. The supplied answer key gives 20 m, but the calculation cannot be verified without those values."
     },
     {
       "id": "phy-037",
-      "topic": "Magnetism",
-      "difficulty": "easy",
-      "question": "Which of the following materials is strongly attracted by a magnet?",
-      "options": {
-        "A": "Copper",
-        "B": "Aluminium",
-        "C": "Iron",
-        "D": "Glass"
-      },
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A body is dropped freely from a height of 50 m. Calculate the time taken to reach the ground. Take g = [value missing in source].",
+      "options": ["2 s", "3 s", "3.16 s", "5 s"],
       "answer": "C",
-      "explanation": "Iron is a ferromagnetic material and is strongly attracted by magnets."
+      "explanation": "For free fall from rest, h = ½gt². The supplied answer of 3.16 s corresponds approximately to g = 10 m/s²."
     },
     {
       "id": "phy-038",
-      "topic": "Electromagnetism",
-      "difficulty": "medium",
-      "question": "The direction of the magnetic field around a straight current-carrying conductor can be determined using",
-      "options": {
-        "A": "Fleming's left-hand rule",
-        "B": "Fleming's right-hand rule",
-        "C": "Right-hand grip rule",
-        "D": "Lenz's law"
-      },
-      "answer": "C",
-      "explanation": "The right-hand grip rule gives the direction of the magnetic field around a straight current-carrying conductor."
+      "topic": "Motion",
+      "difficulty": "easy",
+      "question": "The slope of a displacement-time graph represents:",
+      "options": ["Acceleration", "Velocity", "Distance", "Force"],
+      "answer": "B",
+      "explanation": "The gradient of a displacement-time graph is the rate of change of displacement with time, which is velocity."
     },
     {
       "id": "phy-039",
-      "topic": "Electromagnetic Induction",
+      "topic": "Motion",
       "difficulty": "medium",
-      "question": "The production of an electromotive force in a conductor when the magnetic flux linking it changes is known as",
-      "options": {
-        "A": "Electrolysis",
-        "B": "Electromagnetic induction",
-        "C": "Electrostatic induction",
-        "D": "Thermionic emission"
-      },
-      "answer": "B",
-      "explanation": "Electromagnetic induction occurs when a changing magnetic flux through a circuit induces an electromotive force."
+      "question": "A car starts from rest and moves with a uniform acceleration of [numerical acceleration missing in source]. Calculate the distance covered during the fifth second.",
+      "options": ["10 m", "16 m", "18 m", "20 m"],
+      "answer": "C",
+      "explanation": "The acceleration value is missing from the supplied question, so the calculation cannot be independently verified. The supplied answer key gives 18 m."
     },
     {
       "id": "phy-040",
-      "topic": "Modern Physics",
-      "difficulty": "medium",
-      "question": "The emission of electrons from a metal surface when light of sufficiently high frequency falls on it is called",
-      "options": {
-        "A": "Thermionic emission",
-        "B": "Photoelectric emission",
-        "C": "Radioactive decay",
-        "D": "Nuclear fission"
-      },
-      "answer": "B",
-      "explanation": "The photoelectric effect is the emission of electrons from a material when electromagnetic radiation of sufficiently high frequency strikes it."
+      "topic": "Motion",
+      "difficulty": "easy",
+      "question": "The property of a body that makes it resist any change in its state of rest or uniform motion is called:",
+      "options": ["Momentum", "Acceleration", "Inertia", "Velocity"],
+      "answer": "C",
+      "explanation": "Inertia is the property of matter that resists changes in its state of rest or uniform motion."
     }
   ]
 }
