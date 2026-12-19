@@ -1,567 +1,567 @@
 
 {
   "bankTitle": "Hezzgod Apex Academy — Biology",
-  "version": 2,
+  "version": 3,
   "questions": [
     {
       "id": "bio-001",
-      "topic": "Characteristics of Living Things",
+      "topic": "Nutrition",
       "difficulty": "easy",
-      "question": "Which of the following characteristics is common to all living organisms?",
+      "question": "The process by which living organisms obtain and utilise food is known as ______.",
       "options": {
-        "A": "Ability to move from place to place",
-        "B": "Ability to photosynthesise",
-        "C": "Respiration",
-        "D": "Possession of a backbone"
-      },
-      "answer": "C",
-      "explanation": "All living organisms respire to release energy from food. Not all organisms move from place to place, photosynthesise or possess backbones."
-    },
-    {
-      "id": "bio-002",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "easy",
-      "question": "The ability of an organism to respond to changes in its environment is known as ______.",
-      "options": {
-        "A": "Nutrition",
-        "B": "Sensitivity",
+        "A": "Respiration",
+        "B": "Nutrition",
         "C": "Excretion",
         "D": "Reproduction"
       },
       "answer": "B",
-      "explanation": "Sensitivity is the ability of an organism to detect and respond to stimuli in its environment."
+      "explanation": "Nutrition is the process by which organisms obtain and utilise food for energy, growth and repair."
+    },
+    {
+      "id": "bio-002",
+      "topic": "Nutrition",
+      "difficulty": "easy",
+      "question": "Which of the following is NOT a major importance of food to living organisms?",
+      "options": {
+        "A": "Providing energy",
+        "B": "Growth and development",
+        "C": "Repair of worn-out tissues",
+        "D": "Production of sunlight"
+      },
+      "answer": "D",
+      "explanation": "Food supplies energy and materials for growth and tissue repair, but it does not produce sunlight."
     },
     {
       "id": "bio-003",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "Which of the following is an example of a growth response in plants?",
+      "topic": "Types of Nutrition",
+      "difficulty": "easy",
+      "question": "Organisms that manufacture their own organic food from simple inorganic substances are called ______.",
       "options": {
-        "A": "A plant bending towards light",
-        "B": "A leaf falling from a tree",
-        "C": "A seed being dispersed by wind",
-        "D": "A fruit being eaten by an animal"
+        "A": "Heterotrophs",
+        "B": "Parasites",
+        "C": "Autotrophs",
+        "D": "Saprophytes"
       },
-      "answer": "A",
-      "explanation": "A plant bending towards light is positive phototropism, a directional growth response to light."
+      "answer": "C",
+      "explanation": "Autotrophs manufacture their own organic food using simple inorganic substances."
     },
     {
       "id": "bio-004",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "The removal of metabolic waste products from the body of an organism is called ______.",
+      "topic": "Types of Nutrition",
+      "difficulty": "easy",
+      "question": "Which of the following organisms obtains its food directly from other organisms?",
       "options": {
-        "A": "Egestion",
-        "B": "Digestion",
-        "C": "Excretion",
-        "D": "Assimilation"
+        "A": "Green plants",
+        "B": "Heterotrophs",
+        "C": "Algae",
+        "D": "Photosynthetic bacteria"
       },
-      "answer": "C",
-      "explanation": "Excretion is the removal of metabolic waste products such as carbon dioxide and urea."
+      "answer": "B",
+      "explanation": "Heterotrophs depend on other organisms or organic materials for their food."
     },
     {
       "id": "bio-005",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "easy",
-      "question": "Which of the following processes enables organisms to obtain energy from food?",
+      "topic": "Types of Nutrition",
+      "difficulty": "medium",
+      "question": "Which of the following pairs consists entirely of autotrophic organisms?",
       "options": {
-        "A": "Respiration",
-        "B": "Excretion",
-        "C": "Reproduction",
-        "D": "Sensitivity"
+        "A": "Mushroom and maize",
+        "B": "Grass and Spirogyra",
+        "C": "Amoeba and Euglena",
+        "D": "Rhizopus and fern"
       },
-      "answer": "A",
-      "explanation": "Respiration releases energy from organic substances for cellular activities."
+      "answer": "B",
+      "explanation": "Grass and Spirogyra contain photosynthetic pigments and can manufacture their own food."
     },
     {
       "id": "bio-006",
-      "topic": "Characteristics of Living Things",
+      "topic": "Types of Nutrition",
       "difficulty": "medium",
-      "question": "A green plant manufactures its own food through the process of ______.",
+      "question": "Which of the following organisms exhibits both autotrophic and heterotrophic nutrition?",
       "options": {
-        "A": "Transpiration",
+        "A": "Mushroom",
+        "B": "Euglena",
+        "C": "Human being",
+        "D": "Rhizopus"
+      },
+      "answer": "B",
+      "explanation": "Euglena can photosynthesise in the presence of light and obtain food heterotrophically under suitable conditions."
+    },
+    {
+      "id": "bio-007",
+      "topic": "Types of Nutrition",
+      "difficulty": "easy",
+      "question": "Holozoic nutrition involves the ______.",
+      "options": {
+        "A": "Absorption of nutrients from dead organic matter",
+        "B": "Manufacture of food using sunlight",
+        "C": "Ingestion and digestion of food",
+        "D": "Obtaining food from a living host"
+      },
+      "answer": "C",
+      "explanation": "Holozoic nutrition involves ingestion, digestion, absorption, assimilation and egestion."
+    },
+    {
+      "id": "bio-008",
+      "topic": "Types of Nutrition",
+      "difficulty": "easy",
+      "question": "Which of the following organisms exhibits holozoic nutrition?",
+      "options": {
+        "A": "Mushroom",
+        "B": "Tapeworm",
+        "C": "Amoeba",
+        "D": "Bread mould"
+      },
+      "answer": "C",
+      "explanation": "Amoeba exhibits holozoic nutrition by engulfing food particles with its pseudopodia."
+    },
+    {
+      "id": "bio-009",
+      "topic": "Types of Nutrition",
+      "difficulty": "medium",
+      "question": "The mode of nutrition in which organisms feed on dead and decaying organic materials is called ______.",
+      "options": {
+        "A": "Parasitic nutrition",
+        "B": "Saprophytic nutrition",
+        "C": "Holozoic nutrition",
+        "D": "Autotrophic nutrition"
+      },
+      "answer": "B",
+      "explanation": "Saprophytes obtain nutrients from dead and decaying organic materials by external digestion and absorption."
+    },
+    {
+      "id": "bio-010",
+      "topic": "Types of Nutrition",
+      "difficulty": "easy",
+      "question": "Which of the following organisms is a saprophyte?",
+      "options": {
+        "A": "Tapeworm",
+        "B": "Mushroom",
+        "C": "Human being",
+        "D": "Louse"
+      },
+      "answer": "B",
+      "explanation": "Mushrooms are fungi that obtain nutrients from organic matter through saprophytic nutrition."
+    },
+    {
+      "id": "bio-011",
+      "topic": "Types of Nutrition",
+      "difficulty": "easy",
+      "question": "An organism that obtains food from another living organism, usually causing harm to it, is called a ______.",
+      "options": {
+        "A": "Producer",
+        "B": "Saprophyte",
+        "C": "Parasite",
+        "D": "Decomposer"
+      },
+      "answer": "C",
+      "explanation": "A parasite obtains nutrients from a living organism known as its host, usually causing harm to the host."
+    },
+    {
+      "id": "bio-012",
+      "topic": "Types of Nutrition",
+      "difficulty": "medium",
+      "question": "Which of the following organisms is an example of an endoparasite?",
+      "options": {
+        "A": "Louse",
+        "B": "Tick",
+        "C": "Tapeworm",
+        "D": "Mosquito"
+      },
+      "answer": "C",
+      "explanation": "Tapeworm lives inside the intestine of its host and is therefore an endoparasite."
+    },
+    {
+      "id": "bio-013",
+      "topic": "Types of Nutrition",
+      "difficulty": "medium",
+      "question": "Which of the following organisms is an example of an ectoparasite?",
+      "options": {
+        "A": "Tapeworm",
+        "B": "Roundworm",
+        "C": "Louse",
+        "D": "Liver fluke"
+      },
+      "answer": "C",
+      "explanation": "A louse lives on the external surface of its host and feeds on its blood."
+    },
+    {
+      "id": "bio-014",
+      "topic": "Types of Nutrition",
+      "difficulty": "medium",
+      "question": "Cuscuta obtains nutrients from another plant through specialised structures called ______.",
+      "options": {
+        "A": "Root hairs",
+        "B": "Haustoria",
+        "C": "Stomata",
+        "D": "Rhizoids"
+      },
+      "answer": "B",
+      "explanation": "Cuscuta is a parasitic plant that uses haustoria to penetrate the tissues of its host and obtain nutrients."
+    },
+    {
+      "id": "bio-015",
+      "topic": "Types of Nutrition",
+      "difficulty": "medium",
+      "question": "The relationship between two organisms in which both benefit from their association is called ______.",
+      "options": {
+        "A": "Parasitism",
+        "B": "Predation",
+        "C": "Mutualism",
+        "D": "Competition"
+      },
+      "answer": "C",
+      "explanation": "Mutualism is a relationship in which both participating organisms benefit."
+    },
+    {
+      "id": "bio-016",
+      "topic": "Types of Nutrition",
+      "difficulty": "medium",
+      "question": "The association between an alga and a fungus in a lichen is an example of ______.",
+      "options": {
+        "A": "Parasitism",
+        "B": "Mutualism",
+        "C": "Predation",
+        "D": "Competition"
+      },
+      "answer": "B",
+      "explanation": "In lichens, the alga manufactures food while the fungus provides protection, water and minerals."
+    },
+    {
+      "id": "bio-017",
+      "topic": "Types of Nutrition",
+      "difficulty": "medium",
+      "question": "Which of the following best describes carnivorous plants?",
+      "options": {
+        "A": "They depend entirely on animals for food.",
+        "B": "They trap and digest small animals to obtain additional nutrients.",
+        "C": "They cannot carry out photosynthesis.",
+        "D": "They obtain food only from dead organisms."
+      },
+      "answer": "B",
+      "explanation": "Carnivorous plants photosynthesise but trap and digest small animals to supplement nutrients, especially nitrogen."
+    },
+    {
+      "id": "bio-018",
+      "topic": "Types of Nutrition",
+      "difficulty": "medium",
+      "question": "Which of the following plants is carnivorous?",
+      "options": {
+        "A": "Maize",
+        "B": "Sundew",
+        "C": "Mango",
+        "D": "Cassava"
+      },
+      "answer": "B",
+      "explanation": "Sundew is a carnivorous plant that traps insects using sticky glandular structures on its leaves."
+    },
+    {
+      "id": "bio-019",
+      "topic": "Photosynthesis",
+      "difficulty": "easy",
+      "question": "The process by which green plants manufacture food using light energy is called ______.",
+      "options": {
+        "A": "Respiration",
         "B": "Photosynthesis",
-        "C": "Respiration",
+        "C": "Transpiration",
         "D": "Fermentation"
       },
       "answer": "B",
       "explanation": "Photosynthesis is the process by which green plants use light energy to manufacture organic food from carbon dioxide and water."
     },
     {
-      "id": "bio-007",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "Which of the following best distinguishes growth in living organisms from an increase in the size of a non-living object?",
-      "options": {
-        "A": "Growth in living organisms occurs only externally",
-        "B": "Living organisms grow by internal cell division and enlargement",
-        "C": "Non-living objects cannot increase in size",
-        "D": "Living organisms grow only when exposed to sunlight"
-      },
-      "answer": "B",
-      "explanation": "Living organisms generally grow through internal processes involving cell division and cell enlargement."
-    },
-    {
-      "id": "bio-008",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "easy",
-      "question": "Which of the following is NOT a characteristic of living things?",
-      "options": {
-        "A": "Respiration",
-        "B": "Reproduction",
-        "C": "Sensitivity",
-        "D": "Rusting"
-      },
-      "answer": "D",
-      "explanation": "Rusting is a chemical process that occurs in metals and is not a characteristic of living organisms."
-    },
-    {
-      "id": "bio-009",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "The process by which organisms produce offspring of their own kind is known as ______.",
-      "options": {
-        "A": "Growth",
-        "B": "Reproduction",
-        "C": "Nutrition",
-        "D": "Excretion"
-      },
-      "answer": "B",
-      "explanation": "Reproduction is the biological process through which organisms produce new individuals of their species."
-    },
-    {
-      "id": "bio-010",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "Which of the following is an example of locomotion?",
-      "options": {
-        "A": "A sunflower bending towards sunlight",
-        "B": "A fish swimming in water",
-        "C": "A root growing towards water",
-        "D": "A leaf opening in the morning"
-      },
-      "answer": "B",
-      "explanation": "Locomotion is movement of an organism from one place to another. A fish swimming is an example."
-    },
-    {
-      "id": "bio-011",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "Which of the following organisms is an autotroph?",
-      "options": {
-        "A": "Mushroom",
-        "B": "Human being",
-        "C": "Green grass",
-        "D": "Tapeworm"
-      },
-      "answer": "C",
-      "explanation": "Green grass is autotrophic because it manufactures its own food through photosynthesis."
-    },
-    {
-      "id": "bio-012",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "Amoeba moves from one place to another using ______.",
-      "options": {
-        "A": "Cilia",
-        "B": "Flagella",
-        "C": "Pseudopodia",
-        "D": "Setae"
-      },
-      "answer": "C",
-      "explanation": "Amoeba uses temporary cytoplasmic projections called pseudopodia for movement and feeding."
-    },
-    {
-      "id": "bio-013",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "easy",
-      "question": "Which of the following processes involves the breakdown of complex food substances into simpler soluble substances?",
-      "options": {
-        "A": "Digestion",
-        "B": "Excretion",
-        "C": "Reproduction",
-        "D": "Transpiration"
-      },
-      "answer": "A",
-      "explanation": "Digestion breaks down complex food molecules into simpler substances that can be absorbed."
-    },
-    {
-      "id": "bio-014",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "The maintenance of a relatively constant internal environment in an organism is called ______.",
-      "options": {
-        "A": "Metabolism",
-        "B": "Homeostasis",
-        "C": "Adaptation",
-        "D": "Evolution"
-      },
-      "answer": "B",
-      "explanation": "Homeostasis involves maintaining stable internal conditions despite changes in the external environment."
-    },
-    {
-      "id": "bio-015",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "Which of the following is an example of a response to a stimulus in humans?",
-      "options": {
-        "A": "The production of seeds",
-        "B": "Withdrawal of the hand from a hot object",
-        "C": "The formation of fruits",
-        "D": "The germination of pollen grains"
-      },
-      "answer": "B",
-      "explanation": "Withdrawing the hand from a hot object is a response to the stimulus of heat."
-    },
-    {
-      "id": "bio-016",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "Which of the following statements about metabolism is correct?",
-      "options": {
-        "A": "It refers only to the removal of waste",
-        "B": "It includes all chemical reactions occurring in living cells",
-        "C": "It occurs only in plants",
-        "D": "It refers only to the digestion of food"
-      },
-      "answer": "B",
-      "explanation": "Metabolism includes all chemical reactions in an organism, including anabolism and catabolism."
-    },
-    {
-      "id": "bio-017",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "Which of the following is an example of asexual reproduction?",
-      "options": {
-        "A": "Fusion of sperm and egg",
-        "B": "Binary fission in Amoeba",
-        "C": "Fertilisation in humans",
-        "D": "Pollination in flowering plants"
-      },
-      "answer": "B",
-      "explanation": "Binary fission is a form of asexual reproduction in which one organism divides into two daughter organisms."
-    },
-    {
-      "id": "bio-018",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "Which of the following structures is primarily responsible for controlling most activities in a typical animal cell?",
-      "options": {
-        "A": "Cell wall",
-        "B": "Nucleus",
-        "C": "Vacuole",
-        "D": "Cell membrane"
-      },
-      "answer": "B",
-      "explanation": "The nucleus contains genetic material and regulates many cellular activities."
-    },
-    {
-      "id": "bio-019",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "easy",
-      "question": "Which of the following is a correct sequence of levels of biological organisation?",
-      "options": {
-        "A": "Organ, cell, tissue, system, organism",
-        "B": "Cell, tissue, organ, system, organism",
-        "C": "Tissue, cell, system, organ, organism",
-        "D": "Cell, organ, tissue, organism, system"
-      },
-      "answer": "B",
-      "explanation": "Cells form tissues, tissues form organs, organs form organ systems, and organ systems make up an organism."
-    },
-    {
       "id": "bio-020",
-      "topic": "Characteristics of Living Things",
-      "difficulty": "medium",
-      "question": "A seed may remain inactive for a long period until favourable conditions become available. This condition is known as ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "easy",
+      "question": "Which of the following substances is essential for photosynthesis?",
       "options": {
-        "A": "Transpiration",
-        "B": "Dormancy",
-        "C": "Germination",
-        "D": "Fertilisation"
+        "A": "Oxygen",
+        "B": "Nitrogen gas",
+        "C": "Carbon dioxide",
+        "D": "Hydrogen gas"
       },
-      "answer": "B",
-      "explanation": "Dormancy is a period of reduced metabolic activity during which a viable seed remains inactive until conditions favour germination."
+      "answer": "C",
+      "explanation": "Carbon dioxide is a raw material used by green plants during photosynthesis."
     },
     {
       "id": "bio-021",
-      "topic": "Basic Genetics",
+      "topic": "Photosynthesis",
       "difficulty": "easy",
-      "question": "Genetics is the branch of biology concerned with the study of ______.",
+      "question": "The green pigment responsible for absorbing light energy during photosynthesis is ______.",
       "options": {
-        "A": "Classification of organisms",
-        "B": "Heredity and variation",
-        "C": "Ecological relationships",
-        "D": "Evolution of fossils"
+        "A": "Haemoglobin",
+        "B": "Chlorophyll",
+        "C": "Melanin",
+        "D": "Carotene"
       },
       "answer": "B",
-      "explanation": "Genetics studies heredity, the transmission of characteristics from parents to offspring, and variation among organisms."
+      "explanation": "Chlorophyll absorbs light energy required for photosynthesis."
     },
     {
       "id": "bio-022",
-      "topic": "Basic Genetics",
-      "difficulty": "easy",
-      "question": "The transmission of characteristics from parents to offspring is called ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "Which of the following is released into the atmosphere during photosynthesis?",
       "options": {
-        "A": "Variation",
-        "B": "Heredity",
-        "C": "Mutation",
-        "D": "Adaptation"
+        "A": "Carbon dioxide",
+        "B": "Nitrogen",
+        "C": "Oxygen",
+        "D": "Hydrogen"
       },
-      "answer": "B",
-      "explanation": "Heredity is the passing of genetic information and traits from parents to their offspring."
+      "answer": "C",
+      "explanation": "Oxygen is released as a by-product of photosynthesis when water molecules are split during the light-dependent reactions."
     },
     {
       "id": "bio-023",
-      "topic": "Basic Genetics",
-      "difficulty": "easy",
-      "question": "The basic unit of heredity is the ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "Which of the following conditions is necessary for the production of starch in a green leaf?",
       "options": {
-        "A": "Cell",
-        "B": "Tissue",
-        "C": "Gene",
-        "D": "Organ"
+        "A": "Absence of light",
+        "B": "Presence of light",
+        "C": "Absence of chlorophyll",
+        "D": "Absence of carbon dioxide"
       },
-      "answer": "C",
-      "explanation": "A gene is a unit of hereditary information that influences a particular characteristic."
+      "answer": "B",
+      "explanation": "Light supplies the energy required for photosynthesis, which produces carbohydrates that can be stored as starch."
     },
     {
       "id": "bio-024",
-      "topic": "Basic Genetics",
-      "difficulty": "easy",
-      "question": "Genes are located on structures known as ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "A leaf is boiled in alcohol during the starch test in order to ______.",
       "options": {
-        "A": "Ribosomes",
-        "B": "Chromosomes",
-        "C": "Lysosomes",
-        "D": "Centrioles"
+        "A": "Remove chlorophyll",
+        "B": "Destroy starch",
+        "C": "Remove water",
+        "D": "Increase its starch content"
       },
-      "answer": "B",
-      "explanation": "Genes are segments of DNA arranged along chromosomes."
+      "answer": "A",
+      "explanation": "Alcohol removes chlorophyll from the leaf, making the blue-black colour produced by iodine easier to observe."
     },
     {
       "id": "bio-025",
-      "topic": "Basic Genetics",
-      "difficulty": "medium",
-      "question": "The alternative forms of a gene controlling the same characteristic are called ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "easy",
+      "question": "Which substance is used to test for the presence of starch in a leaf?",
       "options": {
-        "A": "Alleles",
-        "B": "Gametes",
-        "C": "Chromatids",
-        "D": "Enzymes"
+        "A": "Benedict's solution",
+        "B": "Iodine solution",
+        "C": "Biuret reagent",
+        "D": "Ethanol"
       },
-      "answer": "A",
-      "explanation": "Alleles are different forms of the same gene found at corresponding positions on homologous chromosomes."
+      "answer": "B",
+      "explanation": "Iodine solution turns blue-black in the presence of starch."
     },
     {
       "id": "bio-026",
-      "topic": "Basic Genetics",
-      "difficulty": "easy",
-      "question": "An organism with two identical alleles for a particular characteristic is described as ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "Which of the following factors can limit the rate of photosynthesis?",
       "options": {
-        "A": "Heterozygous",
-        "B": "Homozygous",
-        "C": "Hybrid",
-        "D": "Dominant"
+        "A": "Light intensity",
+        "B": "Wind direction only",
+        "C": "Soil colour",
+        "D": "Leaf shape only"
       },
-      "answer": "B",
-      "explanation": "A homozygous organism possesses two identical alleles, such as TT or tt, for a gene."
+      "answer": "A",
+      "explanation": "Light intensity is one of the major factors affecting the rate of photosynthesis."
     },
     {
       "id": "bio-027",
-      "topic": "Basic Genetics",
-      "difficulty": "easy",
-      "question": "An organism with two different alleles for a particular characteristic is described as ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "A plant is kept in darkness for 48 hours before testing one of its leaves for starch. The purpose is to ______.",
       "options": {
-        "A": "Homozygous",
-        "B": "Recessive",
-        "C": "Heterozygous",
-        "D": "Pure-breeding"
+        "A": "Increase chlorophyll production",
+        "B": "Remove stored starch",
+        "C": "Increase water absorption",
+        "D": "Stop respiration permanently"
       },
-      "answer": "C",
-      "explanation": "A heterozygous organism has two different alleles for a particular gene, such as Tt."
+      "answer": "B",
+      "explanation": "Destarching allows the plant to use up previously stored starch so that newly produced starch can be detected during the experiment."
     },
     {
       "id": "bio-028",
-      "topic": "Basic Genetics",
-      "difficulty": "easy",
-      "question": "A dominant allele is one that ______.",
+      "topic": "Nutrition in Animals",
+      "difficulty": "medium",
+      "question": "Which of the following is the correct sequence of processes involved in holozoic nutrition?",
       "options": {
-        "A": "Is expressed only when two copies are present",
-        "B": "Is expressed in a heterozygous condition",
-        "C": "Is always harmful",
-        "D": "Cannot be inherited"
+        "A": "Digestion, ingestion, egestion, absorption, assimilation",
+        "B": "Ingestion, digestion, absorption, assimilation, egestion",
+        "C": "Absorption, ingestion, digestion, assimilation, egestion",
+        "D": "Assimilation, ingestion, digestion, absorption, egestion"
       },
       "answer": "B",
-      "explanation": "A dominant allele is expressed in the phenotype even when only one copy is present in a heterozygote under complete dominance."
+      "explanation": "Holozoic nutrition involves ingestion, digestion, absorption, assimilation and finally egestion of undigested materials."
     },
     {
       "id": "bio-029",
-      "topic": "Basic Genetics",
-      "difficulty": "medium",
-      "question": "Which of the following represents the genotype of a heterozygous tall pea plant if T represents tallness and t represents dwarfness?",
+      "topic": "Nutrition in Animals",
+      "difficulty": "easy",
+      "question": "The taking of food into the body is known as ______.",
       "options": {
-        "A": "TT",
-        "B": "tt",
-        "C": "Tt",
-        "D": "T"
+        "A": "Assimilation",
+        "B": "Absorption",
+        "C": "Ingestion",
+        "D": "Egestion"
       },
       "answer": "C",
-      "explanation": "Tt contains two different alleles and therefore represents a heterozygous genotype."
+      "explanation": "Ingestion is the process of taking food into the body through the mouth or another feeding structure."
     },
     {
       "id": "bio-030",
-      "topic": "Basic Genetics",
-      "difficulty": "medium",
-      "question": "The observable characteristics of an organism are collectively referred to as its ______.",
+      "topic": "Nutrition in Animals",
+      "difficulty": "easy",
+      "question": "The movement of digested food substances into the blood or lymph is called ______.",
       "options": {
-        "A": "Genotype",
-        "B": "Phenotype",
-        "C": "Allele",
-        "D": "Genome"
+        "A": "Egestion",
+        "B": "Absorption",
+        "C": "Ingestion",
+        "D": "Digestion"
       },
       "answer": "B",
-      "explanation": "Phenotype refers to the observable characteristics of an organism resulting from its genotype and environmental influences."
+      "explanation": "Absorption is the movement of digested nutrients through the intestinal wall into the blood or lymph."
     },
     {
       "id": "bio-031",
-      "topic": "Basic Genetics",
+      "topic": "Nutrition in Animals",
       "difficulty": "medium",
-      "question": "The genetic constitution of an organism is known as its ______.",
+      "question": "The use of absorbed food substances by body cells is referred to as ______.",
       "options": {
-        "A": "Phenotype",
-        "B": "Genotype",
-        "C": "Variation",
-        "D": "Adaptation"
+        "A": "Assimilation",
+        "B": "Egestion",
+        "C": "Ingestion",
+        "D": "Defaecation"
       },
-      "answer": "B",
-      "explanation": "Genotype refers to the genetic makeup or allele combination of an organism."
+      "answer": "A",
+      "explanation": "Assimilation is the incorporation and utilisation of absorbed nutrients by body cells."
     },
     {
       "id": "bio-032",
-      "topic": "Basic Genetics — Mendelian Inheritance",
+      "topic": "Nutrition in Animals",
       "difficulty": "medium",
-      "question": "In pea plants, tallness (T) is dominant over dwarfness (t). What will be the phenotype of a plant with genotype Tt?",
+      "question": "Which of the following organisms obtains food by engulfing it with pseudopodia?",
       "options": {
-        "A": "Dwarf",
-        "B": "Tall",
-        "C": "Intermediate",
-        "D": "Unable to determine"
+        "A": "Paramecium",
+        "B": "Amoeba",
+        "C": "Mushroom",
+        "D": "Tapeworm"
       },
       "answer": "B",
-      "explanation": "The dominant allele T masks the recessive allele t, so a Tt plant is tall."
+      "explanation": "Amoeba uses pseudopodia to surround and engulf food particles during phagocytosis."
     },
     {
       "id": "bio-033",
-      "topic": "Basic Genetics — Mendelian Inheritance",
+      "topic": "Nutrition in Animals",
       "difficulty": "medium",
-      "question": "If two heterozygous tall pea plants (Tt × Tt) are crossed, what is the expected genotypic ratio of their offspring?",
+      "question": "The feeding structure used by Paramecium to direct food particles into its oral groove is ______.",
       "options": {
-        "A": "3:1",
-        "B": "1:1",
-        "C": "1:2:1",
-        "D": "9:3:3:1"
+        "A": "Flagella",
+        "B": "Pseudopodia",
+        "C": "Cilia",
+        "D": "Tentacles"
       },
       "answer": "C",
-      "explanation": "The cross Tt × Tt produces TT, Tt, Tt and tt, giving a genotypic ratio of 1 TT : 2 Tt : 1 tt."
+      "explanation": "Paramecium uses cilia to create water currents that direct food particles towards its oral groove."
     },
     {
       "id": "bio-034",
-      "topic": "Basic Genetics — Mendelian Inheritance",
-      "difficulty": "medium",
-      "question": "In a monohybrid cross between two heterozygous tall plants (Tt × Tt), what is the expected phenotypic ratio?",
+      "topic": "Food Nutrients",
+      "difficulty": "easy",
+      "question": "Which class of food is the main source of energy in the human diet?",
       "options": {
-        "A": "1 tall : 1 dwarf",
-        "B": "3 tall : 1 dwarf",
-        "C": "1 tall : 2 dwarf",
-        "D": "2 tall : 2 dwarf"
+        "A": "Vitamins",
+        "B": "Carbohydrates",
+        "C": "Mineral salts",
+        "D": "Water"
       },
       "answer": "B",
-      "explanation": "Three offspring genotypes (TT, Tt and Tt) are tall, while one (tt) is dwarf, giving a 3:1 phenotypic ratio."
+      "explanation": "Carbohydrates are the body's major immediate source of energy."
     },
     {
       "id": "bio-035",
-      "topic": "Basic Genetics — Mendelian Inheritance",
-      "difficulty": "medium",
-      "question": "A pure-breeding tall pea plant (TT) is crossed with a dwarf plant (tt). What proportion of the F1 offspring will be tall?",
+      "topic": "Food Nutrients",
+      "difficulty": "easy",
+      "question": "Which nutrient is mainly responsible for the growth and repair of worn-out body tissues?",
       "options": {
-        "A": "25%",
-        "B": "50%",
-        "C": "75%",
-        "D": "100%"
+        "A": "Proteins",
+        "B": "Fats",
+        "C": "Vitamins",
+        "D": "Carbohydrates"
       },
-      "answer": "D",
-      "explanation": "All offspring receive T from the tall parent and t from the dwarf parent, producing Tt genotypes. All are tall."
+      "answer": "A",
+      "explanation": "Proteins provide amino acids required for the growth and repair of body tissues."
     },
     {
       "id": "bio-036",
-      "topic": "Basic Genetics — Mendelian Inheritance",
-      "difficulty": "medium",
-      "question": "Which of the following crosses is known as a test cross?",
+      "topic": "Food Nutrients",
+      "difficulty": "easy",
+      "question": "Which of the following nutrients provides the greatest amount of energy per gram?",
       "options": {
-        "A": "Crossing an organism with a homozygous dominant organism",
-        "B": "Crossing an organism with a homozygous recessive organism",
-        "C": "Crossing two homozygous dominant organisms",
-        "D": "Crossing two organisms of different species"
+        "A": "Carbohydrates",
+        "B": "Proteins",
+        "C": "Fats",
+        "D": "Vitamins"
       },
-      "answer": "B",
-      "explanation": "A test cross involves crossing an individual with a dominant phenotype but unknown genotype with a homozygous recessive individual."
+      "answer": "C",
+      "explanation": "Fats provide approximately 9 kcal per gram, while carbohydrates and proteins provide approximately 4 kcal per gram."
     },
     {
       "id": "bio-037",
-      "topic": "Basic Genetics — Variation",
+      "topic": "Food Nutrients",
       "difficulty": "medium",
-      "question": "Which of the following is an example of continuous variation in humans?",
+      "question": "A deficiency of vitamin C in the human diet may lead to ______.",
       "options": {
-        "A": "Blood group",
-        "B": "Ability to roll the tongue",
-        "C": "Body height",
-        "D": "Sex"
+        "A": "Rickets",
+        "B": "Scurvy",
+        "C": "Night blindness",
+        "D": "Beriberi"
       },
-      "answer": "C",
-      "explanation": "Body height shows a continuous range of values and is influenced by several genes and environmental factors."
+      "answer": "B",
+      "explanation": "Vitamin C deficiency causes scurvy, which may result in bleeding gums and poor wound healing."
     },
     {
       "id": "bio-038",
-      "topic": "Basic Genetics — Variation",
+      "topic": "Food Nutrients",
       "difficulty": "medium",
-      "question": "Which of the following is an example of discontinuous variation?",
+      "question": "Which vitamin is essential for normal vision, particularly in dim light?",
       "options": {
-        "A": "Body weight",
-        "B": "Body height",
-        "C": "Skin colour",
-        "D": "ABO blood group"
+        "A": "Vitamin A",
+        "B": "Vitamin B",
+        "C": "Vitamin C",
+        "D": "Vitamin D"
       },
-      "answer": "D",
-      "explanation": "ABO blood groups fall into distinct categories: A, B, AB and O."
+      "answer": "A",
+      "explanation": "Vitamin A is required for the formation of visual pigments. Its deficiency may cause night blindness."
     },
     {
       "id": "bio-039",
-      "topic": "Basic Genetics — Chromosomes",
+      "topic": "Food Nutrients",
       "difficulty": "medium",
-      "question": "How many chromosomes are normally found in a human somatic cell?",
+      "question": "A deficiency of iodine in the diet can result in ______.",
       "options": {
-        "A": "23",
-        "B": "44",
-        "C": "46",
-        "D": "48"
+        "A": "Anaemia",
+        "B": "Goitre",
+        "C": "Scurvy",
+        "D": "Rickets"
       },
-      "answer": "C",
-      "explanation": "Human somatic cells normally contain 46 chromosomes arranged in 23 pairs."
+      "answer": "B",
+      "explanation": "Iodine is needed for thyroid hormone production. Its deficiency may cause enlargement of the thyroid gland, known as goitre."
     },
     {
       "id": "bio-040",
-      "topic": "Basic Genetics — Sex Determination",
+      "topic": "Food Nutrients",
       "difficulty": "medium",
-      "question": "Which combination of sex chromosomes is normally found in a human female?",
+      "question": "Which of the following is the most suitable food combination for a balanced diet?",
       "options": {
-        "A": "XY",
-        "B": "XX",
-        "C": "YY",
-        "D": "XO"
+        "A": "Rice and sugar only",
+        "B": "Meat and oil only",
+        "C": "Rice, beans, vegetables and fruits",
+        "D": "Bread and butter only"
       },
-      "answer": "B",
-      "explanation": "A typical human female has two X chromosomes (XX), while a typical human male has XY."
+      "answer": "C",
+      "explanation": "A balanced diet contains appropriate proportions of carbohydrates, proteins, fats, vitamins, minerals, water and fibre."
     }
   ]
 }
