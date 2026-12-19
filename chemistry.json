@@ -1,366 +1,567 @@
+
 {
   "bankTitle": "Hezzgod Apex Academy — Chemistry",
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "id": "chem-001",
-      "topic": "Nuclear Chemistry",
+      "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "Nuclear chemistry is concerned with changes that occur in the",
-      "options": ["electrons of atoms", "nucleus of atoms", "orbitals of atoms", "neutrons alone"],
+      "question": "Which of the following techniques is most suitable for separating a mixture of kerosene and water?",
+      "options": [
+        "Filtration",
+        "Separating funnel",
+        "Sublimation",
+        "Fractional distillation"
+      ],
       "answer": "B",
-      "explanation": "Nuclear chemistry studies changes involving the atomic nucleus, including radioactive decay and nuclear reactions."
+      "explanation": "A separating funnel separates immiscible liquids such as kerosene and water because they form distinct layers."
     },
     {
       "id": "chem-002",
       "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "A mixture of sand and iron filings can be separated by",
-      "options": ["filtration", "magnetic separation", "evaporation", "distillation"],
-      "answer": "B",
-      "explanation": "Iron is magnetic while sand is not. A magnet can therefore attract and separate the iron filings."
+      "question": "The separation of coloured components of ink can best be achieved by:",
+      "options": [
+        "Evaporation",
+        "Crystallisation",
+        "Chromatography",
+        "Filtration"
+      ],
+      "answer": "C",
+      "explanation": "Chromatography separates components of a mixture based on their different rates of movement through a stationary medium."
     },
     {
       "id": "chem-003",
-      "topic": "Radioactivity",
+      "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "Radioactivity is the",
-      "options": ["induced emission of radiation from stable nuclei", "spontaneous emission of radiation from unstable nuclei", "absorption of radiation by stable nuclei", "splitting of electrons from atoms"],
-      "answer": "B",
-      "explanation": "Radioactivity is the spontaneous disintegration of unstable atomic nuclei accompanied by the emission of radiation."
+      "question": "Which method is suitable for separating ammonium chloride from sodium chloride?",
+      "options": [
+        "Sublimation",
+        "Filtration",
+        "Decantation",
+        "Fractional distillation"
+      ],
+      "answer": "A",
+      "explanation": "Ammonium chloride sublimes on heating, while sodium chloride remains behind."
     },
     {
       "id": "chem-004",
       "topic": "Separation Techniques",
-      "difficulty": "medium",
-      "question": "A student wants to obtain pure water from muddy water. Which combination is best?",
-      "options": ["Sieving then evaporation", "Filtration then distillation", "Decantation then sublimation", "Chromatography then filtration"],
-      "answer": "B",
-      "explanation": "Filtration removes insoluble mud, while distillation separates pure water from dissolved impurities."
+      "difficulty": "easy",
+      "question": "The process used to obtain pure water from seawater is:",
+      "options": [
+        "Simple distillation",
+        "Filtration",
+        "Sublimation",
+        "Chromatography"
+      ],
+      "answer": "A",
+      "explanation": "During simple distillation, water evaporates and is condensed, leaving dissolved salts behind."
     },
     {
       "id": "chem-005",
-      "topic": "Radioactivity",
-      "difficulty": "easy",
-      "question": "Radioactivity was discovered in 1896 by",
-      "options": ["Marie Curie", "J.J. Thomson", "Henri Becquerel", "Ernest Rutherford"],
-      "answer": "C",
-      "explanation": "Henri Becquerel discovered natural radioactivity in 1896 while investigating uranium salts."
+      "topic": "Separation Techniques",
+      "difficulty": "medium",
+      "question": "Which of the following mixtures is best separated by fractional distillation?",
+      "options": [
+        "Sand and water",
+        "Ethanol and water",
+        "Iron filings and sulphur",
+        "Oil and water"
+      ],
+      "answer": "B",
+      "explanation": "Fractional distillation is used to separate miscible liquids with relatively close boiling points. Ethanol and water form an azeotrope, so ordinary fractional distillation cannot produce completely pure ethanol."
     },
     {
       "id": "chem-006",
       "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "Which method is used to separate a mixture of salt and water to get back the salt?",
-      "options": ["Filtration", "Evaporation", "Sublimation", "Separating funnel"],
+      "question": "The separation of an insoluble solid from a liquid is commonly achieved by:",
+      "options": [
+        "Distillation",
+        "Filtration",
+        "Chromatography",
+        "Sublimation"
+      ],
       "answer": "B",
-      "explanation": "Evaporation removes the water as vapour, leaving the dissolved salt behind."
+      "explanation": "Filtration separates an insoluble solid from a liquid using a porous material such as filter paper."
     },
     {
       "id": "chem-007",
-      "topic": "Radioactivity",
-      "difficulty": "easy",
-      "question": "Which of the following is a radioactive substance?",
-      "options": ["Sodium", "Calcium", "Uranium", "Aluminium"],
-      "answer": "C",
-      "explanation": "Uranium is a naturally occurring radioactive element with unstable isotopes."
+      "topic": "Separation Techniques",
+      "difficulty": "medium",
+      "question": "Which property is responsible for the separation of components in paper chromatography?",
+      "options": [
+        "Difference in density",
+        "Difference in solubility and attraction to the stationary phase",
+        "Difference in melting point",
+        "Difference in particle size"
+      ],
+      "answer": "B",
+      "explanation": "Components move at different rates because of differences in their solubility in the mobile phase and attraction to the stationary phase."
     },
     {
       "id": "chem-008",
       "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "Kerosene and water are immiscible liquids. The best apparatus to separate them is",
-      "options": ["filter paper", "separating funnel", "condenser", "sieve"],
-      "answer": "B",
-      "explanation": "A separating funnel is used to separate immiscible liquids because they form distinct layers according to their densities."
+      "question": "A mixture of iodine and sand can be separated by:",
+      "options": [
+        "Decantation",
+        "Filtration",
+        "Sublimation",
+        "Crystallisation"
+      ],
+      "answer": "C",
+      "explanation": "Iodine sublimes when heated, changing directly from solid to vapour, while sand remains behind."
     },
     {
       "id": "chem-009",
-      "topic": "Radioactivity",
-      "difficulty": "medium",
-      "question": "Which of the following is NOT a characteristic of radioactive emissions?",
-      "options": ["They occur spontaneously", "They need external stimulation to continue", "They are not significantly affected by temperature or pressure", "They are accompanied by release of large amounts of energy"],
+      "topic": "Separation Techniques",
+      "difficulty": "easy",
+      "question": "Which technique is best for separating crude oil into its various fractions?",
+      "options": [
+        "Simple distillation",
+        "Fractional distillation",
+        "Filtration",
+        "Evaporation"
+      ],
       "answer": "B",
-      "explanation": "Radioactive decay occurs spontaneously and does not require external stimulation to continue."
+      "explanation": "Fractional distillation separates crude oil into fractions according to their different boiling-point ranges."
     },
     {
       "id": "chem-010",
       "topic": "Separation Techniques",
       "difficulty": "medium",
-      "question": "A mixture of ammonium chloride and sodium chloride can be separated by",
-      "options": ["evaporation", "sublimation", "filtration", "distillation"],
-      "answer": "B",
-      "explanation": "Ammonium chloride sublimes when heated, while sodium chloride remains behind."
+      "question": "The separation of cream from milk can be achieved through:",
+      "options": [
+        "Centrifugation",
+        "Sublimation",
+        "Crystallisation",
+        "Filtration"
+      ],
+      "answer": "A",
+      "explanation": "Centrifugation separates components of different densities by spinning the mixture rapidly."
     },
     {
       "id": "chem-011",
-      "topic": "Radioactive Emissions",
+      "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "An alpha particle is",
-      "options": ["a proton", "a helium nucleus", "a fast-moving electron", "an electromagnetic wave"],
+      "question": "Which of the following methods is based on differences in boiling points?",
+      "options": [
+        "Filtration",
+        "Distillation",
+        "Decantation",
+        "Magnetic separation"
+      ],
       "answer": "B",
-      "explanation": "An alpha particle consists of two protons and two neutrons, identical to the nucleus of a helium-4 atom."
+      "explanation": "Distillation separates substances based on differences in their boiling points or volatility."
     },
     {
       "id": "chem-012",
       "topic": "Separation Techniques",
-      "difficulty": "easy",
-      "question": "Which method is used in the petroleum industry to separate crude oil into petrol, kerosene and diesel?",
-      "options": ["Simple distillation", "Fractional distillation", "Chromatography", "Crystallisation"],
-      "answer": "B",
-      "explanation": "Fractional distillation separates crude oil into fractions based on differences in their boiling-point ranges."
+      "difficulty": "medium",
+      "question": "A mixture of common salt and sand can be separated by:",
+      "options": [
+        "Adding water, filtering and evaporating",
+        "Sublimation only",
+        "Fractional distillation",
+        "Using a separating funnel"
+      ],
+      "answer": "A",
+      "explanation": "Salt dissolves in water while sand remains insoluble. Filtration removes the sand, and evaporation recovers the salt."
     },
     {
       "id": "chem-013",
-      "topic": "Radioactive Emissions",
-      "difficulty": "medium",
-      "question": "The symbol for an alpha particle is",
-      "options": ["⁰₋₁e", "¹₀n", "⁴₂He", "¹₁H"],
-      "answer": "C",
-      "explanation": "An alpha particle is represented by ⁴₂He because it contains two protons and two neutrons."
+      "topic": "Separation Techniques",
+      "difficulty": "easy",
+      "question": "Which method is most appropriate for separating two immiscible liquids?",
+      "options": [
+        "Chromatography",
+        "Separating funnel",
+        "Crystallisation",
+        "Evaporation"
+      ],
+      "answer": "B",
+      "explanation": "A separating funnel is used to separate immiscible liquids that form separate layers."
     },
     {
       "id": "chem-014",
       "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "A mixture of two solids of different sizes, e.g. sand and gravel, can be separated by",
-      "options": ["sieving", "decantation", "evaporation", "sublimation"],
-      "answer": "A",
-      "explanation": "Sieving separates solid particles according to their sizes using a mesh."
+      "question": "The process of obtaining pure crystals from a saturated solution is known as:",
+      "options": [
+        "Sublimation",
+        "Crystallisation",
+        "Decantation",
+        "Distillation"
+      ],
+      "answer": "B",
+      "explanation": "Crystallisation involves obtaining solid crystals from a concentrated or saturated solution."
     },
     {
       "id": "chem-015",
-      "topic": "Radioactive Emissions",
+      "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "Which of the following is TRUE about alpha radiation?",
-      "options": ["Negatively charged, low ionising power", "Positively charged, strongly ionising", "No charge, highly penetrating", "Negatively charged, highly penetrating"],
+      "question": "Which of the following mixtures can be separated using a magnet?",
+      "options": [
+        "Salt and sugar",
+        "Iron filings and sulphur",
+        "Sand and water",
+        "Ethanol and water"
+      ],
       "answer": "B",
-      "explanation": "Alpha particles carry a positive charge of +2 and have very high ionising power."
+      "explanation": "Iron is magnetic while sulphur is not, allowing a magnet to separate the two substances."
     },
     {
       "id": "chem-016",
       "topic": "Separation Techniques",
-      "difficulty": "easy",
-      "question": "Which method is used to separate colours in ink or dyes?",
-      "options": ["Filtration", "Chromatography", "Sublimation", "Fractional distillation"],
+      "difficulty": "medium",
+      "question": "In fractional distillation, the fractionating column helps to:",
+      "options": [
+        "Increase the volume of the mixture",
+        "Allow repeated condensation and vaporisation",
+        "Reduce the boiling points of liquids",
+        "Prevent evaporation"
+      ],
       "answer": "B",
-      "explanation": "Chromatography separates the components of a mixture based on their different affinities for the stationary and mobile phases."
+      "explanation": "The fractionating column provides surfaces for repeated condensation and vaporisation, improving separation."
     },
     {
       "id": "chem-017",
-      "topic": "Radioactive Emissions",
+      "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "Alpha radiation can be stopped by",
-      "options": ["a thick lead block only", "a sheet of paper or a few cm of air", "a sheet of aluminium", "a concrete wall only"],
-      "answer": "B",
-      "explanation": "Alpha particles have very low penetrating power and can be stopped by paper or a short distance through air."
+      "question": "Which of the following is NOT a separation technique?",
+      "options": [
+        "Chromatography",
+        "Filtration",
+        "Neutralisation",
+        "Sublimation"
+      ],
+      "answer": "C",
+      "explanation": "Neutralisation is a chemical reaction between an acid and a base, not a physical separation technique."
     },
     {
       "id": "chem-018",
       "topic": "Separation Techniques",
       "difficulty": "medium",
-      "question": "A mixture of ethanol (b.p. 78°C) and water (b.p. 100°C) is best separated by",
-      "options": ["evaporation", "simple distillation", "fractional distillation", "separating funnel"],
-      "answer": "C",
-      "explanation": "Fractional distillation is suitable for separating miscible liquids with relatively close boiling points. Ethanol and water also form an azeotrope, so complete separation by ordinary fractional distillation is not possible."
+      "question": "The best method for separating a mixture of two miscible liquids with widely different boiling points is:",
+      "options": [
+        "Simple distillation",
+        "Filtration",
+        "Decantation",
+        "Magnetic separation"
+      ],
+      "answer": "A",
+      "explanation": "Simple distillation is suitable for separating miscible liquids with widely different boiling points."
     },
     {
       "id": "chem-019",
-      "topic": "Radioactive Emissions",
+      "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "Beta radiation consists of",
-      "options": ["helium nuclei", "protons", "fast-moving electrons", "high-energy electromagnetic radiation"],
-      "answer": "C",
-      "explanation": "Beta-minus radiation consists of fast-moving electrons emitted from unstable atomic nuclei."
+      "question": "During filtration, the liquid that passes through the filter paper is called:",
+      "options": [
+        "Residue",
+        "Filtrate",
+        "Sediment",
+        "Precipitate"
+      ],
+      "answer": "B",
+      "explanation": "The filtrate is the liquid that passes through the filter paper, while the residue remains on it."
     },
     {
       "id": "chem-020",
       "topic": "Separation Techniques",
       "difficulty": "easy",
-      "question": "Which of the following mixtures can be separated by filtration?",
-      "options": ["Salt and water", "Sand and water", "Alcohol and water", "Kerosene and petrol"],
+      "question": "Which separation technique is commonly used to separate pigments in plant leaves?",
+      "options": [
+        "Sublimation",
+        "Chromatography",
+        "Decantation",
+        "Crystallisation"
+      ],
       "answer": "B",
-      "explanation": "Filtration separates an insoluble solid from a liquid. Sand is insoluble in water."
+      "explanation": "Chromatography separates different pigments in plant leaves according to their different movement through the medium."
     },
     {
       "id": "chem-021",
-      "topic": "Radioactive Emissions",
-      "difficulty": "medium",
-      "question": "Beta radiation is represented as",
-      "options": ["⁴₂He", "⁰₋₁e", "⁰₀γ", "¹₀n"],
+      "topic": "Isotopes",
+      "difficulty": "easy",
+      "question": "Isotopes are atoms of the same element having:",
+      "options": [
+        "Different proton numbers but the same neutron numbers",
+        "The same proton number but different neutron numbers",
+        "Different electron numbers and proton numbers",
+        "The same mass number but different proton numbers"
+      ],
       "answer": "B",
-      "explanation": "Beta-minus radiation is represented as ⁰₋₁e because an electron has a relative mass number of zero and a charge of -1."
+      "explanation": "Isotopes have the same atomic number but different mass numbers because they contain different numbers of neutrons."
     },
     {
       "id": "chem-022",
-      "topic": "Separation Techniques",
+      "topic": "Isotopes",
       "difficulty": "easy",
-      "question": "A mixture of iodine and sand can be separated by heating because iodine",
-      "options": ["melts easily", "sublimes", "evaporates", "is magnetic"],
-      "answer": "B",
-      "explanation": "Iodine sublimes on heating, changing directly from solid to vapour, while sand remains behind."
+      "question": "Which of the following pairs represents isotopes?",
+      "options": [
+        "Carbon-12 and Carbon-14",
+        "Sodium-23 and Magnesium-24",
+        "Oxygen-16 and Nitrogen-16",
+        "Sodium-23 and Magnesium-23"
+      ],
+      "answer": "A",
+      "explanation": "Carbon-12 and Carbon-14 have the same number of protons but different numbers of neutrons."
     },
     {
       "id": "chem-023",
-      "topic": "Radioactive Emissions",
-      "difficulty": "medium",
-      "question": "Compared to alpha radiation, beta radiation has",
-      "options": ["greater mass and greater ionising power", "smaller mass and greater penetrating power", "greater mass and smaller penetrating power", "no mass and no penetrating power"],
+      "topic": "Isotopes",
+      "difficulty": "easy",
+      "question": "The atomic number of an element represents the number of:",
+      "options": [
+        "Neutrons",
+        "Protons",
+        "Protons and neutrons",
+        "Electrons and neutrons"
+      ],
       "answer": "B",
-      "explanation": "Beta particles have much smaller mass than alpha particles and generally possess greater penetrating power."
+      "explanation": "The atomic number is the number of protons in the nucleus of an atom."
     },
     {
       "id": "chem-024",
-      "topic": "Separation Techniques",
-      "difficulty": "medium",
-      "question": "Which technique is used to separate a solid that is dissolved in a liquid without heating to dryness?",
-      "options": ["Evaporation", "Crystallisation", "Decantation", "Sieving"],
-      "answer": "B",
-      "explanation": "Crystallisation obtains a dissolved solid as crystals by concentrating the solution and allowing it to cool or evaporate slowly."
+      "topic": "Isotopes",
+      "difficulty": "easy",
+      "question": "The mass number of an atom is the sum of:",
+      "options": [
+        "Protons and electrons",
+        "Electrons and neutrons",
+        "Protons and neutrons",
+        "Protons only"
+      ],
+      "answer": "C",
+      "explanation": "Mass number is the total number of protons and neutrons in an atomic nucleus."
     },
     {
       "id": "chem-025",
-      "topic": "Radioactive Emissions",
-      "difficulty": "easy",
-      "question": "Gamma radiation is",
-      "options": ["a stream of helium nuclei", "a stream of electrons", "high-energy electromagnetic radiation", "a stream of protons"],
-      "answer": "C",
-      "explanation": "Gamma rays are high-energy electromagnetic waves emitted by excited atomic nuclei."
+      "topic": "Isotopes",
+      "difficulty": "medium",
+      "question": "An atom of chlorine has atomic number 17 and mass number 35. How many neutrons does it contain?",
+      "options": [
+        "17",
+        "18",
+        "35",
+        "52"
+      ],
+      "answer": "B",
+      "explanation": "Number of neutrons = Mass number - Atomic number = 35 - 17 = 18."
     },
     {
       "id": "chem-026",
-      "topic": "Separation Techniques",
+      "topic": "Isotopes",
       "difficulty": "medium",
-      "question": "A mixture of salt and sand, when dissolved in water, involves which steps for complete separation?",
-      "options": ["Dissolving, filtration, evaporation", "Sublimation, filtration, evaporation", "Sieving, decantation, distillation", "Magnetic separation, filtration, crystallisation"],
+      "question": "Which of the following radioactive isotopes is commonly used in nuclear medicine for diagnostic imaging?",
+      "options": [
+        "Technetium-99m",
+        "Sodium-23",
+        "Calcium-40",
+        "Aluminium-27"
+      ],
       "answer": "A",
-      "explanation": "Salt dissolves in water while sand remains insoluble. Filtration removes the sand, and evaporation or crystallisation recovers the salt."
+      "explanation": "Technetium-99m is widely used in nuclear medicine because it emits gamma radiation suitable for diagnostic imaging."
     },
     {
       "id": "chem-027",
-      "topic": "Radioactive Emissions",
-      "difficulty": "medium",
-      "question": "Which of the following is TRUE about gamma radiation?",
-      "options": ["It has a charge of +2 and a mass of 4", "It has no charge, no rest mass and travels at the speed of light", "It has a charge of -1 and very small mass", "It is deflected towards the positive plate in an electric field"],
-      "answer": "B",
-      "explanation": "Gamma radiation consists of photons, which have no electric charge or rest mass and travel at the speed of light in a vacuum."
+      "topic": "Isotopes",
+      "difficulty": "easy",
+      "question": "The three commonly recognised isotopes of hydrogen are:",
+      "options": [
+        "Protium, deuterium and tritium",
+        "Protium, helium and tritium",
+        "Deuterium, helium and lithium",
+        "Tritium, helium and neon"
+      ],
+      "answer": "A",
+      "explanation": "Hydrogen has three isotopes: protium, deuterium and tritium."
     },
     {
       "id": "chem-028",
-      "topic": "Separation Techniques",
+      "topic": "Isotopes",
       "difficulty": "easy",
-      "question": "Which separation method is based on the difference in boiling points?",
-      "options": ["Filtration", "Distillation", "Sieving", "Magnetic separation"],
+      "question": "Which isotope of hydrogen contains one neutron?",
+      "options": [
+        "Protium",
+        "Deuterium",
+        "Tritium",
+        "Hydrogen-4"
+      ],
       "answer": "B",
-      "explanation": "Distillation separates substances based on differences in their boiling points or volatility."
+      "explanation": "Deuterium has one proton and one neutron, giving it a mass number of 2."
     },
     {
       "id": "chem-029",
-      "topic": "Radioactive Emissions",
-      "difficulty": "medium",
-      "question": "The order of ionising power is",
-      "options": ["gamma > beta > alpha", "beta > gamma > alpha", "alpha > beta > gamma", "alpha > gamma > beta"],
-      "answer": "C",
-      "explanation": "Alpha particles have the greatest ionising power, followed by beta particles and then gamma rays."
+      "topic": "Isotopes",
+      "difficulty": "easy",
+      "question": "The number of neutrons in an atom of carbon-14 is:",
+      "options": [
+        "6",
+        "8",
+        "14",
+        "20"
+      ],
+      "answer": "B",
+      "explanation": "Carbon has atomic number 6. Therefore, carbon-14 contains 14 - 6 = 8 neutrons."
     },
     {
       "id": "chem-030",
-      "topic": "Separation Techniques",
-      "difficulty": "hard",
-      "question": "A student accidentally mixed iron filings, sand and salt together. The correct order of separation is",
-      "options": ["Magnetic separation → dissolve in water → filtration → evaporation", "Filtration → magnetic separation → evaporation → sublimation", "Dissolve in water → magnetic separation → filtration → evaporation", "Evaporation → filtration → magnetic separation → dissolving"],
-      "answer": "A",
-      "explanation": "A magnet first removes the iron. Water dissolves the salt, filtration separates the insoluble sand, and evaporation recovers the salt."
+      "topic": "Isotopes",
+      "difficulty": "easy",
+      "question": "Which of the following is a radioactive isotope of carbon?",
+      "options": [
+        "Carbon-12",
+        "Carbon-13",
+        "Carbon-14",
+        "Carbon-10 is stable"
+      ],
+      "answer": "C",
+      "explanation": "Carbon-14 is radioactive and undergoes beta decay. Carbon-12 and carbon-13 are stable isotopes."
     },
     {
       "id": "chem-031",
-      "topic": "Radioactive Emissions",
+      "topic": "Isotopes",
       "difficulty": "medium",
-      "question": "The order of penetrating power is",
-      "options": ["alpha > beta > gamma", "gamma > beta > alpha", "beta > alpha > gamma", "gamma > alpha > beta"],
-      "answer": "B",
-      "explanation": "Gamma rays have the greatest penetrating power, followed by beta particles and then alpha particles."
+      "question": "Isotopes of the same element have similar chemical properties because they have the same:",
+      "options": [
+        "Mass number",
+        "Number of neutrons",
+        "Electronic configuration",
+        "Atomic mass"
+      ],
+      "answer": "C",
+      "explanation": "Chemical properties depend mainly on electronic configuration. Isotopes of an element have the same number of electrons in neutral atoms."
     },
     {
       "id": "chem-032",
-      "topic": "Mixtures and Compounds",
-      "difficulty": "easy",
-      "question": "Which of the following can be separated by physical methods like filtration and evaporation?",
-      "options": ["Compound only", "Mixture only", "Element only", "Compound and element"],
+      "topic": "Isotopes",
+      "difficulty": "medium",
+      "question": "The relative atomic mass of an element is:",
+      "options": [
+        "The mass of its heaviest isotope",
+        "The weighted average mass of its isotopes relative to one-twelfth the mass of carbon-12",
+        "The total number of protons and electrons",
+        "The number of neutrons in its nucleus"
+      ],
       "answer": "B",
-      "explanation": "Mixtures can be separated by physical methods because their components are not chemically bonded."
+      "explanation": "Relative atomic mass is the weighted average mass of the atoms of an element compared with one-twelfth the mass of a carbon-12 atom."
     },
     {
       "id": "chem-033",
-      "topic": "Radioactive Emissions",
+      "topic": "Isotopes",
       "difficulty": "medium",
-      "question": "In an electric field, alpha radiation is deflected towards the",
-      "options": ["positive plate", "negative plate", "north pole", "it is not deflected"],
+      "question": "An element has two isotopes with mass numbers 20 and 22, occurring in equal proportions. Its relative atomic mass is:",
+      "options": [
+        "20",
+        "21",
+        "22",
+        "42"
+      ],
       "answer": "B",
-      "explanation": "Alpha particles carry a positive charge and are attracted towards the negatively charged plate."
+      "explanation": "Relative atomic mass = (20 × 0.5) + (22 × 0.5) = 21."
     },
     {
       "id": "chem-034",
-      "topic": "Mixtures and Compounds",
-      "difficulty": "easy",
-      "question": "A compound cannot be separated by physical methods because its components are",
-      "options": ["mixed together", "chemically combined", "of different sizes", "of different colours"],
-      "answer": "B",
-      "explanation": "The elements in a compound are chemically bonded in fixed proportions and generally require chemical methods for separation."
+      "topic": "Isotopes",
+      "difficulty": "medium",
+      "question": "Which of the following isotopes is used in determining the age of ancient organic materials?",
+      "options": [
+        "Carbon-14",
+        "Uranium-238",
+        "Sodium-24",
+        "Cobalt-60"
+      ],
+      "answer": "A",
+      "explanation": "Carbon-14 dating is used to estimate the age of once-living organic materials."
     },
     {
       "id": "chem-035",
-      "topic": "Radioactivity",
+      "topic": "Isotopes",
       "difficulty": "easy",
-      "question": "Radioactive emissions can be detected using",
-      "options": ["a barometer", "a Geiger-Muller counter", "a thermometer", "a manometer"],
-      "answer": "B",
-      "explanation": "A Geiger-Muller counter detects ionising radiation and can be used to measure its count rate."
+      "question": "An atom contains 11 protons, 12 neutrons and 11 electrons. Its mass number is:",
+      "options": [
+        "11",
+        "12",
+        "23",
+        "34"
+      ],
+      "answer": "C",
+      "explanation": "Mass number = Number of protons + Number of neutrons = 11 + 12 = 23."
     },
     {
       "id": "chem-036",
-      "topic": "Mixtures and Compounds",
+      "topic": "Isotopes",
       "difficulty": "easy",
-      "question": "Which of the following is a mixture?",
-      "options": ["Water", "Sodium chloride", "Air", "Carbon dioxide"],
-      "answer": "C",
-      "explanation": "Air is a mixture of gases, mainly nitrogen and oxygen, with smaller quantities of other gases."
+      "question": "Which of the following statements about isotopes is correct?",
+      "options": [
+        "They have different atomic numbers.",
+        "They have the same number of protons.",
+        "They have the same number of neutrons.",
+        "They always have different chemical properties."
+      ],
+      "answer": "B",
+      "explanation": "Isotopes are atoms of the same element and therefore have the same number of protons."
     },
     {
       "id": "chem-037",
-      "topic": "Radioactivity",
+      "topic": "Isotopes",
       "difficulty": "medium",
-      "question": "The half-life of a radioactive substance is the time required for",
-      "options": ["all the nuclei to decay", "half of the nuclei in a sample to decay", "a quarter of the nuclei to decay", "the substance to become stable"],
-      "answer": "B",
-      "explanation": "Half-life is the time taken for half the radioactive nuclei in a sample to undergo decay."
+      "question": "An isotope of an element has 19 protons and 20 neutrons. Its mass number is:",
+      "options": [
+        "19",
+        "20",
+        "39",
+        "40"
+      ],
+      "answer": "C",
+      "explanation": "Mass number = 19 + 20 = 39."
     },
     {
       "id": "chem-038",
-      "topic": "Mixtures and Compounds",
-      "difficulty": "easy",
-      "question": "Which of the following is a compound?",
-      "options": ["Brass", "Muddy water", "Salt solution", "Calcium carbonate"],
-      "answer": "D",
-      "explanation": "Calcium carbonate (CaCO₃) is a compound containing calcium, carbon and oxygen chemically combined in a fixed ratio."
+      "topic": "Isotopes",
+      "difficulty": "medium",
+      "question": "Which isotope is commonly used in the treatment of cancer through radiotherapy?",
+      "options": [
+        "Cobalt-60",
+        "Carbon-12",
+        "Oxygen-16",
+        "Hydrogen-1"
+      ],
+      "answer": "A",
+      "explanation": "Cobalt-60 emits high-energy gamma radiation that has been used in radiotherapy to destroy cancer cells."
     },
     {
       "id": "chem-039",
-      "topic": "Radioactivity",
+      "topic": "Isotopes",
       "difficulty": "medium",
-      "question": "If a sample initially contains 80g of a radioactive material, what mass remains after 3 half-lives?",
-      "options": ["40g", "20g", "10g", "5g"],
-      "answer": "C",
-      "explanation": "After each half-life, half the material remains: 80g → 40g → 20g → 10g. Therefore, 10g remains after three half-lives."
+      "question": "An element has isotopes X-24 and X-26. If their abundances are 75% and 25% respectively, calculate its relative atomic mass.",
+      "options": [
+        "24.0",
+        "24.5",
+        "25.0",
+        "25.5"
+      ],
+      "answer": "B",
+      "explanation": "Relative atomic mass = (24 × 0.75) + (26 × 0.25) = 18 + 6.5 = 24.5."
     },
     {
       "id": "chem-040",
-      "topic": "Separation Techniques",
-      "difficulty": "easy",
-      "question": "Separation techniques are classified as physical methods because they",
-      "options": ["change the chemical nature of the components", "do not change the chemical nature of the components", "break chemical bonds", "form new substances"],
-      "answer": "B",
-      "explanation": "Physical separation methods do not alter the chemical identities of the substances being separated."
+      "topic": "Isotopes",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT a use of radioactive isotopes?",
+      "options": [
+        "Medical diagnosis",
+        "Cancer treatment",
+        "Determination of the age of archaeological materials",
+        "Increasing the atomic number of an element during ordinary chemical reactions"
+      ],
+      "answer": "D",
+      "explanation": "Ordinary chemical reactions involve electrons and do not change the atomic number, which is determined by the number of protons in the nucleus."
     }
   ]
 }
