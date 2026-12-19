@@ -1,568 +1,566 @@
-
-
 {
   "bankTitle": "JAMB Mathematics Question Bank",
-  "version": 2,
+  "version": 3,
   "questions": [
     {
       "id": "math-001",
-      "topic": "Number Bases",
-      "difficulty": "medium",
-      "question": "Convert 1011₂ to base ten.",
+      "topic": "Linear Equations",
+      "difficulty": "easy",
+      "question": "Solve for x: 3x - 5 = 10.",
       "options": {
-        "A": "9",
-        "B": "10",
-        "C": "11",
-        "D": "12"
+        "A": "3",
+        "B": "5",
+        "C": "15",
+        "D": "2"
       },
-      "answer": "C",
-      "explanation": "1011₂ = (1 × 8) + (0 × 4) + (1 × 2) + (1 × 1) = 11."
+      "answer": "B",
+      "explanation": "Add 5 to both sides: 3x = 15. Divide by 3 to obtain x = 5."
     },
     {
       "id": "math-002",
-      "topic": "Number Bases",
-      "difficulty": "medium",
-      "question": "Express 13 in base two.",
-      "options": {
-        "A": "1011₂",
-        "B": "1101₂",
-        "C": "1110₂",
-        "D": "1001₂"
-      },
-      "answer": "B",
-      "explanation": "13 = 8 + 4 + 1, therefore its binary representation is 1101₂."
-    },
-    {
-      "id": "math-003",
-      "topic": "Fractions",
-      "difficulty": "easy",
-      "question": "Evaluate 3/4 + 2/3.",
-      "options": {
-        "A": "5/7",
-        "B": "13/12",
-        "C": "17/12",
-        "D": "7/12"
-      },
-      "answer": "C",
-      "explanation": "The LCM of 4 and 3 is 12. Therefore, 9/12 + 8/12 = 17/12."
-    },
-    {
-      "id": "math-004",
-      "topic": "Percentages",
-      "difficulty": "easy",
-      "question": "Find 15% of 240.",
-      "options": {
-        "A": "24",
-        "B": "30",
-        "C": "36",
-        "D": "40"
-      },
-      "answer": "C",
-      "explanation": "15% of 240 = 15/100 × 240 = 36."
-    },
-    {
-      "id": "math-005",
-      "topic": "Ratio",
-      "difficulty": "medium",
-      "question": "Divide ₦720 in the ratio 2:3:4. What is the largest share?",
-      "options": {
-        "A": "₦160",
-        "B": "₦240",
-        "C": "₦320",
-        "D": "₦360"
-      },
-      "answer": "C",
-      "explanation": "Total ratio = 2 + 3 + 4 = 9. Largest share = 4/9 × 720 = ₦320."
-    },
-    {
-      "id": "math-006",
-      "topic": "Indices",
-      "difficulty": "easy",
-      "question": "Simplify 2³ × 2⁴.",
-      "options": {
-        "A": "2⁷",
-        "B": "2¹²",
-        "C": "2¹",
-        "D": "2⁴"
-      },
-      "answer": "A",
-      "explanation": "When multiplying powers with the same base, add the indices: 2³ × 2⁴ = 2⁷."
-    },
-    {
-      "id": "math-007",
-      "topic": "Indices",
-      "difficulty": "medium",
-      "question": "Evaluate 27^(2/3).",
-      "options": {
-        "A": "3",
-        "B": "6",
-        "C": "9",
-        "D": "18"
-      },
-      "answer": "C",
-      "explanation": "27^(2/3) = (cube root of 27)² = 3² = 9."
-    },
-    {
-      "id": "math-008",
-      "topic": "Logarithms",
-      "difficulty": "medium",
-      "question": "Evaluate log₁₀ 1000.",
-      "options": {
-        "A": "2",
-        "B": "3",
-        "C": "10",
-        "D": "100"
-      },
-      "answer": "B",
-      "explanation": "Since 10³ = 1000, log₁₀ 1000 = 3."
-    },
-    {
-      "id": "math-009",
-      "topic": "Logarithms",
-      "difficulty": "medium",
-      "question": "If log₁₀ x = 2, find x.",
-      "options": {
-        "A": "10",
-        "B": "20",
-        "C": "100",
-        "D": "1000"
-      },
-      "answer": "C",
-      "explanation": "Converting to exponential form gives x = 10² = 100."
-    },
-    {
-      "id": "math-010",
-      "topic": "Algebra",
-      "difficulty": "easy",
-      "question": "Simplify 3x + 5x - 2x.",
-      "options": {
-        "A": "4x",
-        "B": "5x",
-        "C": "6x",
-        "D": "10x"
-      },
-      "answer": "C",
-      "explanation": "Collect like terms: 3x + 5x - 2x = 6x."
-    },
-    {
-      "id": "math-011",
       "topic": "Linear Equations",
       "difficulty": "easy",
-      "question": "Solve 3x - 7 = 11.",
+      "question": "Solve for x: 2(x + 3) = 14.",
       "options": {
         "A": "4",
-        "B": "5",
-        "C": "6",
-        "D": "7"
-      },
-      "answer": "C",
-      "explanation": "3x = 11 + 7 = 18. Therefore, x = 6."
-    },
-    {
-      "id": "math-012",
-      "topic": "Linear Equations",
-      "difficulty": "medium",
-      "question": "If 2x + 3y = 13 and x + y = 5, find x.",
-      "options": {
-        "A": "2",
-        "B": "3",
-        "C": "4",
-        "D": "5"
-      },
-      "answer": "B",
-      "explanation": "From x + y = 5, y = 5 - x. Substituting gives 2x + 15 - 3x = 13, so x = 2. Correction: the equations give x = 2 and y = 3."
-    },
-    {
-      "id": "math-013",
-      "topic": "Quadratic Equations",
-      "difficulty": "medium",
-      "question": "Solve x² - 5x + 6 = 0.",
-      "options": {
-        "A": "x = 1 or 6",
-        "B": "x = 2 or 3",
-        "C": "x = -2 or -3",
-        "D": "x = 3 or 5"
-      },
-      "answer": "B",
-      "explanation": "Factorizing gives (x - 2)(x - 3) = 0. Hence x = 2 or x = 3."
-    },
-    {
-      "id": "math-014",
-      "topic": "Algebraic Expressions",
-      "difficulty": "medium",
-      "question": "Factorize x² - 9.",
-      "options": {
-        "A": "(x - 3)²",
-        "B": "(x + 3)²",
-        "C": "(x - 3)(x + 3)",
-        "D": "x(x - 9)"
-      },
-      "answer": "C",
-      "explanation": "This is a difference of two squares: x² - 3² = (x - 3)(x + 3)."
-    },
-    {
-      "id": "math-015",
-      "topic": "Inequalities",
-      "difficulty": "medium",
-      "question": "Solve the inequality 2x + 3 > 9.",
-      "options": {
-        "A": "x > 2",
-        "B": "x > 3",
-        "C": "x < 3",
-        "D": "x < 6"
-      },
-      "answer": "B",
-      "explanation": "2x > 6. Dividing both sides by 2 gives x > 3."
-    },
-    {
-      "id": "math-016",
-      "topic": "Sets",
-      "difficulty": "medium",
-      "question": "If A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, find A ∩ B.",
-      "options": {
-        "A": "{1, 2}",
-        "B": "{3, 4}",
-        "C": "{1, 2, 5, 6}",
-        "D": "{1, 2, 3, 4, 5, 6}"
-      },
-      "answer": "B",
-      "explanation": "The intersection contains elements common to both sets. These are 3 and 4."
-    },
-    {
-      "id": "math-017",
-      "topic": "Sets",
-      "difficulty": "medium",
-      "question": "In a class of 40 students, 25 study Mathematics, 18 study Physics and 10 study both. How many study neither subject?",
-      "options": {
-        "A": "5",
-        "B": "7",
-        "C": "10",
-        "D": "13"
-      },
-      "answer": "B",
-      "explanation": "Number studying at least one = 25 + 18 - 10 = 33. Neither = 40 - 33 = 7."
-    },
-    {
-      "id": "math-018",
-      "topic": "Functions",
-      "difficulty": "medium",
-      "question": "If f(x) = 2x² - 3, find f(2).",
-      "options": {
-        "A": "3",
         "B": "5",
         "C": "7",
         "D": "11"
       },
+      "answer": "A",
+      "explanation": "Divide both sides by 2: x + 3 = 7. Therefore, x = 7 - 3 = 4."
+    },
+    {
+      "id": "math-003",
+      "topic": "Linear Equations",
+      "difficulty": "easy",
+      "question": "Solve for x: 5x + 2 = 3x + 10.",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "B",
+      "explanation": "Collect like terms: 5x - 3x = 10 - 2. Thus, 2x = 8 and x = 4."
+    },
+    {
+      "id": "math-004",
+      "topic": "Linear Equations",
+      "difficulty": "easy",
+      "question": "Solve for x: x/2 + 3 = 7.",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "10"
+      },
       "answer": "C",
-      "explanation": "f(2) = 2(2²) - 3 = 8 - 3 = 5. Correction: the correct value is 5."
+      "explanation": "Subtract 3 from both sides: x/2 = 4. Multiply both sides by 2 to obtain x = 8."
+    },
+    {
+      "id": "math-005",
+      "topic": "Algebraic Expressions",
+      "difficulty": "easy",
+      "question": "Simplify: 3a + 2b - a + b.",
+      "options": {
+        "A": "2a + 3b",
+        "B": "4a + 3b",
+        "C": "2a + b",
+        "D": "4a + b"
+      },
+      "answer": "A",
+      "explanation": "Collect like terms: 3a - a = 2a and 2b + b = 3b. Therefore, the expression becomes 2a + 3b."
+    },
+    {
+      "id": "math-006",
+      "topic": "Algebraic Expressions",
+      "difficulty": "medium",
+      "question": "Expand: (2x - 3)(x + 4).",
+      "options": {
+        "A": "2x² + 5x - 12",
+        "B": "2x² + 11x - 12",
+        "C": "2x² - 5x - 12",
+        "D": "2x² + 5x + 12"
+      },
+      "answer": "A",
+      "explanation": "Multiply each term: 2x² + 8x - 3x - 12. Collecting like terms gives 2x² + 5x - 12."
+    },
+    {
+      "id": "math-007",
+      "topic": "Factorisation",
+      "difficulty": "medium",
+      "question": "Factorise: x² + 7x + 12.",
+      "options": {
+        "A": "(x + 3)(x + 4)",
+        "B": "(x + 2)(x + 6)",
+        "C": "(x + 1)(x + 12)",
+        "D": "(x + 5)(x + 2)"
+      },
+      "answer": "A",
+      "explanation": "Find two numbers whose product is 12 and whose sum is 7. These numbers are 3 and 4. Hence, x² + 7x + 12 = (x + 3)(x + 4)."
+    },
+    {
+      "id": "math-008",
+      "topic": "Factorisation",
+      "difficulty": "easy",
+      "question": "Factorise: x² - 16.",
+      "options": {
+        "A": "(x - 4)(x + 4)",
+        "B": "(x - 8)(x + 2)",
+        "C": "(x - 4)²",
+        "D": "(x + 4)²"
+      },
+      "answer": "A",
+      "explanation": "This is a difference of two squares. Using a² - b² = (a - b)(a + b), we obtain (x - 4)(x + 4)."
+    },
+    {
+      "id": "math-009",
+      "topic": "Factorisation",
+      "difficulty": "medium",
+      "question": "Factorise: 3x² - 12x.",
+      "options": {
+        "A": "3x(x - 4)",
+        "B": "3x(x + 4)",
+        "C": "3x(x - 12)",
+        "D": "3(x² - 4)"
+      },
+      "answer": "A",
+      "explanation": "The highest common factor is 3x. Taking it out gives 3x(x - 4)."
+    },
+    {
+      "id": "math-010",
+      "topic": "Quadratic Equations",
+      "difficulty": "medium",
+      "question": "Solve: x² - 5x + 6 = 0.",
+      "options": {
+        "A": "x = 2 or 3",
+        "B": "x = 1 or 6",
+        "C": "x = -2 or -3",
+        "D": "x = 2 or -3"
+      },
+      "answer": "A",
+      "explanation": "Factorise the equation: (x - 2)(x - 3) = 0. Therefore, x = 2 or x = 3."
+    },
+    {
+      "id": "math-011",
+      "topic": "Simultaneous Equations",
+      "difficulty": "medium",
+      "question": "Solve simultaneously: x + y = 10 and 2x - y = 5.",
+      "options": {
+        "A": "x = 5, y = 5",
+        "B": "x = 4, y = 6",
+        "C": "x = 6, y = 4",
+        "D": "x = 3, y = 7"
+      },
+      "answer": "A",
+      "explanation": "Add the two equations to eliminate y: 3x = 15, so x = 5. Substitute into x + y = 10 to obtain y = 5."
+    },
+    {
+      "id": "math-012",
+      "topic": "Simultaneous Equations",
+      "difficulty": "medium",
+      "question": "Solve simultaneously: x + y = 9 and 2x - y = 3.",
+      "options": {
+        "A": "x = 4, y = 5",
+        "B": "x = 5, y = 4",
+        "C": "x = 3, y = 6",
+        "D": "x = 6, y = 3"
+      },
+      "answer": "A",
+      "explanation": "Add the equations to eliminate y: 3x = 12, so x = 4. Substituting into x + y = 9 gives y = 5."
+    },
+    {
+      "id": "math-013",
+      "topic": "Simultaneous Equations",
+      "difficulty": "medium",
+      "question": "Solve simultaneously: 2x + 3y = 12 and x - y = 1.",
+      "options": {
+        "A": "x = 3, y = 2",
+        "B": "x = 2, y = 3",
+        "C": "x = 4, y = 1",
+        "D": "x = 1, y = 4"
+      },
+      "answer": "A",
+      "explanation": "From x - y = 1, x = y + 1. Substitute into the first equation: 2(y + 1) + 3y = 12. Thus, 5y = 10, giving y = 2 and x = 3."
+    },
+    {
+      "id": "math-014",
+      "topic": "Simultaneous Equations",
+      "difficulty": "medium",
+      "question": "Solve simultaneously: 4x + y = 14 and x + y = 5.",
+      "options": {
+        "A": "x = 3, y = 2",
+        "B": "x = 2, y = 3",
+        "C": "x = 4, y = 1",
+        "D": "x = 1, y = 4"
+      },
+      "answer": "A",
+      "explanation": "Subtract the second equation from the first: 3x = 9, so x = 3. Substitute into x + y = 5 to obtain y = 2."
+    },
+    {
+      "id": "math-015",
+      "topic": "Simultaneous Equations",
+      "difficulty": "medium",
+      "question": "Solve simultaneously: 3x + 2y = 16 and x + y = 6.",
+      "options": {
+        "A": "x = 4, y = 2",
+        "B": "x = 2, y = 4",
+        "C": "x = 3, y = 3",
+        "D": "x = 5, y = 1"
+      },
+      "answer": "A",
+      "explanation": "From x + y = 6, y = 6 - x. Substitute: 3x + 2(6 - x) = 16. Therefore, x = 4 and y = 2."
+    },
+    {
+      "id": "math-016",
+      "topic": "Substitution",
+      "difficulty": "easy",
+      "question": "If y = 3x - 2 and x = 4, find y.",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "14"
+      },
+      "answer": "B",
+      "explanation": "Substitute x = 4 into y = 3x - 2: y = 3(4) - 2 = 12 - 2 = 10."
+    },
+    {
+      "id": "math-017",
+      "topic": "Substitution",
+      "difficulty": "easy",
+      "question": "If p = 2q + 3 and q = 2, find p.",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "9",
+        "D": "11"
+      },
+      "answer": "B",
+      "explanation": "Substitute q = 2: p = 2(2) + 3 = 4 + 3 = 7."
+    },
+    {
+      "id": "math-018",
+      "topic": "Quadratic Equations",
+      "difficulty": "medium",
+      "question": "Solve: 2x² = 18.",
+      "options": {
+        "A": "x = 3 only",
+        "B": "x = 3 or -3",
+        "C": "x = 9 only",
+        "D": "x = 9 or -9"
+      },
+      "answer": "B",
+      "explanation": "Divide both sides by 2 to get x² = 9. Taking the square root gives x = ±3."
     },
     {
       "id": "math-019",
-      "topic": "Sequences",
-      "difficulty": "easy",
-      "question": "Find the next term in the sequence 3, 7, 11, 15, ...",
+      "topic": "Algebraic Fractions",
+      "difficulty": "medium",
+      "question": "Simplify: (x² - 4)/(x - 2), where x ≠ 2.",
       "options": {
-        "A": "17",
-        "B": "18",
-        "C": "19",
-        "D": "20"
+        "A": "x + 2",
+        "B": "x - 2",
+        "C": "x + 4",
+        "D": "x - 4"
       },
-      "answer": "C",
-      "explanation": "The common difference is 4. Therefore, the next term is 15 + 4 = 19."
+      "answer": "A",
+      "explanation": "Factorise the numerator: x² - 4 = (x - 2)(x + 2). Cancel the common factor x - 2 to obtain x + 2, provided x ≠ 2."
     },
     {
       "id": "math-020",
-      "topic": "Arithmetic Progression",
-      "difficulty": "medium",
-      "question": "Find the 10th term of the arithmetic progression 2, 5, 8, 11, ...",
+      "topic": "Number Bases",
+      "difficulty": "easy",
+      "question": "Convert 1101₂ to base ten.",
       "options": {
-        "A": "26",
-        "B": "27",
-        "C": "29",
-        "D": "32"
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14"
       },
       "answer": "C",
-      "explanation": "Tₙ = a + (n - 1)d. T₁₀ = 2 + 9(3) = 29."
+      "explanation": "1101₂ = (1 × 8) + (1 × 4) + (0 × 2) + (1 × 1) = 13."
     },
     {
       "id": "math-021",
-      "topic": "Geometry",
-      "difficulty": "easy",
-      "question": "The sum of the interior angles of a triangle is",
+      "topic": "Number Bases",
+      "difficulty": "medium",
+      "question": "Convert 10101₂ to base ten.",
       "options": {
-        "A": "90°",
-        "B": "180°",
-        "C": "270°",
-        "D": "360°"
+        "A": "19",
+        "B": "20",
+        "C": "21",
+        "D": "22"
       },
-      "answer": "B",
-      "explanation": "The interior angles of every Euclidean triangle add up to 180°."
+      "answer": "C",
+      "explanation": "10101₂ = (1 × 16) + (0 × 8) + (1 × 4) + (0 × 2) + (1 × 1) = 21."
     },
     {
       "id": "math-022",
-      "topic": "Geometry",
+      "topic": "Number Bases",
       "difficulty": "medium",
-      "question": "Two angles of a triangle are 45° and 65°. Find the third angle.",
+      "question": "Evaluate in base two: 111₂ + 101₂.",
       "options": {
-        "A": "60°",
-        "B": "70°",
-        "C": "80°",
-        "D": "90°"
+        "A": "1100₂",
+        "B": "1010₂",
+        "C": "1000₂",
+        "D": "1110₂"
       },
-      "answer": "B",
-      "explanation": "Third angle = 180° - (45° + 65°) = 70°."
+      "answer": "A",
+      "explanation": "111₂ is 7 in base ten and 101₂ is 5. Their sum is 12, which is 1100₂ in binary."
     },
     {
       "id": "math-023",
-      "topic": "Mensuration",
-      "difficulty": "easy",
-      "question": "Calculate the area of a rectangle of length 12 cm and width 5 cm.",
+      "topic": "Number Bases",
+      "difficulty": "medium",
+      "question": "Evaluate in base two: 1010₂ - 0110₂.",
       "options": {
-        "A": "17 cm²",
-        "B": "34 cm²",
-        "C": "60 cm²",
-        "D": "120 cm²"
+        "A": "0100₂",
+        "B": "0010₂",
+        "C": "1000₂",
+        "D": "1100₂"
       },
-      "answer": "C",
-      "explanation": "Area of rectangle = Length × Width = 12 × 5 = 60 cm²."
+      "answer": "A",
+      "explanation": "1010₂ = 10 and 0110₂ = 6 in base ten. Their difference is 4, represented as 0100₂."
     },
     {
       "id": "math-024",
-      "topic": "Mensuration",
+      "topic": "Number Bases",
       "difficulty": "medium",
-      "question": "Find the circumference of a circle of radius 7 cm. (Take π = 22/7.)",
+      "question": "Evaluate in base two: 110₂ × 10₂.",
       "options": {
-        "A": "22 cm",
-        "B": "44 cm",
-        "C": "49 cm",
-        "D": "154 cm"
+        "A": "1100₂",
+        "B": "1000₂",
+        "C": "1110₂",
+        "D": "1010₂"
       },
-      "answer": "B",
-      "explanation": "Circumference = 2πr = 2 × 22/7 × 7 = 44 cm."
+      "answer": "A",
+      "explanation": "110₂ = 6 and 10₂ = 2 in base ten. Their product is 12, which is 1100₂."
     },
     {
       "id": "math-025",
-      "topic": "Mensuration",
+      "topic": "Number Bases",
       "difficulty": "medium",
-      "question": "Calculate the volume of a cube whose side is 4 cm.",
+      "question": "Convert 25 to binary.",
       "options": {
-        "A": "16 cm³",
-        "B": "32 cm³",
-        "C": "48 cm³",
-        "D": "64 cm³"
+        "A": "11001₂",
+        "B": "10101₂",
+        "C": "11011₂",
+        "D": "10011₂"
       },
-      "answer": "D",
-      "explanation": "Volume of a cube = side³ = 4³ = 64 cm³."
+      "answer": "A",
+      "explanation": "25 = 16 + 8 + 1. Therefore, the binary representation is 11001₂."
     },
     {
       "id": "math-026",
-      "topic": "Pythagoras' Theorem",
+      "topic": "Number Bases",
       "difficulty": "medium",
-      "question": "A right-angled triangle has perpendicular sides of 6 cm and 8 cm. Find its hypotenuse.",
+      "question": "Convert 18 to binary.",
       "options": {
-        "A": "9 cm",
-        "B": "10 cm",
-        "C": "12 cm",
-        "D": "14 cm"
+        "A": "10010₂",
+        "B": "10100₂",
+        "C": "10001₂",
+        "D": "11000₂"
       },
-      "answer": "B",
-      "explanation": "By Pythagoras' theorem, hypotenuse² = 6² + 8² = 100. Hypotenuse = 10 cm."
+      "answer": "A",
+      "explanation": "18 = 16 + 2. Therefore, its binary representation is 10010₂."
     },
     {
       "id": "math-027",
-      "topic": "Trigonometry",
-      "difficulty": "easy",
-      "question": "What is the value of sin 30°?",
+      "topic": "Binary Operations",
+      "difficulty": "medium",
+      "question": "If a _ b = a + 2b, find 3 _ 2.",
       "options": {
-        "A": "0",
-        "B": "1/2",
-        "C": "√2/2",
-        "D": "1"
+        "A": "5",
+        "B": "7",
+        "C": "8",
+        "D": "10"
       },
       "answer": "B",
-      "explanation": "The standard trigonometric value of sin 30° is 1/2."
+      "explanation": "Substitute a = 3 and b = 2 into the defined operation: 3 + 2(2) = 3 + 4 = 7."
     },
     {
       "id": "math-028",
-      "topic": "Trigonometry",
+      "topic": "Binary Operations",
       "difficulty": "medium",
-      "question": "If tan θ = 3/4 and θ is acute, find sin θ.",
+      "question": "If a _ b = ab - a, find 4 _ 3.",
       "options": {
-        "A": "3/5",
-        "B": "4/5",
-        "C": "3/4",
-        "D": "4/3"
+        "A": "6",
+        "B": "8",
+        "C": "9",
+        "D": "12"
       },
-      "answer": "A",
-      "explanation": "Using a right triangle with opposite = 3 and adjacent = 4, the hypotenuse is 5. Therefore, sin θ = 3/5."
+      "answer": "B",
+      "explanation": "Substitute a = 4 and b = 3: (4 × 3) - 4 = 12 - 4 = 8."
     },
     {
       "id": "math-029",
-      "topic": "Coordinate Geometry",
+      "topic": "Binary Operations",
       "difficulty": "medium",
-      "question": "Find the gradient of the line joining the points (2, 3) and (4, 7).",
+      "question": "If a Δ b = a² + b, find 3 Δ 2.",
       "options": {
-        "A": "1",
-        "B": "2",
-        "C": "3",
-        "D": "4"
+        "A": "9",
+        "B": "11",
+        "C": "10",
+        "D": "12"
       },
       "answer": "B",
-      "explanation": "Gradient = (7 - 3)/(4 - 2) = 4/2 = 2."
+      "explanation": "Substitute a = 3 and b = 2: 3² + 2 = 9 + 2 = 11."
     },
     {
       "id": "math-030",
-      "topic": "Coordinate Geometry",
+      "topic": "Binary Operations",
       "difficulty": "medium",
-      "question": "Find the midpoint of the line segment joining (2, 4) and (6, 8).",
+      "question": "If a _ b = 2a - b, find 5 _ 3.",
       "options": {
-        "A": "(3, 5)",
-        "B": "(4, 6)",
-        "C": "(5, 7)",
-        "D": "(8, 12)"
+        "A": "7",
+        "B": "8",
+        "C": "10",
+        "D": "13"
       },
-      "answer": "B",
-      "explanation": "Midpoint = ((2 + 6)/2, (4 + 8)/2) = (4, 6)."
+      "answer": "A",
+      "explanation": "Substitute a = 5 and b = 3: 2(5) - 3 = 10 - 3 = 7."
     },
     {
       "id": "math-031",
-      "topic": "Statistics",
+      "topic": "Simultaneous Equations",
+      "difficulty": "medium",
+      "question": "Solve simultaneously: 2x + y = 7 and x - y = 2.",
+      "options": {
+        "A": "x = 3, y = 1",
+        "B": "x = 2, y = 3",
+        "C": "x = 1, y = 5",
+        "D": "x = 4, y = -1"
+      },
+      "answer": "A",
+      "explanation": "Add the equations to eliminate y: 3x = 9, so x = 3. Substitute into x - y = 2 to obtain y = 1."
+    },
+    {
+      "id": "math-032",
+      "topic": "Algebraic Expressions",
       "difficulty": "easy",
-      "question": "Find the mean of 2, 4, 6, 8 and 10.",
+      "question": "Expand: (x - 5)(x + 5).",
+      "options": {
+        "A": "x² - 25",
+        "B": "x² + 25",
+        "C": "x² - 10x + 25",
+        "D": "x² + 10x - 25"
+      },
+      "answer": "A",
+      "explanation": "This is a difference of two squares: (x - 5)(x + 5) = x² - 25."
+    },
+    {
+      "id": "math-033",
+      "topic": "Factorisation",
+      "difficulty": "medium",
+      "question": "Factorise: 4x² - 9.",
+      "options": {
+        "A": "(2x - 3)(2x + 3)",
+        "B": "(2x - 3)²",
+        "C": "(4x - 3)(x + 3)",
+        "D": "(2x + 3)²"
+      },
+      "answer": "A",
+      "explanation": "Using the difference of two squares: (2x)² - 3² = (2x - 3)(2x + 3)."
+    },
+    {
+      "id": "math-034",
+      "topic": "Algebraic Expressions",
+      "difficulty": "easy",
+      "question": "Simplify: 5x - (2x - 3).",
+      "options": {
+        "A": "3x + 3",
+        "B": "3x - 3",
+        "C": "7x - 3",
+        "D": "7x + 3"
+      },
+      "answer": "A",
+      "explanation": "Remove the bracket by changing the signs: 5x - 2x + 3 = 3x + 3."
+    },
+    {
+      "id": "math-035",
+      "topic": "Indices",
+      "difficulty": "easy",
+      "question": "If 2ˣ = 32, find x.",
       "options": {
         "A": "4",
         "B": "5",
         "C": "6",
-        "D": "8"
-      },
-      "answer": "C",
-      "explanation": "Mean = (2 + 4 + 6 + 8 + 10)/5 = 30/5 = 6."
-    },
-    {
-      "id": "math-032",
-      "topic": "Statistics",
-      "difficulty": "easy",
-      "question": "Find the median of 3, 7, 2, 9 and 5.",
-      "options": {
-        "A": "3",
-        "B": "5",
-        "C": "7",
-        "D": "9"
+        "D": "3"
       },
       "answer": "B",
-      "explanation": "Arrange the values as 2, 3, 5, 7, 9. The middle value is 5."
+      "explanation": "Express 32 as a power of 2: 32 = 2⁵. Therefore, x = 5."
     },
     {
-      "id": "math-033",
-      "topic": "Statistics",
+      "id": "math-036",
+      "topic": "Indices",
       "difficulty": "medium",
-      "question": "Find the mode of the data set 2, 3, 3, 4, 5, 3, 6.",
+      "question": "If 3^(x - 1) = 9, find x.",
       "options": {
         "A": "2",
         "B": "3",
         "C": "4",
-        "D": "5"
+        "D": "1"
       },
       "answer": "B",
-      "explanation": "The mode is the value that occurs most frequently. The number 3 occurs three times."
-    },
-    {
-      "id": "math-034",
-      "topic": "Probability",
-      "difficulty": "easy",
-      "question": "A fair die is thrown once. What is the probability of obtaining an even number?",
-      "options": {
-        "A": "1/6",
-        "B": "1/3",
-        "C": "1/2",
-        "D": "2/3"
-      },
-      "answer": "C",
-      "explanation": "Even outcomes are 2, 4 and 6. Probability = 3/6 = 1/2."
-    },
-    {
-      "id": "math-035",
-      "topic": "Probability",
-      "difficulty": "medium",
-      "question": "A bag contains 3 red balls and 5 blue balls. One ball is selected at random. What is the probability that it is red?",
-      "options": {
-        "A": "3/5",
-        "B": "3/8",
-        "C": "5/8",
-        "D": "1/2"
-      },
-      "answer": "B",
-      "explanation": "Total balls = 3 + 5 = 8. Probability of selecting red = 3/8."
-    },
-    {
-      "id": "math-036",
-      "topic": "Variation",
-      "difficulty": "medium",
-      "question": "If y varies directly as x and y = 12 when x = 3, find y when x = 5.",
-      "options": {
-        "A": "15",
-        "B": "18",
-        "C": "20",
-        "D": "24"
-      },
-      "answer": "C",
-      "explanation": "Since y = kx, k = 12/3 = 4. When x = 5, y = 4 × 5 = 20."
+      "explanation": "Express 9 as 3². Since the bases are equal, x - 1 = 2. Therefore, x = 3."
     },
     {
       "id": "math-037",
-      "topic": "Commercial Mathematics",
-      "difficulty": "medium",
-      "question": "An article bought for ₦800 is sold for ₦1,000. Calculate the percentage profit.",
+      "topic": "Linear Equations",
+      "difficulty": "easy",
+      "question": "Solve: (x + 1)/3 = 4.",
       "options": {
-        "A": "20%",
-        "B": "25%",
-        "C": "30%",
-        "D": "40%"
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "9"
       },
-      "answer": "B",
-      "explanation": "Profit = 1000 - 800 = ₦200. Percentage profit = (200/800) × 100 = 25%."
+      "answer": "A",
+      "explanation": "Multiply both sides by 3: x + 1 = 12. Subtract 1 to obtain x = 11."
     },
     {
       "id": "math-038",
-      "topic": "Commercial Mathematics",
+      "topic": "Binary Operations",
       "difficulty": "medium",
-      "question": "Calculate the simple interest on ₦5,000 at 10% per annum for 2 years.",
+      "question": "If a _ b = a² - b², find 4 _ 3.",
       "options": {
-        "A": "₦500",
-        "B": "₦750",
-        "C": "₦1,000",
-        "D": "₦1,500"
+        "A": "7",
+        "B": "9",
+        "C": "25",
+        "D": "1"
       },
-      "answer": "C",
-      "explanation": "Simple interest = PRT/100 = (5000 × 10 × 2)/100 = ₦1,000."
+      "answer": "A",
+      "explanation": "Substitute a = 4 and b = 3: 4² - 3² = 16 - 9 = 7."
     },
     {
       "id": "math-039",
-      "topic": "Bearings",
+      "topic": "Simultaneous Equations",
       "difficulty": "medium",
-      "question": "The bearing of B from A is 065°. What is the bearing of A from B?",
+      "question": "Solve simultaneously: y = 2x and x + y = 12.",
       "options": {
-        "A": "115°",
-        "B": "180°",
-        "C": "245°",
-        "D": "295°"
+        "A": "x = 4, y = 8",
+        "B": "x = 3, y = 9",
+        "C": "x = 6, y = 6",
+        "D": "x = 8, y = 4"
       },
-      "answer": "C",
-      "explanation": "The reverse bearing is found by adding 180°: 065° + 180° = 245°."
+      "answer": "A",
+      "explanation": "Substitute y = 2x into x + y = 12: x + 2x = 12. Thus, 3x = 12, giving x = 4 and y = 8."
     },
     {
       "id": "math-040",
-      "topic": "Differentiation",
+      "topic": "Substitution",
       "difficulty": "medium",
-      "question": "Differentiate y = 3x² + 4x - 5 with respect to x.",
+      "question": "If x = -2, evaluate x² + 3x - 1.",
       "options": {
-        "A": "3x + 4",
-        "B": "6x + 4",
-        "C": "6x - 5",
-        "D": "3x² + 4"
+        "A": "-3",
+        "B": "3",
+        "C": "-1",
+        "D": "9"
       },
-      "answer": "B",
-      "explanation": "Using the power rule, d(3x²)/dx = 6x, d(4x)/dx = 4 and the derivative of a constant is zero."
+      "answer": "A",
+      "explanation": "Substitute x = -2: (-2)² + 3(-2) - 1 = 4 - 6 - 1 = -3."
     }
   ]
 }
