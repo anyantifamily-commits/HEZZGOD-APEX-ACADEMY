@@ -1,367 +1,367 @@
 
 {
   "bankTitle": "Hezzgod Apex Academy — Physics",
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "id": "phy-001",
-      "topic": "Vectors",
-      "difficulty": "medium",
-      "question": "The driver of a car moving with uniform speed of 40 m/s observes a truck approaching in the opposite direction with a speed of 20 m/s. Calculate the speed of the car relative to that of the truck.",
-      "options": ["60 m/s", "20 m/s", "80 m/s", "40 m/s"],
-      "answer": "A",
-      "explanation": "For objects moving in opposite directions, relative speed is the sum of their speeds: 40 + 20 = 60 m/s."
+      "topic": "Measurements and Units",
+      "difficulty": "easy",
+      "question": "Which of the following is an SI fundamental quantity?",
+      "options": ["Force", "Pressure", "Electric current", "Density"],
+      "answer": "C",
+      "explanation": "Electric current is one of the seven SI base quantities. Force, pressure and density are derived quantities."
     },
     {
       "id": "phy-002",
-      "topic": "Vectors",
-      "difficulty": "medium",
-      "question": "Two forces 3 N and 4 N act on a body in directions due North and due East respectively. Calculate their equilibrant.",
-      "options": ["5 N, 53° East of North", "5 N, 53° West of South", "5 N, 37° North of East", "7 N, 37° West of North", "7 N, 37° South of West"],
+      "topic": "Measurements and Units",
+      "difficulty": "easy",
+      "question": "The SI unit of pressure is",
+      "options": ["Newton", "Pascal", "Joule", "Watt"],
       "answer": "B",
-      "explanation": "The resultant is 5 N towards the northeast. The equilibrant has equal magnitude but acts in the opposite direction: 5 N, 53° West of South."
+      "explanation": "Pressure is measured in pascals (Pa). One pascal is equivalent to one newton per square metre."
     },
     {
       "id": "phy-003",
-      "topic": "Vectors",
+      "topic": "Measurements and Units",
       "difficulty": "easy",
-      "question": "What is the magnitude of the resultant of two forces 20 N and 15 N inclined at 90° to each other?",
-      "options": ["50 N", "25 N", "75 N", "5 N"],
-      "answer": "B",
-      "explanation": "Using Pythagoras: R = √(20² + 15²) = √625 = 25 N."
+      "question": "Which instrument is most suitable for measuring the diameter of a thin wire?",
+      "options": ["Metre rule", "Measuring cylinder", "Micrometer screw gauge", "Beam balance"],
+      "answer": "C",
+      "explanation": "A micrometer screw gauge is designed to measure very small thicknesses and diameters accurately."
     },
     {
       "id": "phy-004",
-      "topic": "Vectors",
+      "topic": "Measurements and Units",
       "difficulty": "easy",
-      "question": "A man walks 1 km due East and then 1 km due North. What is his displacement?",
-      "options": ["√2 km, N 45° E", "√2 km, N 45° E", "√2 km, S 45° E", "√2 km, S 45° W"],
-      "answer": "A",
-      "explanation": "The perpendicular displacement components are 1 km east and 1 km north. The magnitude is √(1² + 1²) = √2 km, directed northeast at 45°."
+      "question": "The volume of a rectangular block measuring 4 cm × 3 cm × 5 cm is",
+      "options": ["12 cm³", "20 cm³", "60 cm³", "120 cm³"],
+      "answer": "C",
+      "explanation": "Volume = length × breadth × height = 4 × 3 × 5 = 60 cm³."
     },
     {
       "id": "phy-005",
-      "topic": "Vectors",
-      "difficulty": "medium",
-      "question": "A body of mass 5 kg initially at rest is acted upon by two mutually perpendicular forces 12 N and 5 N. Calculate the magnitude of the acceleration.",
-      "options": ["0.40 m/s²", "1.40 m/s²", "0.26 m/s²", "2.60 m/s²", "3.40 m/s²"],
-      "answer": "D",
-      "explanation": "Resultant force = √(12² + 5²) = 13 N. Acceleration = F/m = 13/5 = 2.60 m/s²."
+      "topic": "Measurements and Units",
+      "difficulty": "easy",
+      "question": "Which of the following quantities has the unit kg m/s?",
+      "options": ["Force", "Momentum", "Energy", "Power"],
+      "answer": "B",
+      "explanation": "Momentum = mass × velocity. Its SI unit is kg m/s."
     },
     {
       "id": "phy-006",
-      "topic": "Vectors",
-      "difficulty": "medium",
-      "question": "A block of mass 2.0 kg resting on a smooth horizontal plane is acted upon simultaneously by two forces, 10 N due North and 10 N due East. The magnitude of the acceleration produced by the forces on the block is",
-      "options": ["0.10 m/s²", "7.07 m/s²", "10.00 m/s²", "14.10 m/s²", "20.00 m/s²"],
+      "topic": "Measurements and Units",
+      "difficulty": "easy",
+      "question": "The least count of a measuring instrument refers to",
+      "options": ["Its maximum reading", "Its smallest measurable value", "Its total length", "Its zero error"],
       "answer": "B",
-      "explanation": "Resultant force = √(10² + 10²) = 10√2 N. Acceleration = 10√2/2 = 7.07 m/s² approximately."
+      "explanation": "The least count is the smallest measurement that an instrument can accurately read."
     },
     {
       "id": "phy-007",
-      "topic": "Vectors",
-      "difficulty": "medium",
-      "question": "A man walks 8 km North and then 5 km in a direction 60° East of North. Find the distance from his starting point.",
-      "options": ["11.36 km", "12.36 km", "13.00 km", "14.36 km"],
+      "topic": "Dimensions",
+      "difficulty": "easy",
+      "question": "The dimensional formula for velocity is",
+      "options": ["LT⁻¹", "LT⁻²", "MLT⁻¹", "MLT⁻²"],
       "answer": "A",
-      "explanation": "The northward component is 8 + 5 cos 60° = 10.5 km. The eastward component is 5 sin 60° = 4.33 km. Resultant displacement = √(10.5² + 4.33²) ≈ 11.36 km."
+      "explanation": "Velocity = displacement/time. Its dimension is L/T = LT⁻¹."
     },
     {
       "id": "phy-008",
-      "topic": "Vectors",
-      "difficulty": "easy",
-      "question": "Two forces each of 10 N act on a body, one towards the North and the other towards the East. What is the magnitude and direction of the resultant force?",
-      "options": ["10√2 N, 45° E", "10√2 N, 45° W", "20 N, 45° W", "20 N, 45° E"],
-      "answer": "A",
-      "explanation": "The forces are perpendicular. Resultant = √(10² + 10²) = 10√2 N, directed 45° northeast."
+      "topic": "Dimensions",
+      "difficulty": "medium",
+      "question": "Which of the following has the same dimensions as work?",
+      "options": ["Power", "Torque", "Force", "Momentum"],
+      "answer": "B",
+      "explanation": "Work = force × distance, giving dimensions ML²T⁻². Torque also has dimensions ML²T⁻²."
     },
     {
       "id": "phy-009",
-      "topic": "Vectors",
-      "difficulty": "medium",
-      "question": "Two forces whose resultant is 100 N are at right angles to each other. If one of them makes an angle of 30° with the resultant, determine its magnitude.",
-      "options": ["8.66 N", "50.0 N", "57.7 N", "86.60 N"],
-      "answer": "D",
-      "explanation": "The force adjacent to the 30° angle is R cos 30° = 100 × 0.866 = 86.6 N."
+      "topic": "Dimensions",
+      "difficulty": "easy",
+      "question": "The dimensional formula for acceleration is",
+      "options": ["LT⁻¹", "LT⁻²", "MLT⁻²", "ML²T⁻²"],
+      "answer": "B",
+      "explanation": "Acceleration = change in velocity/time. Its dimension is LT⁻¹/T = LT⁻²."
     },
     {
       "id": "phy-010",
-      "topic": "Vectors",
+      "topic": "Dimensions",
       "difficulty": "medium",
-      "question": "Two forces of magnitude 7 N and 3 N act at right angles to each other. The angle θ between the resultant and the 7 N force is given by",
-      "options": ["cos θ = 3/7", "sin θ = 3/7", "tan θ = 3/7", "cot θ = 3/7"],
-      "answer": "C",
-      "explanation": "The 3 N force is opposite the angle θ while the 7 N force is adjacent. Therefore, tan θ = 3/7."
+      "question": "The dimension of pressure is",
+      "options": ["ML⁻¹T⁻²", "MLT⁻²", "ML²T⁻²", "M⁻¹LT⁻²"],
+      "answer": "A",
+      "explanation": "Pressure = force/area. Therefore, its dimension is (MLT⁻²)/L² = ML⁻¹T⁻²."
     },
     {
       "id": "phy-011",
-      "topic": "Vectors",
-      "difficulty": "easy",
-      "question": "A boat travels due East at a speed of 40 m/s across a river flowing due South at 30 m/s. What is the resultant speed of the boat?",
-      "options": ["1.3 m/s", "10.0 m/s", "50.0 m/s", "70.0 m/s"],
-      "answer": "C",
-      "explanation": "The velocities are perpendicular. Resultant speed = √(40² + 30²) = 50 m/s."
+      "topic": "Dimensions",
+      "difficulty": "medium",
+      "question": "Which of the following equations is dimensionally correct?",
+      "options": ["v = u + at", "v = u + at²", "s = ut²", "F = mv"],
+      "answer": "A",
+      "explanation": "Velocity, initial velocity and at all have dimensions LT⁻¹, making v = u + at dimensionally consistent."
     },
     {
       "id": "phy-012",
-      "topic": "Vectors",
+      "topic": "Scalars and Vectors",
       "difficulty": "easy",
-      "question": "Which of these is not a vector quantity?",
-      "options": ["Force", "Temperature", "Acceleration", "Momentum"],
-      "answer": "B",
-      "explanation": "Temperature has magnitude only and no direction, so it is a scalar quantity."
+      "question": "Which of the following is a scalar quantity?",
+      "options": ["Velocity", "Acceleration", "Displacement", "Energy"],
+      "answer": "D",
+      "explanation": "Energy has magnitude but no direction, so it is a scalar quantity."
     },
     {
       "id": "phy-013",
-      "topic": "Vectors",
-      "difficulty": "medium",
-      "question": "The following are pairs of scalars except:",
-      "options": ["Volume, Area", "Mass, Distance", "Energy, Moment", "Frequency, Power"],
+      "topic": "Scalars and Vectors",
+      "difficulty": "easy",
+      "question": "A student walks 3 km east and then 4 km north. What is the magnitude of the displacement?",
+      "options": ["3 km", "4 km", "5 km", "7 km"],
       "answer": "C",
-      "explanation": "Energy is a scalar, while moment of a force is a vector quantity. Therefore, this pair is not entirely scalar."
+      "explanation": "The movements are perpendicular. Displacement = √(3² + 4²) = √25 = 5 km."
     },
     {
       "id": "phy-014",
-      "topic": "Vectors",
+      "topic": "Scalars and Vectors",
       "difficulty": "easy",
-      "question": "The resultant of two forces is maximum when the angle between them is?",
-      "options": ["90°", "0°", "45°", "60°"],
+      "question": "Two forces of 6 N and 8 N act at right angles to each other. Their resultant is",
+      "options": ["2 N", "10 N", "14 N", "48 N"],
       "answer": "B",
-      "explanation": "The resultant is maximum when both forces act in the same direction, meaning the angle between them is 0°."
+      "explanation": "Resultant force = √(6² + 8²) = √100 = 10 N."
     },
     {
       "id": "phy-015",
-      "topic": "Vectors",
-      "difficulty": "easy",
-      "question": "An example of Scalar quantity is?",
-      "options": ["Weight", "Velocity", "Gravitational Force", "Area"],
-      "answer": "D",
-      "explanation": "Area has magnitude only and no direction, making it a scalar quantity."
+      "topic": "Scalars and Vectors",
+      "difficulty": "medium",
+      "question": "A vector of magnitude 20 N acts at an angle of 30° to the horizontal. Its horizontal component is",
+      "options": ["10 N", "10√3 N", "20 N", "20√3 N"],
+      "answer": "B",
+      "explanation": "Horizontal component = F cos θ = 20 cos 30° = 20 × √3/2 = 10√3 N."
     },
     {
       "id": "phy-016",
-      "topic": "Vectors",
+      "topic": "Scalars and Vectors",
       "difficulty": "easy",
-      "question": "The resultant of two forces is minimum when the angle between them is?",
-      "options": ["90°", "0°", "180°", "45°"],
-      "answer": "C",
-      "explanation": "The resultant is minimum when the forces act in opposite directions, at an angle of 180°."
+      "question": "Which of the following pairs consists entirely of vector quantities?",
+      "options": ["Speed and distance", "Force and momentum", "Energy and power", "Mass and acceleration"],
+      "answer": "B",
+      "explanation": "Force and momentum both have magnitude and direction, so they are vector quantities."
     },
     {
       "id": "phy-017",
-      "topic": "Vectors",
-      "difficulty": "easy",
-      "question": "Which of these physical quantities is defined only by its magnitude?",
-      "options": ["Acceleration", "Electric charge", "Momentum", "Gravitational field"],
-      "answer": "B",
-      "explanation": "Electric charge is a scalar quantity because it has magnitude but no direction."
+      "topic": "Scalars and Vectors",
+      "difficulty": "medium",
+      "question": "An aircraft flies north at 80 km/h while the wind blows east at 60 km/h. What is the magnitude of its resultant velocity relative to the ground?",
+      "options": ["20 km/h", "60 km/h", "100 km/h", "140 km/h"],
+      "answer": "C",
+      "explanation": "The velocities are perpendicular. Resultant velocity = √(80² + 60²) = √10000 = 100 km/h."
     },
     {
       "id": "phy-018",
-      "topic": "Vectors",
-      "difficulty": "medium",
-      "question": "The physical quantity that has the same unit as impulse is?",
-      "options": ["Moment", "Torque", "Momentum", "Force"],
-      "answer": "C",
-      "explanation": "Impulse has the unit N s, which is equivalent to kg m/s, the SI unit of momentum."
+      "topic": "Motion and Forces",
+      "difficulty": "easy",
+      "question": "The motion of the hands of a clock about its centre is an example of",
+      "options": ["Translational motion", "Rotational motion", "Random motion", "Oscillatory motion"],
+      "answer": "B",
+      "explanation": "The hands of a clock move around a fixed central axis, exhibiting rotational motion."
     },
     {
       "id": "phy-019",
-      "topic": "Vectors",
-      "difficulty": "hard",
-      "question": "Which of these consists entirely of vectors?",
-      "options": ["Velocity, magnetic flux, reaction", "Tension, magnetic flux, mass", "Displacement, impulse, power", "Work, pressure, moment"],
-      "answer": "A",
-      "explanation": "The supplied answer key gives A, but the question is scientifically flawed: magnetic flux is a scalar, so option A is not entirely vectorial. Options B, C and D also contain scalars. There is no fully correct option."
+      "topic": "Motion and Forces",
+      "difficulty": "easy",
+      "question": "The continuous to-and-fro movement of a simple pendulum is called",
+      "options": ["Random motion", "Rotational motion", "Oscillatory motion", "Translational motion"],
+      "answer": "C",
+      "explanation": "Oscillatory motion is the repeated to-and-fro movement of a body about an equilibrium position."
     },
     {
       "id": "phy-020",
-      "topic": "Vectors",
+      "topic": "Motion and Forces",
       "difficulty": "easy",
-      "question": "Which of the following is not a vector quantity?",
-      "options": ["Displacement", "Altitude", "Weight", "Acceleration"],
-      "answer": "B",
-      "explanation": "Altitude is a scalar measure of height above a reference level. Displacement, weight and acceleration are vectors."
+      "question": "Which of the following is a non-contact force?",
+      "options": ["Frictional force", "Tension", "Normal reaction", "Gravitational force"],
+      "answer": "D",
+      "explanation": "Gravitational force acts between masses without requiring physical contact."
     },
     {
       "id": "phy-021",
-      "topic": "Measurements and Units",
+      "topic": "Motion and Forces",
       "difficulty": "easy",
-      "question": "The accurate measurement of the relative density of a substance in its powdered form is done with a beam balance and?",
-      "options": ["A density bottle", "An eureka can", "A pipette", "A burette"],
-      "answer": "A",
-      "explanation": "A density bottle is used with a balance to determine the relative density of powdered substances."
+      "question": "A force is best described as",
+      "options": ["The ability to occupy space", "A push or pull that can change the state of motion of a body", "The distance travelled per unit time", "The amount of matter in a body"],
+      "answer": "B",
+      "explanation": "A force is a push or pull that can change or tend to change the state of rest or motion of a body."
     },
     {
       "id": "phy-022",
-      "topic": "Measurements and Units",
-      "difficulty": "medium",
-      "question": "Which of the following can be measured using a micrometer screw gauge? I. Diameter of a small ball bearing. II. Thickness of a piece of paper. III. Diameter of a measuring cylinder. IV. Length of a piece of wire.",
-      "options": ["I, II and IV only", "I and II only", "II and III only", "III and IV only"],
+      "topic": "Motion and Forces",
+      "difficulty": "easy",
+      "question": "A car travels 150 m in 10 seconds. Its average speed is",
+      "options": ["10 m/s", "15 m/s", "20 m/s", "25 m/s"],
       "answer": "B",
-      "explanation": "A micrometer screw gauge is suitable for measuring very small external dimensions, such as the diameter of a ball bearing and the thickness of paper."
+      "explanation": "Average speed = total distance/time = 150/10 = 15 m/s."
     },
     {
       "id": "phy-023",
-      "topic": "Measurements and Units",
+      "topic": "Motion and Forces",
       "difficulty": "medium",
-      "question": "Which of the following are the correct S.I. units of the quantities indicated? I. Force (N) II. Torque (Nm) III. Current (A) IV. Power (W)",
-      "options": ["I and II only", "I and III only", "I, II and III only", "I, II, III and IV only"],
-      "answer": "D",
-      "explanation": "The SI units are newton (N) for force, newton metre (N m) for torque, ampere (A) for current and watt (W) for power."
+      "question": "A body increases its velocity from 5 m/s to 25 m/s in 4 seconds. Calculate its acceleration.",
+      "options": ["4 m/s²", "5 m/s²", "6 m/s²", "8 m/s²"],
+      "answer": "B",
+      "explanation": "Acceleration = (final velocity − initial velocity)/time = (25 − 5)/4 = 5 m/s²."
     },
     {
       "id": "phy-024",
-      "topic": "Measurements and Units",
-      "difficulty": "medium",
-      "question": "If the relative density of gold is 19.2, the volume of 2.4 kg of gold is?",
-      "options": ["8.00 × 10⁻³ m³", "1.25 × 10⁻⁴ m³", "1.92 × 10⁻⁴ m³", "4.61 × 10⁻³ m³"],
+      "topic": "Motion and Forces",
+      "difficulty": "easy",
+      "question": "A car starts from rest and accelerates uniformly at 2 m/s² for 5 seconds. Its final velocity is",
+      "options": ["5 m/s", "10 m/s", "15 m/s", "20 m/s"],
       "answer": "B",
-      "explanation": "Density of gold = 19.2 × 1000 = 19200 kg/m³. Volume = mass/density = 2.4/19200 = 1.25 × 10⁻⁴ m³."
+      "explanation": "Using v = u + at, v = 0 + (2 × 5) = 10 m/s."
     },
     {
       "id": "phy-025",
-      "topic": "Measurements and Units",
+      "topic": "Motion and Forces",
       "difficulty": "medium",
-      "question": "A 3 m³ volume of liquid W of density 200 kg/m³ is mixed with another liquid L of volume 7 m³ and density 150 kg/m³. The density of the mixture is?",
-      "options": ["165 kg/m³", "100 kg/m³", "265 kg/m³", "350 kg/m³"],
-      "answer": "A",
-      "explanation": "Total mass = (3 × 200) + (7 × 150) = 1650 kg. Total volume = 10 m³. Density = 1650/10 = 165 kg/m³."
+      "question": "A body moving at 10 m/s accelerates uniformly at 3 m/s² over a distance of 20 m. Its final velocity is approximately",
+      "options": ["12.6 m/s", "14.8 m/s", "15.6 m/s", "20.0 m/s"],
+      "answer": "B",
+      "explanation": "Using v² = u² + 2as, v² = 10² + (2 × 3 × 20) = 220. Therefore, v = √220 ≈ 14.8 m/s."
     },
     {
       "id": "phy-026",
-      "topic": "Measurements and Units",
+      "topic": "Motion and Forces",
       "difficulty": "easy",
-      "question": "The thickness of the wire used in a potentiometer is best measured with a",
-      "options": ["Metre rule", "Micrometer screw gauge", "Vernier calipers", "Measuring tape"],
+      "question": "A stone is dropped from rest from a height of 45 m. How long will it take to reach the ground? Take g = 10 m/s².",
+      "options": ["2 s", "3 s", "4 s", "5 s"],
       "answer": "B",
-      "explanation": "A micrometer screw gauge accurately measures the small diameter or thickness of a wire."
+      "explanation": "Using s = ½gt², 45 = ½ × 10 × t². Therefore, t² = 9 and t = 3 s."
     },
     {
       "id": "phy-027",
-      "topic": "Measurements and Units",
-      "difficulty": "medium",
-      "question": "The density of 400 cm³ of palm oil was 0.9 g/cm³ before frying. If the density of the oil was 0.6 g/cm³ after frying, assuming no loss of oil to spilling, its new volume was",
-      "options": ["360 cm³", "600 cm³", "240 cm³", "800 cm³"],
-      "answer": "B",
-      "explanation": "Mass remains constant. Initial mass = 0.9 × 400 = 360 g. New volume = 360/0.6 = 600 cm³."
+      "topic": "Motion and Forces",
+      "difficulty": "easy",
+      "question": "The slope of a distance-time graph represents",
+      "options": ["Acceleration", "Velocity", "Speed", "Displacement"],
+      "answer": "C",
+      "explanation": "The gradient of a distance-time graph gives the rate of change of distance with time, which is speed."
     },
     {
       "id": "phy-028",
-      "topic": "Measurements and Units",
+      "topic": "Motion and Forces",
       "difficulty": "easy",
-      "question": "The inner diameter of a small test tube can be measured with a",
-      "options": ["Micrometer screw gauge", "Pair of Vernier callipers", "Metre rule", "Pair of dividers"],
+      "question": "The area under a velocity-time graph represents",
+      "options": ["Acceleration", "Displacement", "Force", "Momentum"],
       "answer": "B",
-      "explanation": "The inside jaws of Vernier callipers are designed to measure internal diameters."
+      "explanation": "The area under a velocity-time graph gives the displacement of a body over the specified time interval."
     },
     {
       "id": "phy-029",
-      "topic": "Measurements and Units",
-      "difficulty": "medium",
-      "question": "Which of the following is the dimension of pressure?",
-      "options": ["ML²T⁻³", "MLT⁻²", "ML⁻¹T⁻²", "ML⁻³"],
-      "answer": "C",
-      "explanation": "Pressure = Force/Area. Its dimension is (MLT⁻²)/L² = ML⁻¹T⁻²."
+      "topic": "Motion and Forces",
+      "difficulty": "easy",
+      "question": "Instantaneous velocity is the",
+      "options": ["Total distance divided by total time", "Velocity at a particular instant", "Average velocity over a long period", "Change in acceleration per unit time"],
+      "answer": "B",
+      "explanation": "Instantaneous velocity is the velocity of a body at a specific moment in time."
     },
     {
       "id": "phy-030",
-      "topic": "Measurements and Units",
+      "topic": "Motion and Forces",
       "difficulty": "easy",
-      "question": "Which of the following is NOT a fundamental S.I. unit?",
-      "options": ["Metre", "Ampere", "Kelvin", "Second", "Radian"],
-      "answer": "E",
-      "explanation": "Metre, ampere, kelvin and second are SI base units. The radian is a derived dimensionless SI unit."
+      "question": "A body is said to be in uniform motion when it",
+      "options": ["Covers equal distances in equal intervals of time", "Covers unequal distances in equal intervals of time", "Moves with increasing acceleration", "Remains at rest"],
+      "answer": "A",
+      "explanation": "Uniform motion means that a body covers equal distances in equal intervals of time."
     },
     {
       "id": "phy-031",
-      "topic": "Motion",
+      "topic": "Projectile Motion",
       "difficulty": "easy",
-      "question": "Which type of motion is exhibited by the wheels of a moving car?",
-      "options": ["Vibratory and translational motion", "Random and translational motion", "Rotational and oscillatory motion", "Translational and rotational motion"],
-      "answer": "D",
-      "explanation": "A moving car wheel rotates about its axle while its centre moves forward with the car."
+      "question": "A projectile is launched horizontally from a height. If air resistance is neglected, its horizontal velocity",
+      "options": ["Increases continuously", "Decreases continuously", "Remains constant", "Becomes zero immediately"],
+      "answer": "C",
+      "explanation": "In the absence of air resistance, there is no horizontal acceleration. Therefore, horizontal velocity remains constant."
     },
     {
       "id": "phy-032",
-      "topic": "Motion",
+      "topic": "Projectile Motion",
       "difficulty": "medium",
-      "question": "A body starts from rest and accelerates uniformly at [numerical acceleration missing in source]. Calculate its velocity after covering a distance of 24 m.",
-      "options": ["12 m/s", "14 m/s", "16 m/s", "18 m/s"],
-      "answer": "A",
-      "explanation": "The acceleration value is missing from the supplied question, so the calculation cannot be independently verified. The supplied answer key gives 12 m/s."
+      "question": "A projectile is launched from the ground at a speed of 20 m/s at an angle of 30° to the horizontal. Calculate its time of flight. Take g = 10 m/s².",
+      "options": ["1 s", "2 s", "3 s", "4 s"],
+      "answer": "B",
+      "explanation": "Time of flight = 2u sin θ/g = (2 × 20 × sin 30°)/10 = 20/10 = 2 s."
     },
     {
       "id": "phy-033",
-      "topic": "Motion",
-      "difficulty": "easy",
-      "question": "Two cars move in the same direction at speeds of 100 km/h and 130 km/h respectively. Calculate the relative velocity of the faster car.",
-      "options": ["230 km/h", "130 km/h", "30 km/h", "100 km/h"],
-      "answer": "C",
-      "explanation": "For two objects moving in the same direction, relative speed is the difference: 130 − 100 = 30 km/h."
+      "topic": "Projectile Motion",
+      "difficulty": "medium",
+      "question": "A projectile is launched at 20 m/s at an angle of 30° to the horizontal. Its maximum height is approximately",
+      "options": ["2.5 m", "5 m", "10 m", "20 m"],
+      "answer": "B",
+      "explanation": "Maximum height = u² sin² θ/(2g) = (20² × 0.5²)/(2 × 10) = 100/20 = 5 m."
     },
     {
       "id": "phy-034",
-      "topic": "Motion",
+      "topic": "Projectile Motion",
       "difficulty": "easy",
-      "question": "Which of the following is a contact force?",
-      "options": ["Gravitational force", "Magnetic force", "Electric force", "Frictional force"],
-      "answer": "D",
-      "explanation": "Friction acts between surfaces in contact, making it a contact force."
+      "question": "The horizontal range of a projectile on level ground is maximum when the angle of projection is",
+      "options": ["30°", "45°", "60°", "90°"],
+      "answer": "B",
+      "explanation": "For a projectile landing at the same level from which it was launched, the maximum horizontal range occurs at an angle of 45°, neglecting air resistance."
     },
     {
       "id": "phy-035",
-      "topic": "Motion",
-      "difficulty": "medium",
-      "question": "A car moving at 90 km/h is brought uniformly to rest in 10 seconds. Calculate the distance covered before stopping.",
-      "options": ["125 m", "150 m", "250 m", "300 m"],
-      "answer": "A",
-      "explanation": "Convert 90 km/h to 25 m/s. Average velocity = (25 + 0)/2 = 12.5 m/s. Distance = 12.5 × 10 = 125 m."
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "easy",
+      "question": "Newton's first law of motion is also known as the law of",
+      "options": ["Momentum", "Inertia", "Acceleration", "Gravitation"],
+      "answer": "B",
+      "explanation": "Newton's first law describes the tendency of a body to resist changes in its state of rest or uniform motion. This property is called inertia."
     },
     {
       "id": "phy-036",
-      "topic": "Motion",
-      "difficulty": "medium",
-      "question": "A ball is thrown vertically upwards with an initial velocity of [numerical value missing in source]. Calculate the maximum height reached. Take g = [value missing in source].",
-      "options": ["10 m", "20 m", "30 m", "40 m"],
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "easy",
+      "question": "A force of 20 N acts on a body of mass 5 kg. Calculate its acceleration.",
+      "options": ["2 m/s²", "4 m/s²", "5 m/s²", "10 m/s²"],
       "answer": "B",
-      "explanation": "The initial velocity and gravitational acceleration are missing from the supplied question. The supplied answer key gives 20 m, but the calculation cannot be verified without those values."
+      "explanation": "From Newton's second law, F = ma. Therefore, a = F/m = 20/5 = 4 m/s²."
     },
     {
       "id": "phy-037",
-      "topic": "Motion",
+      "topic": "Newton's Laws of Motion",
       "difficulty": "medium",
-      "question": "A body is dropped freely from a height of 50 m. Calculate the time taken to reach the ground. Take g = [value missing in source].",
-      "options": ["2 s", "3 s", "3.16 s", "5 s"],
+      "question": "If the mass of a body is doubled while the applied force remains constant, its acceleration will",
+      "options": ["Double", "Remain constant", "Be halved", "Become four times"],
       "answer": "C",
-      "explanation": "For free fall from rest, h = ½gt². The supplied answer of 3.16 s corresponds approximately to g = 10 m/s²."
+      "explanation": "According to F = ma, acceleration is inversely proportional to mass when force is constant. Doubling the mass therefore halves the acceleration."
     },
     {
       "id": "phy-038",
-      "topic": "Motion",
+      "topic": "Newton's Laws of Motion",
       "difficulty": "easy",
-      "question": "The slope of a displacement-time graph represents:",
-      "options": ["Acceleration", "Velocity", "Distance", "Force"],
-      "answer": "B",
-      "explanation": "The gradient of a displacement-time graph is the rate of change of displacement with time, which is velocity."
+      "question": "The momentum of a body of mass 4 kg moving at 5 m/s is",
+      "options": ["9 kg m/s", "15 kg m/s", "20 kg m/s", "25 kg m/s"],
+      "answer": "C",
+      "explanation": "Momentum = mass × velocity = 4 × 5 = 20 kg m/s."
     },
     {
       "id": "phy-039",
-      "topic": "Motion",
-      "difficulty": "medium",
-      "question": "A car starts from rest and moves with a uniform acceleration of [numerical acceleration missing in source]. Calculate the distance covered during the fifth second.",
-      "options": ["10 m", "16 m", "18 m", "20 m"],
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "easy",
+      "question": "A force of 10 N acts on a body for 3 seconds. Calculate the impulse.",
+      "options": ["10 Ns", "20 Ns", "30 Ns", "40 Ns"],
       "answer": "C",
-      "explanation": "The acceleration value is missing from the supplied question, so the calculation cannot be independently verified. The supplied answer key gives 18 m."
+      "explanation": "Impulse = force × time = 10 × 3 = 30 Ns."
     },
     {
       "id": "phy-040",
-      "topic": "Motion",
-      "difficulty": "easy",
-      "question": "The property of a body that makes it resist any change in its state of rest or uniform motion is called:",
-      "options": ["Momentum", "Acceleration", "Inertia", "Velocity"],
-      "answer": "C",
-      "explanation": "Inertia is the property of matter that resists changes in its state of rest or uniform motion."
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "medium",
+      "question": "A body of mass 2 kg moving at 6 m/s collides with another body of mass 4 kg at rest. If they move together after collision, their common velocity is",
+      "options": ["1 m/s", "2 m/s", "3 m/s", "6 m/s"],
+      "answer": "B",
+      "explanation": "By conservation of momentum, (2 × 6) + (4 × 0) = (2 + 4)v. Thus, 12 = 6v and v = 2 m/s."
     }
   ]
 }
