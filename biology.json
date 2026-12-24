@@ -1,567 +1,567 @@
 
 {
   "bankTitle": "Hezzgod Apex Academy — Biology",
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "id": "bio-001",
-      "topic": "Nutrition",
-      "difficulty": "easy",
-      "question": "The process by which living organisms obtain and utilise food is known as ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "A green plant is placed in darkness for 48 hours before being exposed to sunlight. The main reason for this treatment is to ensure that the plant:",
       "options": {
-        "A": "Respiration",
-        "B": "Nutrition",
-        "C": "Excretion",
-        "D": "Reproduction"
+        "A": "Stops all metabolic activities",
+        "B": "Uses up previously stored starch",
+        "C": "Produces more chlorophyll",
+        "D": "Absorbs more carbon dioxide"
       },
       "answer": "B",
-      "explanation": "Nutrition is the process by which organisms obtain and utilise food for energy, growth and repair."
+      "explanation": "Destarching allows the plant to use up stored starch through respiration. Any starch detected after exposure to light can therefore be attributed to photosynthesis during the experiment."
     },
     {
       "id": "bio-002",
-      "topic": "Nutrition",
-      "difficulty": "easy",
-      "question": "Which of the following is NOT a major importance of food to living organisms?",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "A destarched plant with a variegated leaf is exposed to sunlight and subsequently tested with iodine solution. Which region is expected to turn blue-black?",
       "options": {
-        "A": "Providing energy",
-        "B": "Growth and development",
-        "C": "Repair of worn-out tissues",
-        "D": "Production of sunlight"
+        "A": "Only the green regions",
+        "B": "Only the white regions",
+        "C": "Both green and white regions equally",
+        "D": "Neither region"
       },
-      "answer": "D",
-      "explanation": "Food supplies energy and materials for growth and tissue repair, but it does not produce sunlight."
+      "answer": "A",
+      "explanation": "The green regions contain chlorophyll and can photosynthesise to produce starch. The white regions lack sufficient chlorophyll and do not normally produce starch through photosynthesis."
     },
     {
       "id": "bio-003",
-      "topic": "Types of Nutrition",
-      "difficulty": "easy",
-      "question": "Organisms that manufacture their own organic food from simple inorganic substances are called ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "A plant is exposed to sunlight while part of one leaf is covered with black paper. After testing the leaf for starch, the covered region remains brown while the exposed region turns blue-black. This demonstrates that:",
       "options": {
-        "A": "Heterotrophs",
-        "B": "Parasites",
-        "C": "Autotrophs",
-        "D": "Saprophytes"
+        "A": "Carbon dioxide is unnecessary for photosynthesis",
+        "B": "Light is necessary for starch production during photosynthesis",
+        "C": "Chlorophyll is produced only in darkness",
+        "D": "Oxygen is converted directly into starch"
       },
-      "answer": "C",
-      "explanation": "Autotrophs manufacture their own organic food using simple inorganic substances."
+      "answer": "B",
+      "explanation": "The covered region receives no light and cannot carry out normal photosynthesis. The exposed region produces starch, demonstrating the necessity of light."
     },
     {
       "id": "bio-004",
-      "topic": "Types of Nutrition",
-      "difficulty": "easy",
-      "question": "Which of the following organisms obtains its food directly from other organisms?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "In an experiment, a destarched plant is placed under a bell jar containing potassium hydroxide. The setup is exposed to sunlight. The leaf fails to test positive for starch because potassium hydroxide:",
       "options": {
-        "A": "Green plants",
-        "B": "Heterotrophs",
-        "C": "Algae",
-        "D": "Photosynthetic bacteria"
+        "A": "Absorbs oxygen",
+        "B": "Removes carbon dioxide",
+        "C": "Absorbs water vapour",
+        "D": "Destroys chlorophyll"
       },
       "answer": "B",
-      "explanation": "Heterotrophs depend on other organisms or organic materials for their food."
+      "explanation": "Potassium hydroxide absorbs carbon dioxide from the air inside the bell jar. Without carbon dioxide, the plant cannot carry out normal carbon fixation and produce starch."
     },
     {
       "id": "bio-005",
-      "topic": "Types of Nutrition",
+      "topic": "Photosynthesis",
       "difficulty": "medium",
-      "question": "Which of the following pairs consists entirely of autotrophic organisms?",
+      "question": "Which of the following statements about photosynthesis is correct?",
       "options": {
-        "A": "Mushroom and maize",
-        "B": "Grass and Spirogyra",
-        "C": "Amoeba and Euglena",
-        "D": "Rhizopus and fern"
+        "A": "Oxygen released during photosynthesis comes mainly from carbon dioxide",
+        "B": "Carbon dioxide is split during the light-dependent reaction to release oxygen",
+        "C": "Oxygen released during photosynthesis originates from water",
+        "D": "Glucose is formed directly from oxygen and water"
       },
-      "answer": "B",
-      "explanation": "Grass and Spirogyra contain photosynthetic pigments and can manufacture their own food."
+      "answer": "C",
+      "explanation": "During the light-dependent reactions, water undergoes photolysis, releasing oxygen, electrons and protons. The released oxygen originates from water."
     },
     {
       "id": "bio-006",
-      "topic": "Types of Nutrition",
-      "difficulty": "medium",
-      "question": "Which of the following organisms exhibits both autotrophic and heterotrophic nutrition?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "The immediate products of photolysis of water during photosynthesis include:",
       "options": {
-        "A": "Mushroom",
-        "B": "Euglena",
-        "C": "Human being",
-        "D": "Rhizopus"
+        "A": "Carbon dioxide, glucose and oxygen",
+        "B": "Electrons, protons and oxygen",
+        "C": "ATP, glucose and carbon dioxide",
+        "D": "Starch, oxygen and ATP"
       },
       "answer": "B",
-      "explanation": "Euglena can photosynthesise in the presence of light and obtain food heterotrophically under suitable conditions."
+      "explanation": "Photolysis involves the splitting of water using light energy. It produces electrons, hydrogen ions (protons) and oxygen."
     },
     {
       "id": "bio-007",
-      "topic": "Types of Nutrition",
-      "difficulty": "easy",
-      "question": "Holozoic nutrition involves the ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "Which of the following structures is the main site of the light-dependent reactions of photosynthesis?",
       "options": {
-        "A": "Absorption of nutrients from dead organic matter",
-        "B": "Manufacture of food using sunlight",
-        "C": "Ingestion and digestion of food",
-        "D": "Obtaining food from a living host"
+        "A": "Stroma",
+        "B": "Thylakoid membrane",
+        "C": "Outer chloroplast membrane",
+        "D": "Cytoplasm"
       },
-      "answer": "C",
-      "explanation": "Holozoic nutrition involves ingestion, digestion, absorption, assimilation and egestion."
+      "answer": "B",
+      "explanation": "Chlorophyll, photosystems and electron transport components are located in the thylakoid membranes, where the light-dependent reactions occur."
     },
     {
       "id": "bio-008",
-      "topic": "Types of Nutrition",
-      "difficulty": "easy",
-      "question": "Which of the following organisms exhibits holozoic nutrition?",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "The light-independent reactions of photosynthesis occur mainly in the:",
       "options": {
-        "A": "Mushroom",
-        "B": "Tapeworm",
-        "C": "Amoeba",
-        "D": "Bread mould"
+        "A": "Grana",
+        "B": "Thylakoid lumen",
+        "C": "Stroma",
+        "D": "Outer membrane"
       },
       "answer": "C",
-      "explanation": "Amoeba exhibits holozoic nutrition by engulfing food particles with its pseudopodia."
+      "explanation": "The Calvin cycle takes place in the stroma of the chloroplast, where carbon dioxide is fixed and reduced using ATP and NADPH."
     },
     {
       "id": "bio-009",
-      "topic": "Types of Nutrition",
-      "difficulty": "medium",
-      "question": "The mode of nutrition in which organisms feed on dead and decaying organic materials is called ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "Which of the following is NOT directly required for the Calvin cycle to proceed?",
       "options": {
-        "A": "Parasitic nutrition",
-        "B": "Saprophytic nutrition",
-        "C": "Holozoic nutrition",
-        "D": "Autotrophic nutrition"
+        "A": "Carbon dioxide",
+        "B": "ATP",
+        "C": "NADPH",
+        "D": "Light photons"
       },
-      "answer": "B",
-      "explanation": "Saprophytes obtain nutrients from dead and decaying organic materials by external digestion and absorption."
+      "answer": "D",
+      "explanation": "The Calvin cycle does not directly use light photons. It uses ATP and NADPH produced by the light-dependent reactions. However, it depends indirectly on light because these products are generated during the light reactions."
     },
     {
       "id": "bio-010",
-      "topic": "Types of Nutrition",
-      "difficulty": "easy",
-      "question": "Which of the following organisms is a saprophyte?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "A plant is kept in darkness for several hours. Which statement best describes what happens to its photosynthetic processes?",
       "options": {
-        "A": "Tapeworm",
-        "B": "Mushroom",
-        "C": "Human being",
-        "D": "Louse"
+        "A": "Both light-dependent and light-independent reactions continue indefinitely",
+        "B": "Light-dependent reactions stop, while the Calvin cycle may continue briefly using available ATP and NADPH",
+        "C": "The Calvin cycle continues indefinitely without light",
+        "D": "Photosynthesis increases because respiration stops"
       },
       "answer": "B",
-      "explanation": "Mushrooms are fungi that obtain nutrients from organic matter through saprophytic nutrition."
+      "explanation": "Without light, the light-dependent reactions stop producing ATP and NADPH. The Calvin cycle may continue temporarily using existing supplies, but eventually slows and stops."
     },
     {
       "id": "bio-011",
-      "topic": "Types of Nutrition",
-      "difficulty": "easy",
-      "question": "An organism that obtains food from another living organism, usually causing harm to it, is called a ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "Which pigment is primarily responsible for converting absorbed light energy into chemical energy during photosynthesis?",
       "options": {
-        "A": "Producer",
-        "B": "Saprophyte",
-        "C": "Parasite",
-        "D": "Decomposer"
+        "A": "Chlorophyll a",
+        "B": "Xanthophyll",
+        "C": "Carotene",
+        "D": "Anthocyanin"
       },
-      "answer": "C",
-      "explanation": "A parasite obtains nutrients from a living organism known as its host, usually causing harm to the host."
+      "answer": "A",
+      "explanation": "Chlorophyll a is the primary photosynthetic pigment at the reaction centres of photosystems. Accessory pigments transfer absorbed energy to it."
     },
     {
       "id": "bio-012",
-      "topic": "Types of Nutrition",
+      "topic": "Photosynthesis",
       "difficulty": "medium",
-      "question": "Which of the following organisms is an example of an endoparasite?",
+      "question": "Accessory pigments such as carotenoids are important in photosynthesis because they:",
       "options": {
-        "A": "Louse",
-        "B": "Tick",
-        "C": "Tapeworm",
-        "D": "Mosquito"
+        "A": "Replace carbon dioxide as a raw material",
+        "B": "Absorb additional wavelengths of light and transfer energy to chlorophyll a",
+        "C": "Convert glucose directly into starch",
+        "D": "Prevent all forms of respiration"
       },
-      "answer": "C",
-      "explanation": "Tapeworm lives inside the intestine of its host and is therefore an endoparasite."
+      "answer": "B",
+      "explanation": "Accessory pigments broaden the range of light that can be absorbed and transfer energy to chlorophyll a. They can also help protect the photosynthetic apparatus from excess light."
     },
     {
       "id": "bio-013",
-      "topic": "Types of Nutrition",
-      "difficulty": "medium",
-      "question": "Which of the following organisms is an example of an ectoparasite?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "A plant receives sufficient light and water but is placed in an environment with very little carbon dioxide. Which process is most directly restricted?",
       "options": {
-        "A": "Tapeworm",
-        "B": "Roundworm",
-        "C": "Louse",
-        "D": "Liver fluke"
+        "A": "Photolysis of water",
+        "B": "Carbon fixation",
+        "C": "Absorption of light by chlorophyll",
+        "D": "Splitting of water molecules"
       },
-      "answer": "C",
-      "explanation": "A louse lives on the external surface of its host and feeds on its blood."
+      "answer": "B",
+      "explanation": "Carbon dioxide is the carbon source used in the Calvin cycle. Its shortage directly limits carbon fixation and consequently reduces carbohydrate production."
     },
     {
       "id": "bio-014",
-      "topic": "Types of Nutrition",
-      "difficulty": "medium",
-      "question": "Cuscuta obtains nutrients from another plant through specialised structures called ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "The enzyme responsible for fixing carbon dioxide in the Calvin cycle is:",
       "options": {
-        "A": "Root hairs",
-        "B": "Haustoria",
-        "C": "Stomata",
-        "D": "Rhizoids"
+        "A": "Amylase",
+        "B": "Rubisco",
+        "C": "Pepsin",
+        "D": "Catalase"
       },
       "answer": "B",
-      "explanation": "Cuscuta is a parasitic plant that uses haustoria to penetrate the tissues of its host and obtain nutrients."
+      "explanation": "Rubisco catalyses the fixation of carbon dioxide by attaching it to ribulose-1,5-bisphosphate (RuBP), producing an unstable six-carbon compound."
     },
     {
       "id": "bio-015",
-      "topic": "Types of Nutrition",
-      "difficulty": "medium",
-      "question": "The relationship between two organisms in which both benefit from their association is called ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "The first stable product formed in the Calvin cycle of a typical C3 plant is:",
       "options": {
-        "A": "Parasitism",
-        "B": "Predation",
-        "C": "Mutualism",
-        "D": "Competition"
+        "A": "Oxaloacetate",
+        "B": "Pyruvate",
+        "C": "3-phosphoglycerate",
+        "D": "Acetyl-CoA"
       },
       "answer": "C",
-      "explanation": "Mutualism is a relationship in which both participating organisms benefit."
+      "explanation": "In C3 plants, carbon dioxide fixation produces an unstable six-carbon intermediate that immediately splits into two molecules of 3-phosphoglycerate, a three-carbon compound."
     },
     {
       "id": "bio-016",
-      "topic": "Types of Nutrition",
-      "difficulty": "medium",
-      "question": "The association between an alga and a fungus in a lichen is an example of ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "Which feature distinguishes C4 plants from ordinary C3 plants?",
       "options": {
-        "A": "Parasitism",
-        "B": "Mutualism",
-        "C": "Predation",
-        "D": "Competition"
+        "A": "They do not possess chlorophyll",
+        "B": "They initially fix carbon dioxide into a four-carbon compound",
+        "C": "They carry out photosynthesis only at night",
+        "D": "They do not require water for photosynthesis"
       },
       "answer": "B",
-      "explanation": "In lichens, the alga manufactures food while the fungus provides protection, water and minerals."
+      "explanation": "C4 plants initially fix carbon dioxide into a four-carbon compound, usually oxaloacetate, using PEP carboxylase before carbon enters the Calvin cycle."
     },
     {
       "id": "bio-017",
-      "topic": "Types of Nutrition",
-      "difficulty": "medium",
-      "question": "Which of the following best describes carnivorous plants?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "Which of the following plants is a typical example of a C4 plant?",
       "options": {
-        "A": "They depend entirely on animals for food.",
-        "B": "They trap and digest small animals to obtain additional nutrients.",
-        "C": "They cannot carry out photosynthesis.",
-        "D": "They obtain food only from dead organisms."
+        "A": "Maize",
+        "B": "Wheat",
+        "C": "Rice",
+        "D": "Potato"
       },
-      "answer": "B",
-      "explanation": "Carnivorous plants photosynthesise but trap and digest small animals to supplement nutrients, especially nitrogen."
+      "answer": "A",
+      "explanation": "Maize is a C4 plant. It uses a carbon-concentrating mechanism that helps reduce photorespiration, especially under hot and bright conditions."
     },
     {
       "id": "bio-018",
-      "topic": "Types of Nutrition",
-      "difficulty": "medium",
-      "question": "Which of the following plants is carnivorous?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "Photorespiration is more likely to increase in a C3 plant when:",
       "options": {
-        "A": "Maize",
-        "B": "Sundew",
-        "C": "Mango",
-        "D": "Cassava"
+        "A": "Carbon dioxide concentration is high and oxygen concentration is low",
+        "B": "Oxygen concentration is high and carbon dioxide concentration is low",
+        "C": "The plant is exposed to complete darkness",
+        "D": "Water is abundant and stomata remain fully open"
       },
       "answer": "B",
-      "explanation": "Sundew is a carnivorous plant that traps insects using sticky glandular structures on its leaves."
+      "explanation": "When carbon dioxide is low and oxygen is relatively high, Rubisco is more likely to react with oxygen instead of carbon dioxide, increasing photorespiration."
     },
     {
       "id": "bio-019",
       "topic": "Photosynthesis",
-      "difficulty": "easy",
-      "question": "The process by which green plants manufacture food using light energy is called ______.",
+      "difficulty": "medium",
+      "question": "Which of the following is a major advantage of the C4 pathway in hot environments?",
       "options": {
-        "A": "Respiration",
-        "B": "Photosynthesis",
-        "C": "Transpiration",
-        "D": "Fermentation"
+        "A": "It eliminates the need for chlorophyll",
+        "B": "It reduces photorespiration by concentrating carbon dioxide around Rubisco",
+        "C": "It allows plants to manufacture food without sunlight",
+        "D": "It prevents water from entering the roots"
       },
       "answer": "B",
-      "explanation": "Photosynthesis is the process by which green plants use light energy to manufacture organic food from carbon dioxide and water."
+      "explanation": "C4 plants concentrate carbon dioxide around Rubisco in bundle sheath cells, reducing its oxygenase activity and limiting photorespiration."
     },
     {
       "id": "bio-020",
       "topic": "Photosynthesis",
-      "difficulty": "easy",
-      "question": "Which of the following substances is essential for photosynthesis?",
+      "difficulty": "hard",
+      "question": "In CAM plants, stomata generally open at night because this adaptation:",
       "options": {
-        "A": "Oxygen",
-        "B": "Nitrogen gas",
-        "C": "Carbon dioxide",
-        "D": "Hydrogen gas"
+        "A": "Allows oxygen to enter for photosynthesis",
+        "B": "Reduces water loss while allowing carbon dioxide uptake",
+        "C": "Prevents respiration during the day",
+        "D": "Eliminates the need for carbon fixation"
       },
-      "answer": "C",
-      "explanation": "Carbon dioxide is a raw material used by green plants during photosynthesis."
+      "answer": "B",
+      "explanation": "CAM plants open their stomata at night when temperatures are lower, taking in carbon dioxide and storing it as organic acids. This reduces water loss."
     },
     {
       "id": "bio-021",
       "topic": "Photosynthesis",
-      "difficulty": "easy",
-      "question": "The green pigment responsible for absorbing light energy during photosynthesis is ______.",
+      "difficulty": "medium",
+      "question": "Which of the following is most likely to happen when light intensity increases from a very low level?",
       "options": {
-        "A": "Haemoglobin",
-        "B": "Chlorophyll",
-        "C": "Melanin",
-        "D": "Carotene"
+        "A": "The rate of photosynthesis initially increases",
+        "B": "The rate of photosynthesis immediately becomes zero",
+        "C": "The rate of photosynthesis decreases continuously",
+        "D": "The plant stops absorbing carbon dioxide"
       },
-      "answer": "B",
-      "explanation": "Chlorophyll absorbs light energy required for photosynthesis."
+      "answer": "A",
+      "explanation": "At low light intensity, light is a limiting factor. Increasing its intensity generally increases the rate of photosynthesis until another factor becomes limiting."
     },
     {
       "id": "bio-022",
       "topic": "Photosynthesis",
-      "difficulty": "medium",
-      "question": "Which of the following is released into the atmosphere during photosynthesis?",
+      "difficulty": "hard",
+      "question": "A plant is exposed to increasing light intensity, but the rate of photosynthesis eventually remains constant. The most likely explanation is that:",
       "options": {
-        "A": "Carbon dioxide",
-        "B": "Nitrogen",
-        "C": "Oxygen",
-        "D": "Hydrogen"
+        "A": "The chlorophyll has disappeared",
+        "B": "Another factor has become limiting",
+        "C": "The plant has stopped respiring",
+        "D": "Light is no longer absorbed"
       },
-      "answer": "C",
-      "explanation": "Oxygen is released as a by-product of photosynthesis when water molecules are split during the light-dependent reactions."
+      "answer": "B",
+      "explanation": "Once light is no longer limiting, factors such as carbon dioxide concentration or temperature may restrict the rate of photosynthesis."
     },
     {
       "id": "bio-023",
       "topic": "Photosynthesis",
-      "difficulty": "medium",
-      "question": "Which of the following conditions is necessary for the production of starch in a green leaf?",
+      "difficulty": "hard",
+      "question": "Two identical plants are exposed to equal light intensity. Plant X receives adequate carbon dioxide, while Plant Y receives a higher carbon dioxide concentration. If carbon dioxide is initially limiting, which result is expected?",
       "options": {
-        "A": "Absence of light",
-        "B": "Presence of light",
-        "C": "Absence of chlorophyll",
-        "D": "Absence of carbon dioxide"
+        "A": "Plant X has a higher photosynthetic rate",
+        "B": "Plant Y has a higher photosynthetic rate",
+        "C": "Both plants immediately stop photosynthesising",
+        "D": "Both plants must have identical rates"
       },
       "answer": "B",
-      "explanation": "Light supplies the energy required for photosynthesis, which produces carbohydrates that can be stored as starch."
+      "explanation": "Increasing carbon dioxide concentration increases the photosynthetic rate when carbon dioxide is the limiting factor, provided other conditions are suitable."
     },
     {
       "id": "bio-024",
       "topic": "Photosynthesis",
       "difficulty": "medium",
-      "question": "A leaf is boiled in alcohol during the starch test in order to ______.",
+      "question": "Which statement about temperature and photosynthesis is most accurate?",
       "options": {
-        "A": "Remove chlorophyll",
-        "B": "Destroy starch",
-        "C": "Remove water",
-        "D": "Increase its starch content"
+        "A": "Photosynthesis increases indefinitely with temperature",
+        "B": "Photosynthesis is unaffected by temperature",
+        "C": "Photosynthesis has an optimum temperature range because enzymes are involved",
+        "D": "Photosynthesis occurs only at 100°C"
       },
-      "answer": "A",
-      "explanation": "Alcohol removes chlorophyll from the leaf, making the blue-black colour produced by iodine easier to observe."
+      "answer": "C",
+      "explanation": "Photosynthesis involves enzyme-controlled reactions. Increasing temperature raises the rate up to an optimum, beyond which enzyme activity may decline due to denaturation."
     },
     {
       "id": "bio-025",
       "topic": "Photosynthesis",
-      "difficulty": "easy",
-      "question": "Which substance is used to test for the presence of starch in a leaf?",
+      "difficulty": "medium",
+      "question": "Which of the following wavelengths is generally absorbed least by chlorophyll a?",
       "options": {
-        "A": "Benedict's solution",
-        "B": "Iodine solution",
-        "C": "Biuret reagent",
-        "D": "Ethanol"
+        "A": "Blue light",
+        "B": "Red light",
+        "C": "Green light",
+        "D": "Violet light"
       },
-      "answer": "B",
-      "explanation": "Iodine solution turns blue-black in the presence of starch."
+      "answer": "C",
+      "explanation": "Chlorophyll a absorbs strongly in the blue-violet and red regions of the spectrum but reflects or transmits much of the green light, making leaves appear green."
     },
     {
       "id": "bio-026",
       "topic": "Photosynthesis",
       "difficulty": "medium",
-      "question": "Which of the following factors can limit the rate of photosynthesis?",
+      "question": "The action spectrum of photosynthesis shows:",
       "options": {
-        "A": "Light intensity",
-        "B": "Wind direction only",
-        "C": "Soil colour",
-        "D": "Leaf shape only"
+        "A": "The rate of photosynthesis at different wavelengths of light",
+        "B": "The amount of water absorbed by roots",
+        "C": "The rate of respiration at different temperatures",
+        "D": "The distribution of chlorophyll in the soil"
       },
       "answer": "A",
-      "explanation": "Light intensity is one of the major factors affecting the rate of photosynthesis."
+      "explanation": "An action spectrum shows how effectively different wavelengths of light drive photosynthesis. It generally has high activity in blue and red regions."
     },
     {
       "id": "bio-027",
       "topic": "Photosynthesis",
-      "difficulty": "medium",
-      "question": "A plant is kept in darkness for 48 hours before testing one of its leaves for starch. The purpose is to ______.",
+      "difficulty": "hard",
+      "question": "A scientist uses radioactive carbon dioxide containing carbon-14 to study photosynthesis. The radioactive carbon is first detected in organic compounds because:",
       "options": {
-        "A": "Increase chlorophyll production",
-        "B": "Remove stored starch",
-        "C": "Increase water absorption",
-        "D": "Stop respiration permanently"
+        "A": "Carbon dioxide is converted into oxygen",
+        "B": "Carbon from carbon dioxide becomes incorporated into carbohydrates and other organic molecules",
+        "C": "Carbon-14 is converted into chlorophyll",
+        "D": "The plant absorbs radioactive carbon through its roots"
       },
       "answer": "B",
-      "explanation": "Destarching allows the plant to use up previously stored starch so that newly produced starch can be detected during the experiment."
+      "explanation": "Carbon dioxide supplies the carbon atoms used in carbon fixation. Radioactive carbon can therefore be traced into the organic products of photosynthesis."
     },
     {
       "id": "bio-028",
-      "topic": "Nutrition in Animals",
-      "difficulty": "medium",
-      "question": "Which of the following is the correct sequence of processes involved in holozoic nutrition?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "Which of the following statements correctly explains why oxygen production can continue briefly after a sudden reduction in carbon dioxide concentration?",
       "options": {
-        "A": "Digestion, ingestion, egestion, absorption, assimilation",
-        "B": "Ingestion, digestion, absorption, assimilation, egestion",
-        "C": "Absorption, ingestion, digestion, assimilation, egestion",
-        "D": "Assimilation, ingestion, digestion, absorption, egestion"
+        "A": "Oxygen production is directly part of the Calvin cycle",
+        "B": "The light-dependent reactions can continue while light and water remain available",
+        "C": "Carbon dioxide is not involved in photosynthesis",
+        "D": "Oxygen is produced by respiration only"
       },
       "answer": "B",
-      "explanation": "Holozoic nutrition involves ingestion, digestion, absorption, assimilation and finally egestion of undigested materials."
+      "explanation": "Oxygen is released during the light-dependent reactions through photolysis of water. These reactions can continue temporarily if light and water remain available, even when carbon fixation is restricted."
     },
     {
       "id": "bio-029",
-      "topic": "Nutrition in Animals",
-      "difficulty": "easy",
-      "question": "The taking of food into the body is known as ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "Which of the following statements about photosynthesis and respiration in green plants is correct?",
       "options": {
-        "A": "Assimilation",
-        "B": "Absorption",
-        "C": "Ingestion",
-        "D": "Egestion"
+        "A": "Green plants respire only at night",
+        "B": "Green plants photosynthesise and respire only during the day",
+        "C": "Green plants respire continuously but photosynthesise only when suitable light is available",
+        "D": "Photosynthesis and respiration are identical processes"
       },
       "answer": "C",
-      "explanation": "Ingestion is the process of taking food into the body through the mouth or another feeding structure."
+      "explanation": "Respiration occurs continuously in living plant cells, while photosynthesis requires suitable light and other conditions."
     },
     {
       "id": "bio-030",
-      "topic": "Nutrition in Animals",
-      "difficulty": "easy",
-      "question": "The movement of digested food substances into the blood or lymph is called ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "During the day, a green plant may release more oxygen than it consumes. This occurs because:",
       "options": {
-        "A": "Egestion",
-        "B": "Absorption",
-        "C": "Ingestion",
-        "D": "Digestion"
+        "A": "Respiration stops completely",
+        "B": "The rate of photosynthesis exceeds the rate of respiration",
+        "C": "Oxygen is not used in respiration",
+        "D": "The plant produces oxygen through transpiration"
       },
       "answer": "B",
-      "explanation": "Absorption is the movement of digested nutrients through the intestinal wall into the blood or lymph."
+      "explanation": "When photosynthesis proceeds faster than respiration, the plant produces more oxygen than it consumes, resulting in net oxygen release."
     },
     {
       "id": "bio-031",
-      "topic": "Nutrition in Animals",
+      "topic": "Photosynthesis",
       "difficulty": "medium",
-      "question": "The use of absorbed food substances by body cells is referred to as ______.",
+      "question": "Which structure in a leaf is primarily responsible for allowing carbon dioxide to enter the internal tissues?",
       "options": {
-        "A": "Assimilation",
-        "B": "Egestion",
-        "C": "Ingestion",
-        "D": "Defaecation"
+        "A": "Xylem vessels",
+        "B": "Stomata",
+        "C": "Root hairs",
+        "D": "Phloem sieve tubes"
       },
-      "answer": "A",
-      "explanation": "Assimilation is the incorporation and utilisation of absorbed nutrients by body cells."
+      "answer": "B",
+      "explanation": "Stomata are pores in the leaf epidermis that regulate gaseous exchange, allowing carbon dioxide to diffuse into the leaf."
     },
     {
       "id": "bio-032",
-      "topic": "Nutrition in Animals",
+      "topic": "Photosynthesis",
       "difficulty": "medium",
-      "question": "Which of the following organisms obtains food by engulfing it with pseudopodia?",
+      "question": "The palisade mesophyll is particularly well adapted for photosynthesis because its cells:",
       "options": {
-        "A": "Paramecium",
-        "B": "Amoeba",
-        "C": "Mushroom",
-        "D": "Tapeworm"
+        "A": "Contain numerous chloroplasts and are positioned to receive light",
+        "B": "Contain no chlorophyll",
+        "C": "Are mainly responsible for transporting sugars",
+        "D": "Have thick lignified walls"
       },
-      "answer": "B",
-      "explanation": "Amoeba uses pseudopodia to surround and engulf food particles during phagocytosis."
+      "answer": "A",
+      "explanation": "Palisade mesophyll cells are located near the upper surface of the leaf and contain many chloroplasts, making them major sites of photosynthesis."
     },
     {
       "id": "bio-033",
-      "topic": "Nutrition in Animals",
+      "topic": "Photosynthesis",
       "difficulty": "medium",
-      "question": "The feeding structure used by Paramecium to direct food particles into its oral groove is ______.",
+      "question": "The main advantage of having numerous air spaces in the spongy mesophyll is to:",
       "options": {
-        "A": "Flagella",
-        "B": "Pseudopodia",
-        "C": "Cilia",
-        "D": "Tentacles"
+        "A": "Increase the rate of mineral absorption",
+        "B": "Facilitate diffusion of gases within the leaf",
+        "C": "Prevent all water loss",
+        "D": "Store large quantities of starch"
       },
-      "answer": "C",
-      "explanation": "Paramecium uses cilia to create water currents that direct food particles towards its oral groove."
+      "answer": "B",
+      "explanation": "Air spaces allow carbon dioxide and oxygen to diffuse between stomata and photosynthetic cells."
     },
     {
       "id": "bio-034",
-      "topic": "Food Nutrients",
-      "difficulty": "easy",
-      "question": "Which class of food is the main source of energy in the human diet?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "A plant with closed stomata during a hot afternoon is likely to experience a reduction in photosynthesis mainly because:",
       "options": {
-        "A": "Vitamins",
-        "B": "Carbohydrates",
-        "C": "Mineral salts",
-        "D": "Water"
+        "A": "Its chloroplasts are destroyed immediately",
+        "B": "Carbon dioxide entry into the leaf is reduced",
+        "C": "Water is no longer present in the soil",
+        "D": "The plant cannot absorb light"
       },
       "answer": "B",
-      "explanation": "Carbohydrates are the body's major immediate source of energy."
+      "explanation": "Stomatal closure conserves water but restricts carbon dioxide diffusion into the leaf. This can reduce carbon fixation and photosynthesis."
     },
     {
       "id": "bio-035",
-      "topic": "Food Nutrients",
-      "difficulty": "easy",
-      "question": "Which nutrient is mainly responsible for the growth and repair of worn-out body tissues?",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "Which of the following is the most appropriate explanation for why plants store excess carbohydrate as starch rather than as free glucose?",
       "options": {
-        "A": "Proteins",
-        "B": "Fats",
-        "C": "Vitamins",
-        "D": "Carbohydrates"
+        "A": "Starch is more soluble and diffuses out of cells easily",
+        "B": "Starch is insoluble and has little osmotic effect",
+        "C": "Glucose cannot be used in respiration",
+        "D": "Starch contains more nitrogen than glucose"
       },
-      "answer": "A",
-      "explanation": "Proteins provide amino acids required for the growth and repair of body tissues."
+      "answer": "B",
+      "explanation": "Starch is insoluble, compact and osmotically less active than an equivalent quantity of free glucose, making it suitable for storage."
     },
     {
       "id": "bio-036",
-      "topic": "Food Nutrients",
-      "difficulty": "easy",
-      "question": "Which of the following nutrients provides the greatest amount of energy per gram?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "Which of the following statements correctly distinguishes gross photosynthesis from net photosynthesis?",
       "options": {
-        "A": "Carbohydrates",
-        "B": "Proteins",
-        "C": "Fats",
-        "D": "Vitamins"
+        "A": "Gross photosynthesis is oxygen released after subtracting respiration",
+        "B": "Net photosynthesis is gross photosynthesis minus respiratory consumption",
+        "C": "Gross photosynthesis occurs only at night",
+        "D": "Net photosynthesis is always greater than gross photosynthesis"
       },
-      "answer": "C",
-      "explanation": "Fats provide approximately 9 kcal per gram, while carbohydrates and proteins provide approximately 4 kcal per gram."
+      "answer": "B",
+      "explanation": "Net photosynthesis represents the amount remaining after respiratory consumption is accounted for. Gross photosynthesis is the total photosynthetic production before that subtraction."
     },
     {
       "id": "bio-037",
-      "topic": "Food Nutrients",
-      "difficulty": "medium",
-      "question": "A deficiency of vitamin C in the human diet may lead to ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "If the light-dependent reactions are completely inhibited but the plant is supplied with carbon dioxide, the Calvin cycle will eventually stop because:",
       "options": {
-        "A": "Rickets",
-        "B": "Scurvy",
-        "C": "Night blindness",
-        "D": "Beriberi"
+        "A": "The Calvin cycle requires oxygen directly",
+        "B": "ATP and NADPH will no longer be replenished",
+        "C": "Carbon dioxide becomes poisonous",
+        "D": "Chlorophyll is immediately converted into glucose"
       },
       "answer": "B",
-      "explanation": "Vitamin C deficiency causes scurvy, which may result in bleeding gums and poor wound healing."
+      "explanation": "The Calvin cycle requires ATP as an energy source and NADPH as a reducing agent. Both are supplied by the light-dependent reactions."
     },
     {
       "id": "bio-038",
-      "topic": "Food Nutrients",
-      "difficulty": "medium",
-      "question": "Which vitamin is essential for normal vision, particularly in dim light?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "Which of the following conditions would most likely produce the highest rate of photosynthesis in a healthy green plant?",
       "options": {
-        "A": "Vitamin A",
-        "B": "Vitamin B",
-        "C": "Vitamin C",
-        "D": "Vitamin D"
+        "A": "Low light intensity, low carbon dioxide and unsuitable temperature",
+        "B": "Adequate light, sufficient carbon dioxide, water and optimum temperature",
+        "C": "Complete darkness, abundant water and high carbon dioxide",
+        "D": "High temperature beyond enzyme tolerance and no water"
       },
-      "answer": "A",
-      "explanation": "Vitamin A is required for the formation of visual pigments. Its deficiency may cause night blindness."
+      "answer": "B",
+      "explanation": "Photosynthesis is favoured when light, carbon dioxide and water are available in adequate amounts and temperature is near the optimum for the plant's enzymes."
     },
     {
       "id": "bio-039",
-      "topic": "Food Nutrients",
-      "difficulty": "medium",
-      "question": "A deficiency of iodine in the diet can result in ______.",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "A researcher observes that a plant continues to absorb carbon dioxide in bright light but produces very little carbohydrate. Which of the following could best explain this observation?",
       "options": {
-        "A": "Anaemia",
-        "B": "Goitre",
-        "C": "Scurvy",
-        "D": "Rickets"
+        "A": "The Calvin cycle is impaired",
+        "B": "The plant has no stomata",
+        "C": "The plant is absorbing too much oxygen",
+        "D": "Light intensity is necessarily zero"
       },
-      "answer": "B",
-      "explanation": "Iodine is needed for thyroid hormone production. Its deficiency may cause enlargement of the thyroid gland, known as goitre."
+      "answer": "A",
+      "explanation": "Carbon dioxide uptake and light absorption do not guarantee carbohydrate production. If the Calvin cycle is impaired, carbon fixation and carbohydrate synthesis will be reduced."
     },
     {
       "id": "bio-040",
-      "topic": "Food Nutrients",
-      "difficulty": "medium",
-      "question": "Which of the following is the most suitable food combination for a balanced diet?",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "Which statement best explains why photosynthesis is important to nearly all ecosystems?",
       "options": {
-        "A": "Rice and sugar only",
-        "B": "Meat and oil only",
-        "C": "Rice, beans, vegetables and fruits",
-        "D": "Bread and butter only"
+        "A": "It converts all organisms into autotrophs",
+        "B": "It introduces chemical energy into food chains and replenishes atmospheric oxygen",
+        "C": "It eliminates the need for cellular respiration",
+        "D": "It prevents all organisms from competing for resources"
       },
-      "answer": "C",
-      "explanation": "A balanced diet contains appropriate proportions of carbohydrates, proteins, fats, vitamins, minerals, water and fibre."
+      "answer": "B",
+      "explanation": "Photosynthesis converts light energy into chemical energy stored in organic molecules. These molecules support food chains, while oxygen released during oxygenic photosynthesis supports aerobic respiration."
     }
   ]
 }
