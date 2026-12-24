@@ -1,377 +1,306 @@
-
 {
   "bankTitle": "Hezzgod Apex Academy — Use of English",
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "id": "eng-001",
-      "topic": "Lexis and Structure — Sentence Interpretation",
+      "topic": "Vocabulary — Synonyms",
       "difficulty": "medium",
-      "question": "Despite the financial difficulties confronting the family, the father remained optimistic. This means that",
+      "question": "The principal commended the student for his EXEMPLARY behaviour. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "The father was unaware of the family's financial problems.",
-        "B": "The father remained hopeful despite the family's financial problems.",
-        "C": "The father refused to acknowledge his responsibilities.",
-        "D": "The father believed the family would never overcome its problems."
+        "A": "Ordinary",
+        "B": "Outstanding",
+        "C": "Careless",
+        "D": "Terrible"
       },
       "answer": "B",
-      "explanation": "To remain optimistic means to remain hopeful and positive despite difficulties."
+      "explanation": "Exemplary means serving as an excellent example; outstanding is the nearest meaning."
     },
     {
       "id": "eng-002",
-      "topic": "Lexis and Structure — Idioms",
+      "topic": "Vocabulary — Synonyms",
       "difficulty": "medium",
-      "question": "The principal's decision to expel the students did not go down well with their parents. This means that",
+      "question": "The politician gave an AMBIGUOUS response to the journalist. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "The parents celebrated the principal's decision.",
-        "B": "The parents were indifferent to the decision.",
-        "C": "The parents strongly disapproved of the decision.",
-        "D": "The parents misunderstood the principal."
+        "A": "Clear",
+        "B": "Direct",
+        "C": "Uncertain",
+        "D": "Honest"
       },
       "answer": "C",
-      "explanation": "The expression 'did not go down well' means that something was not accepted or received favourably."
+      "explanation": "Ambiguous means unclear or capable of being understood in more than one way."
     },
     {
       "id": "eng-003",
-      "topic": "Lexis and Structure — Idioms",
-      "difficulty": "medium",
-      "question": "Ngozi is not one to blow her own trumpet. This means that Ngozi",
+      "topic": "Vocabulary — Synonyms",
+      "difficulty": "easy",
+      "question": "The manager was RELUCTANT to approve the request. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "Enjoys playing musical instruments.",
-        "B": "Does not like praising herself.",
-        "C": "Is fond of making unnecessary noise.",
-        "D": "Rarely participates in public activities."
+        "A": "Unwilling",
+        "B": "Excited",
+        "C": "Prepared",
+        "D": "Eager"
       },
-      "answer": "B",
-      "explanation": "To blow one's own trumpet means to boast about one's achievements. Someone who does not do this avoids praising themselves."
+      "answer": "A",
+      "explanation": "Reluctant means unwilling or hesitant to do something."
     },
     {
       "id": "eng-004",
-      "topic": "Lexis and Structure — Idioms",
+      "topic": "Vocabulary — Synonyms",
       "difficulty": "medium",
-      "question": "The manager turned a blind eye to the workers' misconduct. This means that the manager",
+      "question": "The young man showed remarkable TENACITY during the competition. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "Reported the workers immediately.",
-        "B": "Pretended not to notice the misconduct.",
-        "C": "Could not see the workers clearly.",
-        "D": "Punished all the workers."
+        "A": "Weakness",
+        "B": "Determination",
+        "C": "Confusion",
+        "D": "Fear"
       },
       "answer": "B",
-      "explanation": "To turn a blind eye means to deliberately ignore something."
+      "explanation": "Tenacity means persistence and determination in pursuing something despite difficulties."
     },
     {
       "id": "eng-005",
-      "topic": "Lexis and Structure — Idioms",
+      "topic": "Vocabulary — Synonyms",
       "difficulty": "medium",
-      "question": "The politician's promises were nothing but a storm in a teacup. This means that",
+      "question": "The teacher said the student's explanation was PLAUSIBLE. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "His promises generated unnecessary excitement over a minor issue.",
-        "B": "His promises brought about significant political changes.",
-        "C": "His promises were fulfilled immediately.",
-        "D": "His promises caused a serious national crisis."
+        "A": "Believable",
+        "B": "Ridiculous",
+        "C": "Impossible",
+        "D": "Unreasonable"
       },
       "answer": "A",
-      "explanation": "A storm in a teacup refers to unnecessary excitement or anger over something relatively unimportant."
+      "explanation": "Plausible means appearing reasonable or likely to be true."
     },
     {
       "id": "eng-006",
-      "topic": "Vocabulary — Antonyms",
-      "difficulty": "medium",
-      "question": "The chairman gave an IMPARTIAL judgement. Choose the word opposite in meaning to the capitalised word.",
+      "topic": "Vocabulary — Synonyms",
+      "difficulty": "easy",
+      "question": "The man's GENEROUS donation helped the community. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "Unfair",
-        "B": "Objective",
-        "C": "Harsh",
-        "D": "Careless"
+        "A": "Selfish",
+        "B": "Kind",
+        "C": "Greedy",
+        "D": "Wicked"
       },
-      "answer": "A",
-      "explanation": "Impartial means fair and unbiased. Unfair is its opposite."
+      "answer": "B",
+      "explanation": "Generous describes someone who is willing to give or share freely."
     },
     {
       "id": "eng-007",
       "topic": "Vocabulary — Synonyms",
       "difficulty": "medium",
-      "question": "The student's METICULOUS approach to his assignment impressed the lecturer. Choose the word nearest in meaning to the capitalised word.",
+      "question": "The witness gave a CANDID account of the incident. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "Careless",
-        "B": "Hasty",
-        "C": "Thorough",
-        "D": "Casual"
+        "A": "False",
+        "B": "Honest",
+        "C": "Confusing",
+        "D": "Secret"
       },
-      "answer": "C",
-      "explanation": "Meticulous means showing great attention to detail and being very thorough."
+      "answer": "B",
+      "explanation": "Candid means honest, frank and straightforward."
     },
     {
       "id": "eng-008",
       "topic": "Vocabulary — Synonyms",
-      "difficulty": "medium",
-      "question": "The government promised to ALLEVIATE the suffering of the citizens. Choose the word nearest in meaning to the capitalised word.",
+      "difficulty": "easy",
+      "question": "The soldiers were instructed to remain VIGILANT. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "Increase",
-        "B": "Reduce",
-        "C": "Ignore",
-        "D": "Encourage"
+        "A": "Careless",
+        "B": "Watchful",
+        "C": "Lazy",
+        "D": "Fearful"
       },
       "answer": "B",
-      "explanation": "Alleviate means to make something less severe or painful; reduce is the nearest option."
+      "explanation": "Vigilant means keeping careful watch for possible danger or problems."
     },
     {
       "id": "eng-009",
       "topic": "Vocabulary — Synonyms",
       "difficulty": "medium",
-      "question": "The witness gave a CANDID account of the incident. Choose the word nearest in meaning to the capitalised word.",
+      "question": "The new policy will MITIGATE the suffering of the workers. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "Frank",
-        "B": "Confusing",
-        "C": "Dishonest",
-        "D": "Lengthy"
+        "A": "Increase",
+        "B": "Reduce",
+        "C": "Encourage",
+        "D": "Prevent"
       },
-      "answer": "A",
-      "explanation": "Candid means truthful, frank and straightforward."
+      "answer": "B",
+      "explanation": "Mitigate means to make something less severe, painful or harmful."
     },
     {
       "id": "eng-010",
       "topic": "Vocabulary — Synonyms",
       "difficulty": "easy",
-      "question": "The principal's speech was intended to MOTIVATE the students. Choose the word nearest in meaning to the capitalised word.",
+      "question": "The chairman delivered a BRIEF speech at the ceremony. Choose the word nearest in meaning to the capitalised word.",
       "options": {
-        "A": "Discourage",
-        "B": "Confuse",
-        "C": "Inspire",
-        "D": "Distract"
+        "A": "Lengthy",
+        "B": "Boring",
+        "C": "Short",
+        "D": "Complicated"
       },
       "answer": "C",
-      "explanation": "To motivate someone means to encourage or inspire them to take action."
+      "explanation": "Brief means lasting for a short time or using few words."
     },
     {
       "id": "eng-011",
       "topic": "Vocabulary — Antonyms",
-      "difficulty": "medium",
-      "question": "The judge was praised for his LENIENCY. Choose the word opposite in meaning to the capitalised word.",
+      "difficulty": "easy",
+      "question": "The woman was praised for her HUMILITY. Choose the word opposite in meaning to the capitalised word.",
       "options": {
-        "A": "Kindness",
-        "B": "Mercy",
-        "C": "Severity",
-        "D": "Patience"
+        "A": "Modesty",
+        "B": "Pride",
+        "C": "Kindness",
+        "D": "Honesty"
       },
-      "answer": "C",
-      "explanation": "Leniency means being merciful or not strict. Severity means strictness or harshness."
+      "answer": "B",
+      "explanation": "Humility means modesty, while pride in this context suggests an excessive sense of one's importance."
     },
     {
       "id": "eng-012",
       "topic": "Vocabulary — Antonyms",
-      "difficulty": "medium",
-      "question": "The manager was RELUCTANT to approve the proposal. Choose the word opposite in meaning to the capitalised word.",
+      "difficulty": "easy",
+      "question": "The suspect was found GUILTY by the court. Choose the word opposite in meaning to the capitalised word.",
       "options": {
-        "A": "Unwilling",
-        "B": "Eager",
-        "C": "Hesitant",
-        "D": "Doubtful"
+        "A": "Innocent",
+        "B": "Wicked",
+        "C": "Criminal",
+        "D": "Responsible"
       },
-      "answer": "B",
-      "explanation": "Reluctant means unwilling or hesitant, while eager means enthusiastic or willing."
+      "answer": "A",
+      "explanation": "Guilty means legally responsible for an offence; innocent means not guilty."
     },
     {
       "id": "eng-013",
       "topic": "Vocabulary — Antonyms",
       "difficulty": "medium",
-      "question": "The politician's speech was quite AMBIGUOUS. Choose the word opposite in meaning to the capitalised word.",
+      "question": "His explanation was very VAGUE. Choose the word opposite in meaning to the capitalised word.",
       "options": {
         "A": "Unclear",
         "B": "Confusing",
         "C": "Definite",
-        "D": "Complicated"
+        "D": "Doubtful"
       },
       "answer": "C",
-      "explanation": "Ambiguous means having more than one possible meaning or being unclear. Definite means clear and certain."
+      "explanation": "Vague means unclear or imprecise, while definite means clear and specific."
     },
     {
       "id": "eng-014",
       "topic": "Vocabulary — Antonyms",
-      "difficulty": "medium",
-      "question": "The workers were commended for their DILIGENCE. Choose the word opposite in meaning to the capitalised word.",
+      "difficulty": "easy",
+      "question": "The teacher described the examination as DIFFICULT. Choose the word opposite in meaning to the capitalised word.",
       "options": {
-        "A": "Hard work",
-        "B": "Laziness",
-        "C": "Commitment",
-        "D": "Dedication"
+        "A": "Hard",
+        "B": "Simple",
+        "C": "Complex",
+        "D": "Tough"
       },
       "answer": "B",
-      "explanation": "Diligence means careful and persistent effort. Laziness is its opposite."
+      "explanation": "Difficult means hard to accomplish, while simple means easy to understand or do."
     },
     {
       "id": "eng-015",
       "topic": "Vocabulary — Antonyms",
       "difficulty": "medium",
-      "question": "The company experienced a SUBSTANTIAL increase in profit. Choose the word opposite in meaning to the capitalised word.",
+      "question": "The company recorded a SUBSTANTIAL profit last year. Choose the word opposite in meaning to the capitalised word.",
       "options": {
         "A": "Considerable",
-        "B": "Significant",
+        "B": "Huge",
         "C": "Insignificant",
         "D": "Remarkable"
       },
       "answer": "C",
-      "explanation": "Substantial means considerable or significant, while insignificant means too small or unimportant to matter."
+      "explanation": "Substantial means considerable or significant; insignificant means too small or unimportant."
     },
     {
       "id": "eng-016",
-      "topic": "Grammar — Concord",
-      "difficulty": "medium",
-      "question": "Neither the principal nor the teachers _____ aware of the incident.",
+      "topic": "Vocabulary — Antonyms",
+      "difficulty": "easy",
+      "question": "The old man was extremely GENEROUS. Choose the word opposite in meaning to the capitalised word.",
       "options": {
-        "A": "Was",
-        "B": "Were",
-        "C": "Is",
-        "D": "Has been"
+        "A": "Kind",
+        "B": "Charitable",
+        "C": "Selfish",
+        "D": "Helpful"
       },
-      "answer": "B",
-      "explanation": "With 'neither...nor', the verb agrees with the nearer subject. 'Teachers' is plural, so 'were' is correct."
+      "answer": "C",
+      "explanation": "Generous describes willingness to give, while selfish describes concern mainly for one's own interests."
     },
     {
       "id": "eng-017",
-      "topic": "Grammar — Conditional Sentences",
+      "topic": "Vocabulary — Antonyms",
       "difficulty": "medium",
-      "question": "If I _____ you, I would accept the scholarship.",
+      "question": "The soldiers remained CALM during the attack. Choose the word opposite in meaning to the capitalised word.",
       "options": {
-        "A": "Am",
-        "B": "Was",
-        "C": "Were",
-        "D": "Be"
+        "A": "Peaceful",
+        "B": "Agitated",
+        "C": "Quiet",
+        "D": "Relaxed"
       },
-      "answer": "C",
-      "explanation": "The subjunctive form 'were' is used in hypothetical situations such as 'If I were you'."
+      "answer": "B",
+      "explanation": "Calm means peaceful and composed; agitated means disturbed or emotionally unsettled."
     },
     {
       "id": "eng-018",
-      "topic": "Grammar — Concord",
+      "topic": "Vocabulary — Antonyms",
       "difficulty": "easy",
-      "question": "The committee _____ submitted its report to the management.",
+      "question": "The teacher advised the students to be DILIGENT. Choose the word opposite in meaning to the capitalised word.",
       "options": {
-        "A": "Have",
-        "B": "Are",
-        "C": "Has",
-        "D": "Were"
+        "A": "Hardworking",
+        "B": "Careful",
+        "C": "Lazy",
+        "D": "Serious"
       },
       "answer": "C",
-      "explanation": "When a committee is treated as one body, it takes a singular verb. Therefore, 'has' is correct."
+      "explanation": "Diligent means hardworking and careful, whereas lazy means unwilling to make an effort."
     },
     {
       "id": "eng-019",
-      "topic": "Grammar — Sentence Structure",
-      "difficulty": "medium",
-      "question": "Hardly had the examination started _____ the lights went out.",
+      "topic": "Vocabulary — Antonyms",
+      "difficulty": "easy",
+      "question": "The road was extremely NARROW. Choose the word opposite in meaning to the capitalised word.",
       "options": {
-        "A": "When",
-        "B": "Than",
-        "C": "While",
-        "D": "That"
+        "A": "Thin",
+        "B": "Wide",
+        "C": "Small",
+        "D": "Short"
       },
-      "answer": "A",
-      "explanation": "The standard construction is 'hardly...when'."
+      "answer": "B",
+      "explanation": "Narrow means having little width; wide means having considerable width."
     },
     {
       "id": "eng-020",
-      "topic": "Grammar — Concord",
-      "difficulty": "easy",
-      "question": "The woman, together with her children, _____ travelling tomorrow.",
+      "topic": "Vocabulary — Antonyms",
+      "difficulty": "medium",
+      "question": "The chairman gave a REMARKABLE performance. Choose the word opposite in meaning to the capitalised word.",
       "options": {
-        "A": "Are",
-        "B": "Were",
-        "C": "Is",
-        "D": "Have been"
+        "A": "Excellent",
+        "B": "Outstanding",
+        "C": "Ordinary",
+        "D": "Wonderful"
       },
       "answer": "C",
-      "explanation": "The main subject is 'the woman'. The phrase 'together with her children' does not change the singular subject."
+      "explanation": "Remarkable means unusual or worthy of attention, while ordinary means commonplace."
     },
     {
       "id": "eng-021",
-      "topic": "Grammar — Verb Forms",
+      "topic": "Grammar — Concord",
       "difficulty": "medium",
-      "question": "The suspect denied _____ the stolen documents.",
+      "question": "Neither the teacher nor the students _____ aware of the new development.",
       "options": {
-        "A": "To take",
-        "B": "Taking",
-        "C": "Take",
-        "D": "Took"
+        "A": "Is",
+        "B": "Was",
+        "C": "Are",
+        "D": "Has"
       },
-      "answer": "B",
-      "explanation": "The verb 'deny' is followed by a gerund, so 'taking' is correct."
+      "answer": "C",
+      "explanation": "With neither...nor, the verb generally agrees with the nearer subject. Students is plural, so are is correct."
     },
     {
       "id": "eng-022",
-      "topic": "Grammar — Tenses",
-      "difficulty": "medium",
-      "question": "By the time we arrived, the programme _____.",
-      "options": {
-        "A": "Has started",
-        "B": "Starts",
-        "C": "Had started",
-        "D": "Will start"
-      },
-      "answer": "C",
-      "explanation": "The past perfect 'had started' indicates that the programme started before the later past event of our arrival."
-    },
-    {
-      "id": "eng-023",
       "topic": "Grammar — Concord",
       "difficulty": "easy",
-      "question": "The information given by the witnesses _____ reliable.",
-      "options": {
-        "A": "Are",
-        "B": "Were",
-        "C": "Have been",
-        "D": "Is"
-      },
-      "answer": "D",
-      "explanation": "Information is an uncountable singular noun and takes a singular verb."
-    },
-    {
-      "id": "eng-024",
-      "topic": "Grammar — Prepositions",
-      "difficulty": "easy",
-      "question": "She prefers reading novels _____ watching television.",
-      "options": {
-        "A": "Than",
-        "B": "To",
-        "C": "From",
-        "D": "Over than"
-      },
-      "answer": "B",
-      "explanation": "The standard construction is 'prefer one activity to another'."
-    },
-    {
-      "id": "eng-025",
-      "topic": "Grammar — Prepositions",
-      "difficulty": "easy",
-      "question": "The student was accused _____ examination malpractice.",
-      "options": {
-        "A": "For",
-        "B": "With",
-        "C": "Of",
-        "D": "About"
-      },
-      "answer": "C",
-      "explanation": "The correct expression is 'accused of'."
-    },
-    {
-      "id": "eng-026",
-      "topic": "Grammar — Sentence Structure",
-      "difficulty": "medium",
-      "question": "No sooner had the teacher entered the classroom _____ the students became silent.",
-      "options": {
-        "A": "When",
-        "B": "Than",
-        "C": "That",
-        "D": "While"
-      },
-      "answer": "B",
-      "explanation": "The standard construction is 'no sooner...than'."
-    },
-    {
-      "id": "eng-027",
-      "topic": "Grammar — Concord",
-      "difficulty": "easy",
-      "question": "Each of the contestants _____ expected to arrive early.",
+      "question": "Each of the candidates _____ expected to arrive early.",
       "options": {
         "A": "Are",
         "B": "Were",
@@ -379,469 +308,539 @@
         "D": "Have"
       },
       "answer": "C",
-      "explanation": "The word 'each' is singular and therefore takes the singular verb 'is'."
+      "explanation": "Each is grammatically singular and takes a singular verb."
+    },
+    {
+      "id": "eng-023",
+      "topic": "Grammar — Concord",
+      "difficulty": "easy",
+      "question": "The news _____ quite disturbing.",
+      "options": {
+        "A": "Are",
+        "B": "Were",
+        "C": "Is",
+        "D": "Have"
+      },
+      "answer": "C",
+      "explanation": "News is grammatically singular despite ending in s."
+    },
+    {
+      "id": "eng-024",
+      "topic": "Grammar — Concord",
+      "difficulty": "easy",
+      "question": "Mathematics _____ my favourite subject.",
+      "options": {
+        "A": "Are",
+        "B": "Is",
+        "C": "Were",
+        "D": "Have"
+      },
+      "answer": "B",
+      "explanation": "Mathematics is treated as a singular subject name and takes is."
+    },
+    {
+      "id": "eng-025",
+      "topic": "Grammar — Concord",
+      "difficulty": "hard",
+      "question": "The committee _____ divided in their opinions.",
+      "options": {
+        "A": "Is",
+        "B": "Are",
+        "C": "Was",
+        "D": "Has"
+      },
+      "answer": "B",
+      "explanation": "In British English, a collective noun may take a plural verb when its members are considered individually. Their opinions indicates individual members."
+    },
+    {
+      "id": "eng-026",
+      "topic": "Grammar — Concord",
+      "difficulty": "medium",
+      "question": "Either the principal or the teachers _____ responsible for the arrangement.",
+      "options": {
+        "A": "Is",
+        "B": "Was",
+        "C": "Are",
+        "D": "Has"
+      },
+      "answer": "C",
+      "explanation": "With either...or, the verb agrees with the nearer subject. Teachers is plural, so are is correct."
+    },
+    {
+      "id": "eng-027",
+      "topic": "Grammar — Concord",
+      "difficulty": "easy",
+      "question": "A number of students _____ absent from school yesterday.",
+      "options": {
+        "A": "Was",
+        "B": "Is",
+        "C": "Were",
+        "D": "Has"
+      },
+      "answer": "C",
+      "explanation": "A number of means several and takes a plural verb."
     },
     {
       "id": "eng-028",
       "topic": "Grammar — Concord",
-      "difficulty": "easy",
-      "question": "The news about the accident _____ shocking.",
+      "difficulty": "medium",
+      "question": "The number of applicants _____ increasing every year.",
       "options": {
-        "A": "Were",
-        "B": "Are",
-        "C": "Have been",
-        "D": "Was"
+        "A": "Are",
+        "B": "Is",
+        "C": "Were",
+        "D": "Have"
       },
-      "answer": "D",
-      "explanation": "'News' is an uncountable singular noun and takes a singular verb."
+      "answer": "B",
+      "explanation": "The number refers to one total figure and therefore takes a singular verb."
     },
     {
       "id": "eng-029",
-      "topic": "Grammar — Conditional Sentences",
+      "topic": "Grammar — Concord",
       "difficulty": "medium",
-      "question": "I wish I _____ harder for the examination last year.",
+      "question": "Ten thousand naira _____ enough to purchase the books.",
       "options": {
-        "A": "Study",
-        "B": "Studied",
-        "C": "Had studied",
-        "D": "Have studied"
+        "A": "Are",
+        "B": "Were",
+        "C": "Is",
+        "D": "Have"
       },
       "answer": "C",
-      "explanation": "The past perfect is used after 'wish' to express regret about an event in the past."
+      "explanation": "A sum of money considered as one amount takes a singular verb."
     },
     {
       "id": "eng-030",
       "topic": "Grammar — Concord",
-      "difficulty": "medium",
-      "question": "The books, as well as the writing materials, _____ been distributed.",
+      "difficulty": "easy",
+      "question": "The police _____ investigating the matter.",
       "options": {
-        "A": "Has",
-        "B": "Have",
-        "C": "Is",
-        "D": "Was"
+        "A": "Is",
+        "B": "Was",
+        "C": "Are",
+        "D": "Has"
       },
-      "answer": "B",
-      "explanation": "The main subject 'books' is plural. The additional phrase 'as well as the writing materials' does not change the subject, so 'have' is correct."
+      "answer": "C",
+      "explanation": "Police is a plural noun in standard usage and takes a plural verb."
     },
     {
       "id": "eng-031",
-      "topic": "Oral Forms — Vowel Sounds",
+      "topic": "Grammar — Question Tags",
       "difficulty": "easy",
-      "question": "Choose the word that contains the same vowel sound as 'SEAT'.",
+      "question": "She is a brilliant student, _____?",
       "options": {
-        "A": "Great",
-        "B": "Sit",
-        "C": "Key",
-        "D": "Said"
+        "A": "Isn't she",
+        "B": "Is she",
+        "C": "Doesn't she",
+        "D": "Wasn't she"
       },
-      "answer": "C",
-      "explanation": "'Seat' and 'key' contain the long vowel sound /iː/."
+      "answer": "A",
+      "explanation": "A positive statement normally takes a negative question tag. The auxiliary is is repeated."
     },
     {
       "id": "eng-032",
-      "topic": "Oral Forms — Vowel Sounds",
+      "topic": "Grammar — Question Tags",
       "difficulty": "easy",
-      "question": "Choose the word that contains the same vowel sound as 'CAT'.",
+      "question": "They haven't arrived, _____?",
       "options": {
-        "A": "Cart",
-        "B": "Hat",
-        "C": "Call",
-        "D": "Calm"
+        "A": "Haven't they",
+        "B": "Have they",
+        "C": "Did they",
+        "D": "Do they"
       },
       "answer": "B",
-      "explanation": "'Cat' and 'hat' contain the short vowel sound /æ/."
+      "explanation": "A negative statement takes a positive tag. The auxiliary have is repeated."
     },
     {
       "id": "eng-033",
-      "topic": "Oral Forms — Vowel Sounds",
+      "topic": "Grammar — Question Tags",
       "difficulty": "easy",
-      "question": "Choose the word that contains the same vowel sound as 'BOOK'.",
+      "question": "Let's go to the library, _____?",
       "options": {
-        "A": "Food",
-        "B": "Look",
-        "C": "Boot",
-        "D": "Fool"
+        "A": "Shall we",
+        "B": "Will we",
+        "C": "Do we",
+        "D": "Can we"
       },
-      "answer": "B",
-      "explanation": "'Book' and 'look' contain the short vowel sound /ʊ/."
+      "answer": "A",
+      "explanation": "The conventional question tag after a suggestion beginning with let's is shall we."
     },
     {
       "id": "eng-034",
-      "topic": "Oral Forms — Vowel Sounds",
+      "topic": "Grammar — Question Tags",
       "difficulty": "easy",
-      "question": "Choose the word that contains the same vowel sound as 'HEAD'.",
+      "question": "Open the door, _____?",
       "options": {
-        "A": "Heat",
-        "B": "Seat",
-        "C": "Bread",
-        "D": "Beat"
+        "A": "Do you",
+        "B": "Will you",
+        "C": "Aren't you",
+        "D": "Shall you"
       },
-      "answer": "C",
-      "explanation": "'Head' and 'bread' contain the short vowel sound /e/."
+      "answer": "B",
+      "explanation": "Will you is a common question tag used after an imperative sentence."
     },
     {
       "id": "eng-035",
-      "topic": "Oral Forms — Consonant Sounds",
-      "difficulty": "easy",
-      "question": "Choose the word that contains the same initial consonant sound as 'THIN'.",
+      "topic": "Grammar — Question Tags",
+      "difficulty": "medium",
+      "question": "Nobody came to the party, _____?",
       "options": {
-        "A": "Then",
-        "B": "Though",
-        "C": "Think",
-        "D": "This"
+        "A": "Didn't they",
+        "B": "Did they",
+        "C": "Do they",
+        "D": "Haven't they"
       },
-      "answer": "C",
-      "explanation": "'Thin' and 'think' begin with the voiceless dental fricative /θ/. The other options begin with /ð/."
+      "answer": "B",
+      "explanation": "Nobody has a negative meaning, so the statement takes a positive tag. They is commonly used as the tag pronoun."
     },
     {
       "id": "eng-036",
-      "topic": "Oral Forms — Consonant Sounds",
-      "difficulty": "easy",
-      "question": "Choose the word that contains the same initial consonant sound as 'CHAIR'.",
+      "topic": "Grammar — Question Tags",
+      "difficulty": "medium",
+      "question": "He rarely visits his parents, _____?",
       "options": {
-        "A": "Church",
-        "B": "Machine",
-        "C": "School",
-        "D": "Chef"
+        "A": "Doesn't he",
+        "B": "Does he",
+        "C": "Isn't he",
+        "D": "Is he"
       },
-      "answer": "A",
-      "explanation": "'Chair' and 'church' begin with the affricate sound /tʃ/."
+      "answer": "B",
+      "explanation": "Rarely has a negative meaning in this construction, so a positive tag is required. The main verb visits takes does."
     },
     {
       "id": "eng-037",
-      "topic": "Oral Forms — Vowel Sounds",
-      "difficulty": "medium",
-      "question": "Choose the word that contains the same vowel sound as 'THOUGH'.",
+      "topic": "Grammar — Question Tags",
+      "difficulty": "easy",
+      "question": "You can swim very well, _____?",
       "options": {
-        "A": "Tough",
-        "B": "Through",
-        "C": "Go",
-        "D": "Cough"
+        "A": "Can't you",
+        "B": "Can you",
+        "C": "Do you",
+        "D": "Don't you"
       },
-      "answer": "C",
-      "explanation": "'Though' and 'go' contain the diphthong /əʊ/ in standard British English pronunciation."
+      "answer": "A",
+      "explanation": "The positive statement takes a negative tag using the same auxiliary can."
     },
     {
       "id": "eng-038",
-      "topic": "Oral Forms — Diphthongs",
+      "topic": "Grammar — Question Tags",
       "difficulty": "medium",
-      "question": "Choose the word that contains the same vowel sound as 'HEIGHT'.",
+      "question": "I am your best friend, _____?",
       "options": {
-        "A": "Heat",
-        "B": "Weight",
-        "C": "Hate",
-        "D": "Hit"
+        "A": "Am I",
+        "B": "Aren't I",
+        "C": "Isn't it",
+        "D": "Amn't I"
       },
       "answer": "B",
-      "explanation": "'Height' and 'weight' contain the diphthong /eɪ/."
+      "explanation": "Aren't I is the conventional negative question tag used with the positive statement I am."
     },
     {
       "id": "eng-039",
-      "topic": "Oral Forms — Word Stress",
+      "topic": "Grammar — Question Tags",
       "difficulty": "medium",
-      "question": "Which of the following correctly represents the primary stress pattern of 'EDUCATION'?",
+      "question": "She used to live in Lagos, _____?",
       "options": {
-        "A": "ED-u-ca-tion",
-        "B": "ed-U-ca-tion",
-        "C": "ed-u-CA-tion",
-        "D": "ed-u-ca-TION"
+        "A": "Used she",
+        "B": "Didn't she",
+        "C": "Doesn't she",
+        "D": "Wasn't she"
       },
-      "answer": "C",
-      "explanation": "The primary stress in 'education' falls on the third syllable: ed-u-CA-tion."
+      "answer": "B",
+      "explanation": "Used to expresses a past habit. Its usual negative question tag is didn't she."
     },
     {
       "id": "eng-040",
-      "topic": "Oral Forms — Word Stress",
-      "difficulty": "medium",
-      "question": "Which of the following correctly represents the primary stress pattern of 'PHOTOGRAPHY'?",
+      "topic": "Grammar — Question Tags",
+      "difficulty": "easy",
+      "question": "There is no water in the tank, _____?",
       "options": {
-        "A": "PHO-to-graph-y",
-        "B": "pho-TO-graph-y",
-        "C": "pho-to-GRAPH-y",
-        "D": "pho-to-graph-Y"
+        "A": "Is there",
+        "B": "Isn't there",
+        "C": "Was there",
+        "D": "Does there"
       },
-      "answer": "B",
-      "explanation": "The primary stress in 'photography' falls on the second syllable: pho-TOG-ra-phy."
+      "answer": "A",
+      "explanation": "No gives the statement a negative meaning, so a positive tag is required."
     },
     {
       "id": "eng-041",
-      "topic": "Oral Forms — Word Stress",
+      "topic": "Grammar — Question Tags",
       "difficulty": "medium",
-      "question": "Which of the following correctly represents the primary stress pattern of 'ECONOMIC'?",
+      "question": "He never tells lies, _____?",
       "options": {
-        "A": "E-co-no-mic",
-        "B": "e-CO-no-mic",
-        "C": "e-co-NO-mic",
-        "D": "e-co-no-MIC"
+        "A": "Doesn't he",
+        "B": "Does he",
+        "C": "Isn't he",
+        "D": "Did he"
       },
       "answer": "B",
-      "explanation": "The primary stress in 'economic' falls on the second syllable: ec-o-NOM-ic. In the supplied syllable notation, the intended answer is B."
+      "explanation": "Never is negative in meaning, so the statement takes a positive tag. The auxiliary for tells is does."
     },
     {
       "id": "eng-042",
-      "topic": "Oral Forms — Word Stress",
-      "difficulty": "medium",
-      "question": "Which of the following correctly represents the primary stress pattern of 'EXAMINATION'?",
+      "topic": "Grammar — Question Tags",
+      "difficulty": "easy",
+      "question": "Everybody enjoyed the programme, _____?",
       "options": {
-        "A": "EX-am-i-na-tion",
-        "B": "ex-AM-i-na-tion",
-        "C": "ex-am-I-na-tion",
-        "D": "ex-am-i-NA-tion"
+        "A": "Didn't they",
+        "B": "Did they",
+        "C": "Don't they",
+        "D": "Haven't they"
       },
-      "answer": "B",
-      "explanation": "The primary stress in 'examination' falls on the second syllable: ex-AM-i-na-tion."
+      "answer": "A",
+      "explanation": "Everybody is positive and takes a negative tag. They is the usual pronoun used to refer back to everybody."
     },
     {
       "id": "eng-043",
-      "topic": "Oral Forms — Emphatic Stress",
-      "difficulty": "medium",
-      "question": "JOHN bought a new car yesterday. Choose the option that has the same emphatic stress pattern.",
+      "topic": "Grammar — Question Tags",
+      "difficulty": "easy",
+      "question": "Don't make noise, _____?",
       "options": {
-        "A": "Did John buy a new car yesterday?",
-        "B": "Did Peter buy a new car yesterday?",
-        "C": "Did John buy a new house yesterday?",
-        "D": "Did John buy a new car today?"
+        "A": "Do you",
+        "B": "Will you",
+        "C": "Shall we",
+        "D": "Aren't you"
       },
       "answer": "B",
-      "explanation": "The original sentence emphasises the person who bought the car. Option B changes the person, preserving the contrastive focus."
+      "explanation": "Will you is the conventional tag for a negative imperative."
     },
     {
       "id": "eng-044",
-      "topic": "Oral Forms — Emphatic Stress",
-      "difficulty": "medium",
-      "question": "Mary borrowed the book from the LIBRARY. Choose the option that has the same emphatic stress pattern.",
+      "topic": "Grammar — Question Tags",
+      "difficulty": "easy",
+      "question": "She has completed the assignment, _____?",
       "options": {
-        "A": "Did Mary borrow the book from the library?",
-        "B": "Did Mary borrow the book from the classroom?",
-        "C": "Did Jane borrow the book from the library?",
-        "D": "Did Mary borrow a pen from the library?"
+        "A": "Hasn't she",
+        "B": "Has she",
+        "C": "Didn't she",
+        "D": "Doesn't she"
       },
-      "answer": "B",
-      "explanation": "The original sentence emphasises the place from which the book was borrowed. Option B changes the place."
+      "answer": "A",
+      "explanation": "The positive statement takes a negative tag, repeating the auxiliary has."
     },
     {
       "id": "eng-045",
-      "topic": "Oral Forms — Emphatic Stress",
+      "topic": "Grammar — Question Tags",
       "difficulty": "medium",
-      "question": "The students submitted their assignments YESTERDAY. Choose the option that has the same emphatic stress pattern.",
+      "question": "Nothing was stolen from the house, _____?",
       "options": {
-        "A": "Did the students submit their assignments yesterday?",
-        "B": "Did the students submit their assignments today?",
-        "C": "Did the teachers submit their assignments yesterday?",
-        "D": "Did the students submit their projects yesterday?"
+        "A": "Wasn't it",
+        "B": "Was it",
+        "C": "Did it",
+        "D": "Wasn't there"
       },
       "answer": "B",
-      "explanation": "The original sentence emphasises the time of submission. Option B changes the time."
+      "explanation": "Nothing has a negative meaning, so the statement takes a positive tag. The pronoun it refers to nothing."
     },
     {
       "id": "eng-046",
-      "topic": "Oral Forms — Emphatic Stress",
-      "difficulty": "medium",
-      "question": "The teacher punished the LAZY students. Choose the option that has the same emphatic stress pattern.",
+      "topic": "Wounds to Wings — Characters",
+      "difficulty": "easy",
+      "question": "Who is the central character in Wounds to Wings?",
       "options": {
-        "A": "Did the teacher punish the lazy students?",
-        "B": "Did the teacher punish the brilliant students?",
-        "C": "Did the principal punish the lazy students?",
-        "D": "Did the teacher praise the lazy students?"
+        "A": "Jerry",
+        "B": "Ade Deji",
+        "C": "Mr Fredrick",
+        "D": "Uncle Deji"
       },
       "answer": "B",
-      "explanation": "The original sentence emphasises the description of the students. Option B changes the description."
+      "explanation": "Ade Deji is the central character whose experiences and personal development drive the novel."
     },
     {
       "id": "eng-047",
-      "topic": "Oral Forms — Emphatic Stress",
+      "topic": "Wounds to Wings — Characters",
       "difficulty": "medium",
-      "question": "I gave CHINEDU the money. Choose the option that has the same emphatic stress pattern.",
+      "question": "What was Ade's childhood ambition?",
       "options": {
-        "A": "Did I give Chinedu the money?",
-        "B": "Did I give Emeka the money?",
-        "C": "Did I give Chinedu the book?",
-        "D": "Did I lend Chinedu the money?"
+        "A": "To become a lawyer",
+        "B": "To become a pilot",
+        "C": "To become an ophthalmologist",
+        "D": "To become a businessman"
       },
-      "answer": "B",
-      "explanation": "The original sentence emphasises the recipient. Option B changes the recipient's identity."
+      "answer": "C",
+      "explanation": "Ade aspired to become an ophthalmologist, a medical specialist concerned with the eyes."
     },
     {
       "id": "eng-048",
-      "topic": "Oral Forms — Emphatic Stress",
+      "topic": "Wounds to Wings — Plot",
       "difficulty": "medium",
-      "question": "She travelled to ABUJA last week. Choose the option that has the same emphatic stress pattern.",
+      "question": "What tragic event significantly changed Ade's life?",
       "options": {
-        "A": "Did she travel to Abuja last week?",
-        "B": "Did she travel to Lagos last week?",
-        "C": "Did she travel to Abuja this week?",
-        "D": "Did her sister travel to Abuja last week?"
+        "A": "The loss of his father",
+        "B": "The loss of his school certificate",
+        "C": "The death of his uncle",
+        "D": "The loss of his best friend"
       },
-      "answer": "B",
-      "explanation": "The original sentence emphasises the destination. Option B changes the destination."
+      "answer": "A",
+      "explanation": "The loss of his father marks a major turning point in Ade's life and circumstances."
     },
     {
       "id": "eng-049",
-      "topic": "Oral Forms — Emphatic Stress",
-      "difficulty": "medium",
-      "question": "The principal invited the PARENTS to the meeting. Choose the option that has the same emphatic stress pattern.",
+      "topic": "Wounds to Wings — Characters",
+      "difficulty": "easy",
+      "question": "Who was Ade's supportive cousin?",
       "options": {
-        "A": "Did the principal invite the parents to the meeting?",
-        "B": "Did the principal invite the teachers to the meeting?",
-        "C": "Did the principal invite the parents to the party?",
-        "D": "Did the vice-principal invite the parents to the meeting?"
+        "A": "Bunmi",
+        "B": "Molara",
+        "C": "Similoluwa",
+        "D": "Zani"
       },
-      "answer": "B",
-      "explanation": "The original sentence emphasises who was invited. Option B changes the group of people invited."
+      "answer": "C",
+      "explanation": "Similoluwa is identified as Ade's supportive cousin."
     },
     {
       "id": "eng-050",
-      "topic": "Oral Forms — Emphatic Stress",
+      "topic": "Wounds to Wings — Characters",
       "difficulty": "medium",
-      "question": "FUNKE won the competition. Choose the option that has the same emphatic stress pattern.",
+      "question": "Who served as Ade's school counsellor and mentor?",
       "options": {
-        "A": "Did Funke win the competition?",
-        "B": "Did Tunde win the competition?",
-        "C": "Did Funke win the scholarship?",
-        "D": "Did Funke lose the competition?"
+        "A": "Mr Nagoma",
+        "B": "Mr Fredrick",
+        "C": "Uncle Deji",
+        "D": "Dominic"
       },
       "answer": "B",
-      "explanation": "The original sentence emphasises the person who won. Option B changes the person's identity."
+      "explanation": "Mr Fredrick served as Ade's school counsellor and mentor."
     },
     {
       "id": "eng-051",
-      "topic": "Wounds to Wings — Chapters",
-      "difficulty": "easy",
-      "question": "What is the title of Chapter One of 'Wounds to Wings'?",
+      "topic": "Wounds to Wings — Plot",
+      "difficulty": "medium",
+      "question": "What did Ade refuse when he encountered Jerry on the street?",
       "options": {
-        "A": "Fragility",
-        "B": "Reality Check",
-        "C": "The Tides",
-        "D": "The Written Words"
+        "A": "An offer to travel abroad",
+        "B": "An offer to join an armed gang",
+        "C": "An offer to attend university",
+        "D": "An offer to work in a hotel"
       },
       "answer": "B",
-      "explanation": "Chapter One of the novel is titled 'Reality Check'."
+      "explanation": "Ade refused Jerry's offer to join an armed gang, demonstrating his unwillingness to abandon his values."
     },
     {
       "id": "eng-052",
       "topic": "Wounds to Wings — Plot",
       "difficulty": "medium",
-      "question": "What was the major reason for the trip to the zoo?",
+      "question": "Who sheltered Ade when he was homeless?",
       "options": {
-        "A": "Ade wanted to celebrate his birthday.",
-        "B": "Uncle Deji wanted to meet an old friend.",
-        "C": "Ade's father wanted to reward him for his excellent WAEC results.",
-        "D": "The family wanted to attend a public event."
+        "A": "Mr Nagoma",
+        "B": "David",
+        "C": "Jerry",
+        "D": "Uncle Deji"
       },
-      "answer": "C",
-      "explanation": "The zoo trip was intended as a reward from Ade's father for his excellent WAEC performance."
+      "answer": "A",
+      "explanation": "Mr Nagoma provided shelter for Ade during his period of homelessness."
     },
     {
       "id": "eng-053",
-      "topic": "Wounds to Wings — Plot",
-      "difficulty": "easy",
-      "question": "How many A grades did Ade obtain in his WAEC examination?",
+      "topic": "Wounds to Wings — Characters",
+      "difficulty": "medium",
+      "question": "What was Mrs Bunmi's occupation?",
       "options": {
-        "A": "Six",
-        "B": "Seven",
-        "C": "Eight",
-        "D": "Nine"
+        "A": "A teacher",
+        "B": "A hotel owner",
+        "C": "A nurse",
+        "D": "A police officer"
       },
-      "answer": "C",
-      "explanation": "Ade obtained eight A grades in his WAEC examination."
+      "answer": "B",
+      "explanation": "Mrs Bunmi is identified in the novel as a hotel owner."
     },
     {
       "id": "eng-054",
-      "topic": "Wounds to Wings — Characters",
+      "topic": "Wounds to Wings — Themes",
       "difficulty": "medium",
-      "question": "Who took control of the vehicle when Ade's father experienced a medical emergency?",
+      "question": "What major lesson does Ade's story communicate?",
       "options": {
-        "A": "Ade",
-        "B": "Jerry",
-        "C": "Uncle Deji",
-        "D": "A passer-by"
+        "A": "Wealth is more important than education.",
+        "B": "Revenge is the best response to injustice.",
+        "C": "Resilience, forgiveness and determination can transform lives.",
+        "D": "Success depends entirely on family connections."
       },
       "answer": "C",
-      "explanation": "Uncle Deji took control of the vehicle during the medical emergency."
+      "explanation": "Ade's experiences illustrate how resilience, forgiveness and determination can help someone overcome adversity."
     },
     {
       "id": "eng-055",
-      "topic": "Wounds to Wings — Plot",
-      "difficulty": "medium",
-      "question": "What happened to Ade's father while driving?",
+      "topic": "Wounds to Wings — Themes",
+      "difficulty": "hard",
+      "question": "How does Ade respond to Mrs Deji's previous mistreatment towards him?",
       "options": {
-        "A": "He lost his way.",
-        "B": "He suffered a seizure and began choking.",
-        "C": "He became unconscious after an accident.",
-        "D": "He experienced a minor headache."
+        "A": "He seeks revenge.",
+        "B": "He refuses to forgive her.",
+        "C": "He forgives her and helps her.",
+        "D": "He reports her to the police."
       },
-      "answer": "B",
-      "explanation": "Ade's father suffered a seizure and began choking while driving."
+      "answer": "C",
+      "explanation": "Ade's forgiveness and willingness to help Mrs Deji demonstrate compassion and personal growth."
     },
     {
       "id": "eng-056",
-      "topic": "Wounds to Wings — Characters",
+      "topic": "Oral English — Monophthongs",
       "difficulty": "easy",
-      "question": "Who was Jerry in relation to Ade?",
+      "question": "Which of the following words contains the long vowel sound /iː/?",
       "options": {
-        "A": "His cousin",
-        "B": "His childhood neighbour",
-        "C": "His secondary school friend",
-        "D": "His elder brother"
+        "A": "Sit",
+        "B": "Seat",
+        "C": "Set",
+        "D": "Sat"
       },
-      "answer": "C",
-      "explanation": "Jerry was Ade's secondary school friend."
+      "answer": "B",
+      "explanation": "Seat contains the long vowel /iː/, while sit contains /ɪ/."
     },
     {
       "id": "eng-057",
-      "topic": "Wounds to Wings — Plot",
+      "topic": "Oral English — Diphthongs",
       "difficulty": "easy",
-      "question": "What was Jerry preparing for?",
+      "question": "Which of the following words contains a diphthong?",
       "options": {
-        "A": "A scholarship examination",
-        "B": "A talent-hunt competition",
-        "C": "A university entrance examination",
-        "D": "A football tournament"
+        "A": "Pen",
+        "B": "Sit",
+        "C": "Boy",
+        "D": "Cup"
       },
-      "answer": "B",
-      "explanation": "Jerry was preparing for a talent-hunt competition."
+      "answer": "C",
+      "explanation": "Boy contains the diphthong /ɔɪ/, which involves a glide between two vowel qualities."
     },
     {
       "id": "eng-058",
-      "topic": "Wounds to Wings — Themes",
+      "topic": "Oral English — Monophthongs",
       "difficulty": "medium",
-      "question": "What was Ade's opinion about genuine success?",
+      "question": "Which of the following words contains the monophthong /ʌ/?",
       "options": {
-        "A": "It depends entirely on wealth and social status.",
-        "B": "It is achieved through dishonest means.",
-        "C": "It comes from discovering and developing one's potential and making meaningful contributions.",
-        "D": "It depends on one's family background."
+        "A": "Put",
+        "B": "Cut",
+        "C": "Food",
+        "D": "Seat"
       },
-      "answer": "C",
-      "explanation": "Ade associates genuine success with discovering one's abilities, developing one's potential and contributing meaningfully to society."
+      "answer": "B",
+      "explanation": "Cut contains the short central vowel /ʌ/. Put contains /ʊ/."
     },
     {
       "id": "eng-059",
-      "topic": "Wounds to Wings — Moral Lessons",
-      "difficulty": "medium",
-      "question": "In the illustration involving Ara and Agbara, what was the major mistake Agbara made?",
+      "topic": "Oral English — Diphthongs",
+      "difficulty": "easy",
+      "question": "The vowel sound in the word DAY is represented by which of the following?",
       "options": {
-        "A": "He refused to work with Ara.",
-        "B": "He postponed the task while concentrating on building strength.",
-        "C": "He completed his task too early.",
-        "D": "He deliberately destroyed the blocks."
+        "A": "/aɪ/",
+        "B": "/eɪ/",
+        "C": "/ɔɪ/",
+        "D": "/əʊ/"
       },
       "answer": "B",
-      "explanation": "Agbara delayed the task while concentrating on building strength instead of making timely progress."
+      "explanation": "Day contains the diphthong /eɪ/, which glides from a mid-front vowel towards a higher vowel position."
     },
     {
       "id": "eng-060",
-      "topic": "Wounds to Wings — Moral Lessons",
-      "difficulty": "medium",
-      "question": "What is the central lesson of the story of Ara and Agbara?",
+      "topic": "Oral English — Diphthongs",
+      "difficulty": "easy",
+      "question": "Which of the following words contains the diphthong /aʊ/?",
       "options": {
-        "A": "Physical strength is more important than intelligence.",
-        "B": "Success comes only through competition.",
-        "C": "Consistent preparation and timely effort are essential for success.",
-        "D": "One should always wait for favourable circumstances before working."
+        "A": "Cow",
+        "B": "Cat",
+        "C": "Cot",
+        "D": "Cut"
       },
-      "answer": "C",
-      "explanation": "The story teaches that consistent preparation, timely action and persistent effort are essential for achieving success."
+      "answer": "A",
+      "explanation": "Cow contains the diphthong /aʊ/, while the other options contain monophthongs."
     }
   ]
 }
