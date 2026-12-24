@@ -1,367 +1,367 @@
 
 {
   "bankTitle": "Hezzgod Apex Academy — Physics",
-  "version": 4,
+  "version": 5,
   "questions": [
     {
       "id": "phy-001",
       "topic": "Measurements and Units",
       "difficulty": "easy",
-      "question": "Which of the following is an SI fundamental quantity?",
-      "options": ["Force", "Pressure", "Electric current", "Density"],
-      "answer": "C",
-      "explanation": "Electric current is one of the seven SI base quantities. Force, pressure and density are derived quantities."
+      "question": "Which of the following pairs consists entirely of scalar quantities?",
+      "options": ["Distance and speed", "Displacement and velocity", "Force and acceleration", "Mass and weight"],
+      "answer": "A",
+      "explanation": "Distance and speed are scalar quantities because they have magnitude only. Displacement, velocity, force, acceleration and weight are vector quantities."
     },
     {
       "id": "phy-002",
-      "topic": "Measurements and Units",
-      "difficulty": "easy",
-      "question": "The SI unit of pressure is",
-      "options": ["Newton", "Pascal", "Joule", "Watt"],
-      "answer": "B",
-      "explanation": "Pressure is measured in pascals (Pa). One pascal is equivalent to one newton per square metre."
+      "topic": "Dimensions",
+      "difficulty": "medium",
+      "question": "The dimensional formula for pressure is",
+      "options": ["ML⁻¹T⁻²", "MLT⁻²", "ML⁻¹T⁻¹", "M⁰L⁰T⁰"],
+      "answer": "A",
+      "explanation": "Pressure = Force/Area. Since force has dimensions MLT⁻² and area has dimensions L², pressure has dimensions ML⁻¹T⁻²."
     },
     {
       "id": "phy-003",
       "topic": "Measurements and Units",
       "difficulty": "easy",
-      "question": "Which instrument is most suitable for measuring the diameter of a thin wire?",
-      "options": ["Metre rule", "Measuring cylinder", "Micrometer screw gauge", "Beam balance"],
+      "question": "Which of the following is not a fundamental SI unit?",
+      "options": ["Metre", "Kilogram", "Newton", "Second"],
       "answer": "C",
-      "explanation": "A micrometer screw gauge is designed to measure very small thicknesses and diameters accurately."
+      "explanation": "Newton is a derived SI unit of force. One newton is equivalent to kg m/s². Metre, kilogram and second are fundamental SI units."
     },
     {
       "id": "phy-004",
-      "topic": "Measurements and Units",
-      "difficulty": "easy",
-      "question": "The volume of a rectangular block measuring 4 cm × 3 cm × 5 cm is",
-      "options": ["12 cm³", "20 cm³", "60 cm³", "120 cm³"],
-      "answer": "C",
-      "explanation": "Volume = length × breadth × height = 4 × 3 × 5 = 60 cm³."
+      "topic": "Dimensions",
+      "difficulty": "medium",
+      "question": "A physical quantity X is given by X = (a²b³)/c, where a, b and c have dimensions of length, mass and time respectively. The dimensions of X are",
+      "options": ["L²M³T⁻¹", "L²M³T", "L²MT⁻¹", "LM³T⁻¹"],
+      "answer": "A",
+      "explanation": "Substituting the dimensions gives X = L² × M³/T. Therefore, the dimensional formula is L²M³T⁻¹."
     },
     {
       "id": "phy-005",
-      "topic": "Measurements and Units",
-      "difficulty": "easy",
-      "question": "Which of the following quantities has the unit kg m/s?",
-      "options": ["Force", "Momentum", "Energy", "Power"],
+      "topic": "Measurements and Errors",
+      "difficulty": "medium",
+      "question": "The percentage errors in the measurement of mass and velocity are 2% and 3% respectively. The maximum percentage error in the calculation of kinetic energy is",
+      "options": ["5%", "8%", "11%", "1%"],
       "answer": "B",
-      "explanation": "Momentum = mass × velocity. Its SI unit is kg m/s."
+      "explanation": "Kinetic energy = ½mv². Percentage error = percentage error in mass + 2 × percentage error in velocity = 2% + 2(3%) = 8%."
     },
     {
       "id": "phy-006",
-      "topic": "Measurements and Units",
+      "topic": "Scalars and Vectors",
       "difficulty": "easy",
-      "question": "The least count of a measuring instrument refers to",
-      "options": ["Its maximum reading", "Its smallest measurable value", "Its total length", "Its zero error"],
-      "answer": "B",
-      "explanation": "The least count is the smallest measurement that an instrument can accurately read."
+      "question": "Which of the following statements is correct?",
+      "options": ["Displacement is scalar while distance is vector", "Speed is vector while velocity is scalar", "Acceleration is the rate of change of velocity", "Distance is always equal to displacement"],
+      "answer": "C",
+      "explanation": "Acceleration is defined as the rate of change of velocity with time. It is a vector quantity."
     },
     {
       "id": "phy-007",
-      "topic": "Dimensions",
+      "topic": "Motion",
       "difficulty": "easy",
-      "question": "The dimensional formula for velocity is",
-      "options": ["LT⁻¹", "LT⁻²", "MLT⁻¹", "MLT⁻²"],
-      "answer": "A",
-      "explanation": "Velocity = displacement/time. Its dimension is L/T = LT⁻¹."
+      "question": "A body is said to be in uniform motion when",
+      "options": ["Its speed is constant but direction keeps changing", "Its velocity is constant", "Its acceleration is increasing", "It covers unequal distances in equal time intervals"],
+      "answer": "B",
+      "explanation": "Uniform velocity means constant speed and constant direction. Both magnitude and direction of velocity remain unchanged."
     },
     {
       "id": "phy-008",
-      "topic": "Dimensions",
-      "difficulty": "medium",
-      "question": "Which of the following has the same dimensions as work?",
-      "options": ["Power", "Torque", "Force", "Momentum"],
-      "answer": "B",
-      "explanation": "Work = force × distance, giving dimensions ML²T⁻². Torque also has dimensions ML²T⁻²."
+      "topic": "Motion",
+      "difficulty": "easy",
+      "question": "Which of the following quantities remains constant for a body moving with uniform velocity?",
+      "options": ["Acceleration only", "Displacement only", "Speed only", "Both speed and direction"],
+      "answer": "D",
+      "explanation": "Uniform velocity requires both speed and direction to remain constant. The acceleration is zero."
     },
     {
       "id": "phy-009",
-      "topic": "Dimensions",
+      "topic": "Motion",
       "difficulty": "easy",
-      "question": "The dimensional formula for acceleration is",
-      "options": ["LT⁻¹", "LT⁻²", "MLT⁻²", "ML²T⁻²"],
+      "question": "A car starts from rest and accelerates uniformly at 2 m/s² for 10 seconds. The distance covered by the car is",
+      "options": ["50 m", "100 m", "150 m", "200 m"],
       "answer": "B",
-      "explanation": "Acceleration = change in velocity/time. Its dimension is LT⁻¹/T = LT⁻²."
+      "explanation": "Using s = ut + ½at², where u = 0, a = 2 and t = 10. Therefore, s = 0 + ½(2)(10²) = 100 m."
     },
     {
       "id": "phy-010",
-      "topic": "Dimensions",
+      "topic": "Motion",
       "difficulty": "medium",
-      "question": "The dimension of pressure is",
-      "options": ["ML⁻¹T⁻²", "MLT⁻²", "ML²T⁻²", "M⁻¹LT⁻²"],
-      "answer": "A",
-      "explanation": "Pressure = force/area. Therefore, its dimension is (MLT⁻²)/L² = ML⁻¹T⁻²."
+      "question": "A body moving with a velocity of 20 m/s is brought to rest in 4 seconds by constant retardation. The magnitude of the retardation is",
+      "options": ["2 m/s²", "4 m/s²", "5 m/s²", "8 m/s²"],
+      "answer": "C",
+      "explanation": "Using a = (v - u)/t = (0 - 20)/4 = -5 m/s². The magnitude of retardation is 5 m/s²."
     },
     {
       "id": "phy-011",
-      "topic": "Dimensions",
+      "topic": "Vertical Motion",
       "difficulty": "medium",
-      "question": "Which of the following equations is dimensionally correct?",
-      "options": ["v = u + at", "v = u + at²", "s = ut²", "F = mv"],
-      "answer": "A",
-      "explanation": "Velocity, initial velocity and at all have dimensions LT⁻¹, making v = u + at dimensionally consistent."
+      "question": "A stone is thrown vertically upwards with a speed of 30 m/s. How long does it take to return to the point of projection? Take g = 10 m/s².",
+      "options": ["3 s", "4 s", "6 s", "8 s"],
+      "answer": "C",
+      "explanation": "Time of ascent = u/g = 30/10 = 3 s. Total time of flight = 2 × 3 = 6 s."
     },
     {
       "id": "phy-012",
-      "topic": "Scalars and Vectors",
-      "difficulty": "easy",
-      "question": "Which of the following is a scalar quantity?",
-      "options": ["Velocity", "Acceleration", "Displacement", "Energy"],
-      "answer": "D",
-      "explanation": "Energy has magnitude but no direction, so it is a scalar quantity."
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A train travels 60 km in the first hour, 40 km in the next 30 minutes and 80 km in the last one and a half hours. Its average speed is",
+      "options": ["60 km/h", "70 km/h", "80 km/h", "90 km/h"],
+      "answer": "A",
+      "explanation": "Total distance = 60 + 40 + 80 = 180 km. Total time = 1 + 0.5 + 1.5 = 3 hours. Average speed = 180/3 = 60 km/h."
     },
     {
       "id": "phy-013",
-      "topic": "Scalars and Vectors",
+      "topic": "Force",
       "difficulty": "easy",
-      "question": "A student walks 3 km east and then 4 km north. What is the magnitude of the displacement?",
-      "options": ["3 km", "4 km", "5 km", "7 km"],
-      "answer": "C",
-      "explanation": "The movements are perpendicular. Displacement = √(3² + 4²) = √25 = 5 km."
+      "question": "Which of the following is the correct SI unit of force?",
+      "options": ["kg m/s", "kg m/s²", "kg m²/s", "kg/s²"],
+      "answer": "B",
+      "explanation": "From Newton's second law, F = ma. Therefore, the SI unit of force is kg m/s², which is called the newton (N)."
     },
     {
       "id": "phy-014",
-      "topic": "Scalars and Vectors",
+      "topic": "Force",
       "difficulty": "easy",
-      "question": "Two forces of 6 N and 8 N act at right angles to each other. Their resultant is",
-      "options": ["2 N", "10 N", "14 N", "48 N"],
-      "answer": "B",
-      "explanation": "Resultant force = √(6² + 8²) = √100 = 10 N."
+      "question": "A force that acts on a body without physical contact is called",
+      "options": ["Contact force", "Frictional force", "Field force", "Tension force"],
+      "answer": "C",
+      "explanation": "Field forces act without physical contact. Examples include gravitational, magnetic and electrostatic forces."
     },
     {
       "id": "phy-015",
-      "topic": "Scalars and Vectors",
-      "difficulty": "medium",
-      "question": "A vector of magnitude 20 N acts at an angle of 30° to the horizontal. Its horizontal component is",
-      "options": ["10 N", "10√3 N", "20 N", "20√3 N"],
+      "topic": "Friction",
+      "difficulty": "easy",
+      "question": "Frictional force between two surfaces in contact generally acts",
+      "options": ["In the direction of relative motion", "Opposite to the relative motion or its tendency", "Vertically upwards in all situations", "Only when a body is moving"],
       "answer": "B",
-      "explanation": "Horizontal component = F cos θ = 20 cos 30° = 20 × √3/2 = 10√3 N."
+      "explanation": "Friction opposes relative motion or the tendency of relative motion between surfaces in contact. It can act even when the surfaces are not moving."
     },
     {
       "id": "phy-016",
-      "topic": "Scalars and Vectors",
-      "difficulty": "easy",
-      "question": "Which of the following pairs consists entirely of vector quantities?",
-      "options": ["Speed and distance", "Force and momentum", "Energy and power", "Mass and acceleration"],
-      "answer": "B",
-      "explanation": "Force and momentum both have magnitude and direction, so they are vector quantities."
+      "topic": "Friction",
+      "difficulty": "medium",
+      "question": "Which of the following statements about friction is correct?",
+      "options": ["Friction is independent of the nature of surfaces", "Friction is always greater on smooth surfaces", "Limiting friction is the maximum static friction before sliding begins", "Friction is a field force"],
+      "answer": "C",
+      "explanation": "Limiting friction is the maximum value of static friction that acts just before one surface begins to slide over another."
     },
     {
       "id": "phy-017",
-      "topic": "Scalars and Vectors",
-      "difficulty": "medium",
-      "question": "An aircraft flies north at 80 km/h while the wind blows east at 60 km/h. What is the magnitude of its resultant velocity relative to the ground?",
-      "options": ["20 km/h", "60 km/h", "100 km/h", "140 km/h"],
-      "answer": "C",
-      "explanation": "The velocities are perpendicular. Resultant velocity = √(80² + 60²) = √10000 = 100 km/h."
-    },
-    {
-      "id": "phy-018",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "The motion of the hands of a clock about its centre is an example of",
-      "options": ["Translational motion", "Rotational motion", "Random motion", "Oscillatory motion"],
-      "answer": "B",
-      "explanation": "The hands of a clock move around a fixed central axis, exhibiting rotational motion."
-    },
-    {
-      "id": "phy-019",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "The continuous to-and-fro movement of a simple pendulum is called",
-      "options": ["Random motion", "Rotational motion", "Oscillatory motion", "Translational motion"],
-      "answer": "C",
-      "explanation": "Oscillatory motion is the repeated to-and-fro movement of a body about an equilibrium position."
-    },
-    {
-      "id": "phy-020",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "Which of the following is a non-contact force?",
-      "options": ["Frictional force", "Tension", "Normal reaction", "Gravitational force"],
-      "answer": "D",
-      "explanation": "Gravitational force acts between masses without requiring physical contact."
-    },
-    {
-      "id": "phy-021",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "A force is best described as",
-      "options": ["The ability to occupy space", "A push or pull that can change the state of motion of a body", "The distance travelled per unit time", "The amount of matter in a body"],
-      "answer": "B",
-      "explanation": "A force is a push or pull that can change or tend to change the state of rest or motion of a body."
-    },
-    {
-      "id": "phy-022",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "A car travels 150 m in 10 seconds. Its average speed is",
-      "options": ["10 m/s", "15 m/s", "20 m/s", "25 m/s"],
-      "answer": "B",
-      "explanation": "Average speed = total distance/time = 150/10 = 15 m/s."
-    },
-    {
-      "id": "phy-023",
-      "topic": "Motion and Forces",
-      "difficulty": "medium",
-      "question": "A body increases its velocity from 5 m/s to 25 m/s in 4 seconds. Calculate its acceleration.",
-      "options": ["4 m/s²", "5 m/s²", "6 m/s²", "8 m/s²"],
-      "answer": "B",
-      "explanation": "Acceleration = (final velocity − initial velocity)/time = (25 − 5)/4 = 5 m/s²."
-    },
-    {
-      "id": "phy-024",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "A car starts from rest and accelerates uniformly at 2 m/s² for 5 seconds. Its final velocity is",
-      "options": ["5 m/s", "10 m/s", "15 m/s", "20 m/s"],
-      "answer": "B",
-      "explanation": "Using v = u + at, v = 0 + (2 × 5) = 10 m/s."
-    },
-    {
-      "id": "phy-025",
-      "topic": "Motion and Forces",
-      "difficulty": "medium",
-      "question": "A body moving at 10 m/s accelerates uniformly at 3 m/s² over a distance of 20 m. Its final velocity is approximately",
-      "options": ["12.6 m/s", "14.8 m/s", "15.6 m/s", "20.0 m/s"],
-      "answer": "B",
-      "explanation": "Using v² = u² + 2as, v² = 10² + (2 × 3 × 20) = 220. Therefore, v = √220 ≈ 14.8 m/s."
-    },
-    {
-      "id": "phy-026",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "A stone is dropped from rest from a height of 45 m. How long will it take to reach the ground? Take g = 10 m/s².",
-      "options": ["2 s", "3 s", "4 s", "5 s"],
-      "answer": "B",
-      "explanation": "Using s = ½gt², 45 = ½ × 10 × t². Therefore, t² = 9 and t = 3 s."
-    },
-    {
-      "id": "phy-027",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "The slope of a distance-time graph represents",
-      "options": ["Acceleration", "Velocity", "Speed", "Displacement"],
-      "answer": "C",
-      "explanation": "The gradient of a distance-time graph gives the rate of change of distance with time, which is speed."
-    },
-    {
-      "id": "phy-028",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "The area under a velocity-time graph represents",
-      "options": ["Acceleration", "Displacement", "Force", "Momentum"],
-      "answer": "B",
-      "explanation": "The area under a velocity-time graph gives the displacement of a body over the specified time interval."
-    },
-    {
-      "id": "phy-029",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "Instantaneous velocity is the",
-      "options": ["Total distance divided by total time", "Velocity at a particular instant", "Average velocity over a long period", "Change in acceleration per unit time"],
-      "answer": "B",
-      "explanation": "Instantaneous velocity is the velocity of a body at a specific moment in time."
-    },
-    {
-      "id": "phy-030",
-      "topic": "Motion and Forces",
-      "difficulty": "easy",
-      "question": "A body is said to be in uniform motion when it",
-      "options": ["Covers equal distances in equal intervals of time", "Covers unequal distances in equal intervals of time", "Moves with increasing acceleration", "Remains at rest"],
-      "answer": "A",
-      "explanation": "Uniform motion means that a body covers equal distances in equal intervals of time."
-    },
-    {
-      "id": "phy-031",
-      "topic": "Projectile Motion",
-      "difficulty": "easy",
-      "question": "A projectile is launched horizontally from a height. If air resistance is neglected, its horizontal velocity",
-      "options": ["Increases continuously", "Decreases continuously", "Remains constant", "Becomes zero immediately"],
-      "answer": "C",
-      "explanation": "In the absence of air resistance, there is no horizontal acceleration. Therefore, horizontal velocity remains constant."
-    },
-    {
-      "id": "phy-032",
-      "topic": "Projectile Motion",
-      "difficulty": "medium",
-      "question": "A projectile is launched from the ground at a speed of 20 m/s at an angle of 30° to the horizontal. Calculate its time of flight. Take g = 10 m/s².",
-      "options": ["1 s", "2 s", "3 s", "4 s"],
-      "answer": "B",
-      "explanation": "Time of flight = 2u sin θ/g = (2 × 20 × sin 30°)/10 = 20/10 = 2 s."
-    },
-    {
-      "id": "phy-033",
-      "topic": "Projectile Motion",
-      "difficulty": "medium",
-      "question": "A projectile is launched at 20 m/s at an angle of 30° to the horizontal. Its maximum height is approximately",
-      "options": ["2.5 m", "5 m", "10 m", "20 m"],
-      "answer": "B",
-      "explanation": "Maximum height = u² sin² θ/(2g) = (20² × 0.5²)/(2 × 10) = 100/20 = 5 m."
-    },
-    {
-      "id": "phy-034",
-      "topic": "Projectile Motion",
-      "difficulty": "easy",
-      "question": "The horizontal range of a projectile on level ground is maximum when the angle of projection is",
-      "options": ["30°", "45°", "60°", "90°"],
-      "answer": "B",
-      "explanation": "For a projectile landing at the same level from which it was launched, the maximum horizontal range occurs at an angle of 45°, neglecting air resistance."
-    },
-    {
-      "id": "phy-035",
       "topic": "Newton's Laws of Motion",
       "difficulty": "easy",
       "question": "Newton's first law of motion is also known as the law of",
-      "options": ["Momentum", "Inertia", "Acceleration", "Gravitation"],
+      "options": ["Acceleration", "Action and reaction", "Inertia", "Gravitation"],
+      "answer": "C",
+      "explanation": "Newton's first law states that a body remains at rest or in uniform motion in a straight line unless acted upon by an unbalanced external force. This describes inertia."
+    },
+    {
+      "id": "phy-018",
+      "topic": "Momentum",
+      "difficulty": "easy",
+      "question": "Momentum is defined as the product of",
+      "options": ["Mass and acceleration", "Mass and velocity", "Force and time", "Force and distance"],
       "answer": "B",
-      "explanation": "Newton's first law describes the tendency of a body to resist changes in its state of rest or uniform motion. This property is called inertia."
+      "explanation": "Linear momentum is the product of mass and velocity. Mathematically, p = mv."
+    },
+    {
+      "id": "phy-019",
+      "topic": "Momentum",
+      "difficulty": "easy",
+      "question": "The SI unit of momentum is",
+      "options": ["kg m/s²", "N s", "kg m/s", "Both B and C"],
+      "answer": "D",
+      "explanation": "Momentum has the unit kg m/s. Since 1 N = 1 kg m/s², N s is also equivalent to kg m/s."
+    },
+    {
+      "id": "phy-020",
+      "topic": "Conservation of Momentum",
+      "difficulty": "easy",
+      "question": "The principle of conservation of linear momentum states that",
+      "options": ["Total momentum always increases", "Total momentum of an isolated system remains constant", "Momentum is always lost during collision", "Momentum depends only on mass"],
+      "answer": "B",
+      "explanation": "The total linear momentum of an isolated system remains constant provided there is no resultant external force acting on the system."
+    },
+    {
+      "id": "phy-021",
+      "topic": "Conservation of Momentum",
+      "difficulty": "easy",
+      "question": "Conservation of linear momentum is applicable when",
+      "options": ["A resultant external force acts on the system", "The system is isolated from external forces", "All bodies have the same velocity", "The collision is perfectly inelastic only"],
+      "answer": "B",
+      "explanation": "Total momentum is conserved when the net external force acting on a system is zero. Internal forces cannot change the total momentum of the system."
+    },
+    {
+      "id": "phy-022",
+      "topic": "Scalars and Vectors",
+      "difficulty": "easy",
+      "question": "Two forces of 6 N and 8 N act at right angles to each other. What is the magnitude of their resultant force?",
+      "options": ["2 N", "10 N", "14 N", "48 N"],
+      "answer": "B",
+      "explanation": "For perpendicular forces, R = √(6² + 8²) = √(36 + 64) = √100 = 10 N."
+    },
+    {
+      "id": "phy-023",
+      "topic": "Dimensions",
+      "difficulty": "medium",
+      "question": "The dimensional formula for density is",
+      "options": ["ML⁻¹", "ML⁻²", "ML⁻³", "MLT⁻²"],
+      "answer": "C",
+      "explanation": "Density = mass/volume. Since volume has dimensions L³, density has dimensions ML⁻³."
+    },
+    {
+      "id": "phy-024",
+      "topic": "Measurements and Instruments",
+      "difficulty": "easy",
+      "question": "Which instrument is most suitable for measuring the internal diameter of a hollow cylinder?",
+      "options": ["Metre rule", "Micrometer screw gauge", "Vernier calipers", "Measuring tape"],
+      "answer": "C",
+      "explanation": "Vernier calipers have internal jaws specifically designed to measure internal diameters of hollow objects."
+    },
+    {
+      "id": "phy-025",
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A student walks 40 m east and then 30 m west. If the total time taken is 10 seconds, what is the average velocity?",
+      "options": ["1 m/s east", "1 m/s west", "7 m/s east", "7 m/s west"],
+      "answer": "A",
+      "explanation": "Net displacement = 40 - 30 = 10 m east. Average velocity = displacement/time = 10/10 = 1 m/s east."
+    },
+    {
+      "id": "phy-026",
+      "topic": "Motion",
+      "difficulty": "easy",
+      "question": "A body moving with an initial velocity of 5 m/s accelerates uniformly at 3 m/s² for 4 seconds. Calculate its final velocity.",
+      "options": ["12 m/s", "15 m/s", "17 m/s", "20 m/s"],
+      "answer": "C",
+      "explanation": "Using v = u + at, v = 5 + (3 × 4) = 17 m/s."
+    },
+    {
+      "id": "phy-027",
+      "topic": "Motion Graphs",
+      "difficulty": "easy",
+      "question": "The slope of a velocity-time graph represents",
+      "options": ["Distance", "Displacement", "Acceleration", "Momentum"],
+      "answer": "C",
+      "explanation": "The gradient of a velocity-time graph is the change in velocity divided by the change in time, which is acceleration."
+    },
+    {
+      "id": "phy-028",
+      "topic": "Vertical Motion",
+      "difficulty": "medium",
+      "question": "A ball is projected vertically upwards with an initial velocity of 20 m/s. Calculate the maximum height reached. Take g = 10 m/s².",
+      "options": ["10 m", "15 m", "20 m", "40 m"],
+      "answer": "C",
+      "explanation": "At maximum height, final velocity v = 0. Using v² = u² - 2gh, 0 = 20² - 2(10)h. Therefore, h = 400/20 = 20 m."
+    },
+    {
+      "id": "phy-029",
+      "topic": "Vertical Motion",
+      "difficulty": "medium",
+      "question": "A stone is dropped from a height of 45 m. How long will it take to reach the ground? Take g = 10 m/s².",
+      "options": ["2 s", "3 s", "4 s", "5 s"],
+      "answer": "B",
+      "explanation": "Using s = ½gt², 45 = ½ × 10 × t². Therefore, t² = 9 and t = 3 seconds."
+    },
+    {
+      "id": "phy-030",
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "easy",
+      "question": "A force of 15 N acts on a body of mass 5 kg. Calculate the acceleration produced.",
+      "options": ["2 m/s²", "3 m/s²", "5 m/s²", "10 m/s²"],
+      "answer": "B",
+      "explanation": "Using Newton's second law, F = ma. Therefore, a = F/m = 15/5 = 3 m/s²."
+    },
+    {
+      "id": "phy-031",
+      "topic": "Force and Weight",
+      "difficulty": "easy",
+      "question": "Calculate the weight of a body of mass 6 kg on the Earth's surface. Take g = 10 m/s².",
+      "options": ["6 N", "16 N", "60 N", "600 N"],
+      "answer": "C",
+      "explanation": "Weight = mass × gravitational acceleration. W = 6 × 10 = 60 N."
+    },
+    {
+      "id": "phy-032",
+      "topic": "Friction",
+      "difficulty": "medium",
+      "question": "A body experiences a limiting frictional force of 12 N when the normal reaction is 40 N. Calculate the coefficient of friction.",
+      "options": ["0.2", "0.3", "0.4", "0.5"],
+      "answer": "B",
+      "explanation": "Coefficient of friction μ = limiting friction/normal reaction = 12/40 = 0.3."
+    },
+    {
+      "id": "phy-033",
+      "topic": "Friction",
+      "difficulty": "easy",
+      "question": "Which of the following factors determines the magnitude of frictional force between two dry surfaces?",
+      "options": ["The colour of the surfaces", "The nature of the surfaces in contact", "The temperature of the surrounding air only", "The shape of the body only"],
+      "answer": "B",
+      "explanation": "The nature and roughness of the surfaces affect the coefficient of friction and consequently the frictional force."
+    },
+    {
+      "id": "phy-034",
+      "topic": "Impulse and Momentum",
+      "difficulty": "easy",
+      "question": "The impulse of a force acting on a body is equal to the",
+      "options": ["Product of mass and acceleration", "Change in momentum of the body", "Product of force and distance", "Change in kinetic energy"],
+      "answer": "B",
+      "explanation": "The impulse-momentum theorem states that impulse is equal to the change in momentum of a body. J = Δp."
+    },
+    {
+      "id": "phy-035",
+      "topic": "Impulse and Momentum",
+      "difficulty": "easy",
+      "question": "A constant force of 10 N acts on a body for 0.2 seconds. Calculate the impulse produced.",
+      "options": ["0.5 Ns", "1.0 Ns", "2.0 Ns", "5.0 Ns"],
+      "answer": "C",
+      "explanation": "Impulse = force × time. J = 10 × 0.2 = 2.0 Ns."
     },
     {
       "id": "phy-036",
-      "topic": "Newton's Laws of Motion",
-      "difficulty": "easy",
-      "question": "A force of 20 N acts on a body of mass 5 kg. Calculate its acceleration.",
-      "options": ["2 m/s²", "4 m/s²", "5 m/s²", "10 m/s²"],
-      "answer": "B",
-      "explanation": "From Newton's second law, F = ma. Therefore, a = F/m = 20/5 = 4 m/s²."
+      "topic": "Conservation of Momentum",
+      "difficulty": "medium",
+      "question": "A body of mass 2 kg moving at 4 m/s collides with another body of mass 3 kg initially at rest. If they move together after collision, calculate their common velocity.",
+      "options": ["0.8 m/s", "1.2 m/s", "1.6 m/s", "2.0 m/s"],
+      "answer": "C",
+      "explanation": "By conservation of momentum, (2 × 4) + (3 × 0) = (2 + 3)v. Thus, 8 = 5v and v = 1.6 m/s."
     },
     {
       "id": "phy-037",
       "topic": "Newton's Laws of Motion",
-      "difficulty": "medium",
-      "question": "If the mass of a body is doubled while the applied force remains constant, its acceleration will",
-      "options": ["Double", "Remain constant", "Be halved", "Become four times"],
+      "difficulty": "easy",
+      "question": "When a gun is fired, the gun moves backwards. This phenomenon illustrates",
+      "options": ["Newton's first law", "Newton's second law", "Newton's third law", "The law of gravitation"],
       "answer": "C",
-      "explanation": "According to F = ma, acceleration is inversely proportional to mass when force is constant. Doubling the mass therefore halves the acceleration."
+      "explanation": "Newton's third law states that for every action, there is an equal and opposite reaction. The forward motion of the projectile produces a backward recoil of the gun."
     },
     {
       "id": "phy-038",
-      "topic": "Newton's Laws of Motion",
+      "topic": "Momentum",
       "difficulty": "easy",
-      "question": "The momentum of a body of mass 4 kg moving at 5 m/s is",
+      "question": "Calculate the momentum of a body of mass 4 kg moving with a velocity of 5 m/s.",
       "options": ["9 kg m/s", "15 kg m/s", "20 kg m/s", "25 kg m/s"],
       "answer": "C",
       "explanation": "Momentum = mass × velocity = 4 × 5 = 20 kg m/s."
     },
     {
       "id": "phy-039",
-      "topic": "Newton's Laws of Motion",
-      "difficulty": "easy",
-      "question": "A force of 10 N acts on a body for 3 seconds. Calculate the impulse.",
-      "options": ["10 Ns", "20 Ns", "30 Ns", "40 Ns"],
-      "answer": "C",
-      "explanation": "Impulse = force × time = 10 × 3 = 30 Ns."
+      "topic": "Impulse and Momentum",
+      "difficulty": "medium",
+      "question": "A force-time graph shows a constant force of 5 N acting on a body for 3 seconds. Calculate the impulse.",
+      "options": ["5 Ns", "8 Ns", "10 Ns", "15 Ns"],
+      "answer": "D",
+      "explanation": "Impulse is the area under a force-time graph. For a constant force, impulse = force × time = 5 × 3 = 15 Ns."
     },
     {
       "id": "phy-040",
       "topic": "Newton's Laws of Motion",
       "difficulty": "medium",
-      "question": "A body of mass 2 kg moving at 6 m/s collides with another body of mass 4 kg at rest. If they move together after collision, their common velocity is",
-      "options": ["1 m/s", "2 m/s", "3 m/s", "6 m/s"],
+      "question": "According to Newton's third law of motion, action and reaction forces",
+      "options": ["Act on the same body in the same direction", "Are equal in magnitude and opposite in direction", "Are unequal in magnitude but opposite in direction", "Always cancel each other out on a single body"],
       "answer": "B",
-      "explanation": "By conservation of momentum, (2 × 6) + (4 × 0) = (2 + 4)v. Thus, 12 = 6v and v = 2 m/s."
+      "explanation": "Newton's third law states that action and reaction forces are equal in magnitude and opposite in direction. They act simultaneously on two different bodies, so they do not cancel each other on a single body."
     }
   ]
 }
